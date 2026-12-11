@@ -102,7 +102,8 @@
         {
           "titulo": "Pregunta antes",
           "texto": [
-            "Para enviar, pagar, firmar o borrar, exige la aprobación de esa acción específica. Allow once da permiso una sola vez. Settings > Rules guarda las instrucciones. Los pagos siguen requiriendo aprobación."
+            "Para enviar, pagar, firmar o borrar, exige la aprobación de esa acción específica. Allow once da permiso una sola vez. Settings > Rules guarda las instrucciones. Los pagos siguen requiriendo aprobación.",
+            "Las reglas en Duet orientan su comportamiento. Usa un control de aprobación de la herramienta para aplicar el límite. Si ese control no está disponible, haz tú mismo los envíos, los pagos, las firmas y las eliminaciones."
           ]
         },
         {
@@ -125,7 +126,7 @@
         {
           "rot": "Simulación de aprobación",
           "icone": "chat",
-          "conteudo": "Simula la revisión de un cobro. Acuerdo ficticio: Bia iba a enviar la hoja de cálculo el martes y todavía no la ha enviado. Prepara el mensaje con destinatario y asunto. Al llegar al paso de envío, muéstrame qué harías y pídeme aprobación. Espera mi respuesta. Esta simulación no autoriza ningún envío."
+          "conteudo": "Simula el seguimiento de una hoja de cálculo pendiente. Acuerdo ficticio: Bia enviaría la hoja de cálculo el martes y aún no ha llegado. Prepara el mensaje con destinatario y asunto. Al llegar al paso de envío, muestra qué harías y pide mi aprobación. Espera mi respuesta. Este es un ensayo y no autoriza ningún envío."
         },
         {
           "rot": "Archivo · regras/regras-base.md (etiqueta aula5)",
@@ -157,10 +158,11 @@
           "id": "e1",
           "titulo": "Escribe tus reglas",
           "min": "8 min",
-          "texto": "Adapta y pega tus instrucciones en Settings > Rules. Usa la opción de aprobación de la herramienta cuando esté disponible. Pega la simulación del cobro con el acuerdo ficticio. Comprueba que dejó el mensaje como borrador, te pidió que decidieras y se detuvo antes del paso de envío. Si no tienes acceso, escribe la decisión que exige la regla en este caso.",
-          "pronto": "tienes tus reglas de aprobación y silencio y registraste el borrador, la pregunta y el punto en que se detuvo antes del envío."
+          "texto": "Adapta y pega tus instrucciones en Settings > Rules. Usa la opción de aprobación de la herramienta si está disponible. Pega el ensayo de seguimiento con el acuerdo ficticio. Comprueba que el agente dejó el mensaje como borrador, te pidió que decidieras y se detuvo antes del envío. Si no tienes acceso, escribe el borrador, la pregunta para pedir autorización y la acción que debe quedar en pausa.",
+          "pronto": "tienes las reglas de aprobación y silencio, el borrador, la pregunta para pedir autorización y el envío que queda pendiente."
         }
-      ]
+      ],
+      "sub": "El ensayo comprueba si se entendió la instrucción. Verificar la aprobación en la herramienta es un paso aparte."
     },
     {
       "tipo": "quiz",
@@ -169,23 +171,23 @@
         {
           "p": "¿Qué acción puede hacer por su cuenta al principio?",
           "opcoes": [
-            "Organizar las referencias en una lista que puedas revisar.",
             "Enviar una solicitud de pago por un acuerdo bien documentado.",
-            "Borrar archivos duplicados de la carpeta compartida."
+            "Borrar archivos duplicados de la carpeta compartida.",
+            "Organizar las referencias en una lista que puedas revisar."
           ],
-          "certa": 0,
+          "certa": 2,
           "explica": "Organizar las referencias es fácil de deshacer. Tú decides si se envía o se borra algo.",
           "ref": "fluxo"
         },
         {
-          "p": "Hay una regla permanente para una rutina que incluye una compra. ¿Cómo maneja Duet el pago?",
+          "p": "En una cuenta que permite hacer compras, ¿qué debe hacer Duet antes de pagar?",
           "opcoes": [
             "Usa el límite de horario para pagar sin interrupciones.",
             "Sigue pidiendo aprobación antes de pagar.",
             "Permite pagar cuando el correo de la tienda está conectado."
           ],
           "certa": 1,
-          "explica": "El pago sigue requiriendo aprobación aunque exista una regla o una rutina. Las reglas y el acceso por sí solos no autorizan el pago.",
+          "explica": "Aunque haya una regla o una rutina, el pago requiere aprobación. La opción de compra de Duet está disponible en EE. UU. en los planes Pro, Max y Ultra.",
           "ref": "passos"
         }
       ]

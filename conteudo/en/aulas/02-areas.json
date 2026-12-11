@@ -76,7 +76,7 @@
         {
           "de": "b",
           "para": "c",
-          "rot": "Ready"
+          "rot": "Creates"
         },
         {
           "de": "b",
@@ -116,7 +116,7 @@
         {
           "titulo": "Make",
           "texto": [
-            "Find finished work here, including documents, slide decks, dashboards, and financial models."
+            "Collects finished work, such as documents, slide decks, dashboards, and financial models."
           ]
         }
       ]
@@ -140,7 +140,7 @@
           "id": "e1",
           "titulo": "Explore the four areas",
           "min": "8 min",
-          "texto": "Map out four questions for one of your own requests. Where do you clarify it? Where do you track it? Where do you discuss it by topic? Where do you open the finished work?",
+          "texto": "Imagine four situations. You pick up a request, track a task that’s already been accepted, return to a conversation, and receive a finished presentation. Write down which area you’d use for each one. You can draw the map on paper.",
           "pronto": "you matched each question to the right area and identified where you’d look for a request for your decision."
         }
       ]
@@ -163,11 +163,11 @@
         {
           "p": "A presentation is ready. Where do you find it?",
           "opcoes": [
-            "In Make, in the finished work area.",
             "In Tasks, under new suggestions only.",
+            "In Make, in the finished work area.",
             "In any channel, because memory is shared."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "Make is where finished work goes. Shared memory doesn't turn every channel into a catalog.",
           "ref": "fluxo"
         }

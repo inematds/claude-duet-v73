@@ -101,7 +101,7 @@
         {
           "titulo": "Start small",
           "texto": [
-            "Apps already connected to Claude are available in Duet. Pick one that has what you need and authorize only the sources for the task."
+            "A connector links Duet to an authorized app. If your Claude account already has that connection, it carries over. Specify the source in your request and check what you can access in the app."
           ]
         },
         {
@@ -113,7 +113,8 @@
         {
           "titulo": "Hand back control",
           "texto": [
-            "Check which account and page are still open. Before handing control back to Duet, complete or cancel any purchases in progress and sign out of any accounts you want to keep private. Cookies and sessions stay in Duet’s browser."
+            "Check which account and page are still open. Before handing control back to Duet, complete or cancel any purchases in progress and sign out of any accounts you want to keep private. Cookies and sessions stay in Duet’s browser.",
+            "Duet purchases are available only in the US on Pro, Max, and Ultra plans. In Brazil, make the purchase yourself."
           ]
         },
         {
@@ -143,8 +144,8 @@
           "id": "e1",
           "titulo": "Check the source and browser control",
           "min": "8 min",
-          "texto": "Choose an authorized source and ask for a draft that cites it. To practice in the browser, ask Duet to open a public page and take control. Check that there’s no purchase in progress or personal account signed in, then hand back control. If you don’t have access to Duet, run the same checks on a public page in your own browser and write the draft.",
-          "pronto": "the draft cites the source, you found the passage it used, and you recorded your page check before handing back control or finishing the practice run."
+          "texto": "Create a draft using an authorized note and check the reference. To practice in the browser, open a public page and take control. Before handing back control, complete or cancel any unfinished purchases and sign out of any out-of-scope accounts. Without Duet, describe the handoff in a note.",
+          "pronto": "you checked the source excerpt and showed, in the browser or in a written rehearsal, that you completed or canceled all unfinished purchases and signed out of all out-of-scope accounts before handing back control."
         }
       ]
     },
@@ -155,11 +156,11 @@
         {
           "p": "Duet needs to sign in to a site open in the cloud browser. What's the safe action?",
           "opcoes": [
-            "Type your password in the main chat and delete it afterward.",
             "Use the secure sign-in request and take control.",
+            "Type your password in the main chat and delete it afterward.",
             "Share your password in a file and attach it to the task."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Use the secure sign-in request. Putting your password in the chat or an attachment makes it part of the task materials.",
           "ref": "fluxo"
         },
@@ -184,6 +185,11 @@
           "t": "Safety checklist",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
           "icone": "arquivo"
+        },
+        {
+          "t": "App access in the official documentation",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "icone": "link"
         }
       ]
     }

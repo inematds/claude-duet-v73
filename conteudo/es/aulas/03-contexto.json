@@ -138,8 +138,8 @@
           "id": "e1",
           "titulo": "Aprueba tu resumen de contexto",
           "min": "8 min",
-          "texto": "Pega el pedido de entrevista, responde sin incluir contraseñas ni datos sensibles y revisa el resumen. Si todavía no tienes acceso, responde las preguntas en una nota y haz la misma revisión.",
-          "pronto": "el resumen incluye tu prioridad, una fuente con su responsable y frecuencia de actualización, y lo que queda por confirmar."
+          "texto": "Pega la entrevista y responde sin datos sensibles. Revisa el resumen. Corrige lo necesario, di que lo apruebas y pide que lo guarde. Si no tienes acceso, escribe el resumen en una nota, revísalo y márcalo como aprobado.",
+          "pronto": "aprobaste un resumen con la prioridad, las fuentes, sus responsables y frecuencias, y marcaste lo que falta confirmar."
         }
       ]
     },
@@ -151,10 +151,10 @@
           "p": "El resumen indica que la persona equivocada actualiza el calendario. ¿Qué haces?",
           "opcoes": [
             "Guardas el resumen y esperas a que Duet se dé cuenta de la diferencia.",
-            "Borras del mapa toda mención a quién se encarga de actualizarlo.",
-            "Corriges la línea y pides otro resumen antes de guardarlo."
+            "Corriges la línea y pides otro resumen antes de guardarlo.",
+            "Borras del mapa toda mención a quién se encarga de actualizarlo."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "Haz la corrección antes de guardar. Si borras el campo, se pierde el dato de quién actualiza la fuente.",
           "ref": "fluxo"
         },

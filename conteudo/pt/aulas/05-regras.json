@@ -102,7 +102,8 @@
         {
           "titulo": "Pergunta antes",
           "texto": [
-            "Para enviar, pagar, assinar ou apagar, exija aprovação da ação específica. Allow once autoriza uma vez. Settings > Rules guarda instruções. Pagamentos ainda pedem aprovação."
+            "Para enviar, pagar, assinar ou apagar, exija aprovação da ação específica. Allow once autoriza uma vez. Settings > Rules guarda instruções. Pagamentos ainda pedem aprovação.",
+            "Regras no Duet orientam o comportamento. Use um controle de aprovação da ferramenta para aplicar o limite. Onde faltar esse controle, mantenha envio, pagamento, assinatura e exclusão sob sua execução manual."
           ]
         },
         {
@@ -125,7 +126,7 @@
         {
           "rot": "Ensaio de aprovação",
           "icone": "chat",
-          "conteudo": "Simule a revisão de uma cobrança. Combinado fictício: Bia enviaria a planilha na terça, e a planilha ainda não chegou. Prepare a mensagem com destinatário e assunto. Ao chegar à etapa de envio, mostre o que você faria e peça minha aprovação. Espere minha resposta. Este é um ensaio e não autoriza nenhum envio."
+          "conteudo": "Simule o acompanhamento de uma planilha pendente. Combinado fictício: Bia enviaria a planilha na terça, e a planilha ainda não chegou. Prepare a mensagem com destinatário e assunto. Ao chegar à etapa de envio, mostre o que você faria e peça minha aprovação. Espere minha resposta. Este é um ensaio e não autoriza nenhum envio."
         },
         {
           "rot": "Arquivo · regras/regras-base.md (tag aula5)",
@@ -157,10 +158,11 @@
           "id": "e1",
           "titulo": "Escreva suas regras",
           "min": "8 min",
-          "texto": "Adapte e cole suas instruções em Settings > Rules. Use a aprovação da ferramenta quando houver. Cole o ensaio de cobrança com o combinado fictício. Confira que ele deixou a mensagem como rascunho, pediu sua decisão e parou antes da etapa de envio. Sem acesso, escreva a decisão que a regra exige nesse cenário.",
-          "pronto": "você tem suas regras de aprovação e silêncio e registrou o rascunho, a pergunta e o ponto de parada antes de enviar."
+          "texto": "Adapte e cole suas instruções em Settings > Rules. Use a aprovação da ferramenta quando houver. Cole o ensaio de cobrança com o combinado fictício. Confira que ele deixou a mensagem como rascunho, pediu sua decisão e parou antes da etapa de envio. Sem acesso, escreva o rascunho, a pergunta de autorização e a ação que deve ficar parada.",
+          "pronto": "você tem as regras de aprovação e silêncio, o rascunho, a pergunta de autorização e a ação de envio que fica parada."
         }
-      ]
+      ],
+      "sub": "O ensaio confere se a instrução foi entendida. A verificação da aprovação na ferramenta é um passo separado."
     },
     {
       "tipo": "quiz",
@@ -169,23 +171,23 @@
         {
           "p": "Qual ação cabe na autonomia inicial?",
           "opcoes": [
-            "Separar referências numa lista que você pode revisar.",
             "Enviar a cobrança de um combinado bem documentado.",
-            "Apagar arquivos duplicados da pasta compartilhada."
+            "Apagar arquivos duplicados da pasta compartilhada.",
+            "Separar referências numa lista que você pode revisar."
           ],
-          "certa": 0,
+          "certa": 2,
           "explica": "Separar referências é fácil de desfazer. Enviar e apagar passam por sua decisão.",
           "ref": "fluxo"
         },
         {
-          "p": "Existe uma regra permanente para uma rotina com compra. Como o Duet trata o pagamento?",
+          "p": "Em uma conta com compras disponíveis, o que o Duet precisa fazer antes de pagar?",
           "opcoes": [
             "Usa o limite de horário para pagar sem interrupção.",
             "Ainda pede aprovação antes de pagar.",
             "Permite pagar quando o e-mail da loja está conectado."
           ],
           "certa": 1,
-          "explica": "A aprovação do pagamento continua necessária mesmo com regra ou rotina. Livro de regras e acesso não equivalem a pagamento autorizado.",
+          "explica": "Mesmo com regra ou rotina, o pagamento exige aprovação. A opção de comprar do Duet está disponível nos EUA no Pro, Max e Ultra.",
           "ref": "passos"
         }
       ]

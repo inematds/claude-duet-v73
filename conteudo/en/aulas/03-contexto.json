@@ -138,8 +138,8 @@
           "id": "e1",
           "titulo": "Approve your context summary",
           "min": "8 min",
-          "texto": "Paste the interview prompt, answer without sharing passwords or sensitive data, and review the summary. If you still don't have access, answer the questions in a note and review it the same way.",
-          "pronto": "the summary includes your priority, one source with its owner and update frequency, and anything that needs confirmation."
+          "texto": "Paste the interview and answer without sharing sensitive information. Review the summary. Make any needed corrections, then say you approve it and ask Duet to save it. If you don’t have access, write and review the summary in a note and mark it approved.",
+          "pronto": "you approved a summary with the priority, the sources, who’s responsible for them, and how often to check them. You marked what still needs confirmation."
         }
       ]
     },
@@ -151,10 +151,10 @@
           "p": "The summary says the wrong person maintains the calendar. What do you do?",
           "opcoes": [
             "Save the summary and wait for Duet to notice the difference.",
-            "Remove all mentions of who maintains the sources from the map.",
-            "Correct the line and ask for a new summary before saving it."
+            "Correct the line and ask for a new summary before saving it.",
+            "Remove all mentions of who maintains the sources from the map."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "Make the correction before saving. Removing the field leaves out who maintains the source.",
           "ref": "fluxo"
         },

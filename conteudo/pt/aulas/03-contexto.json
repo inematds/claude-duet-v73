@@ -138,8 +138,8 @@
           "id": "e1",
           "titulo": "Aprove seu resumo de contexto",
           "min": "8 min",
-          "texto": "Cole o pedido de entrevista, responda sem incluir senhas ou dados sensíveis e revise o resumo. Se ainda estiver sem acesso, responda às perguntas numa nota e faça a mesma revisão.",
-          "pronto": "o resumo contém sua prioridade, uma fonte com responsável e frequência, e o que precisa de confirmação."
+          "texto": "Cole a entrevista e responda sem dados sensíveis. Revise o resumo. Depois de corrigir o que for preciso, diga que aprova e peça para guardar. Sem acesso, escreva, revise e marque o resumo como aprovado numa nota.",
+          "pronto": "você aprovou um resumo com a prioridade, as fontes, seus responsáveis e frequências, marcando o que falta confirmar."
         }
       ]
     },
@@ -151,10 +151,10 @@
           "p": "O resumo atribuiu a manutenção da agenda à pessoa errada. O que você faz?",
           "opcoes": [
             "Guarda o resumo e espera o Duet perceber a diferença.",
-            "Apaga a menção a qualquer responsável do mapa.",
-            "Corrige a linha e pede outro resumo antes de guardar."
+            "Corrige a linha e pede outro resumo antes de guardar.",
+            "Apaga a menção a qualquer responsável do mapa."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "A correção precisa entrar antes de guardar. Apagar o campo tira justamente a informação que explica quem mantém a fonte.",
           "ref": "fluxo"
         },

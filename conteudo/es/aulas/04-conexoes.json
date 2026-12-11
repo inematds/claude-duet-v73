@@ -101,7 +101,7 @@
         {
           "titulo": "Empieza con poco",
           "texto": [
-            "También puedes usar las apps que ya están conectadas a Claude. Elige una que tenga lo que necesitas y autoriza solo las fuentes necesarias para la tarea."
+            "Un conector vincula Duet a una aplicación autorizada. Si tu cuenta de Claude ya tiene esa conexión, Duet la aprovecha. Especifica qué fuente debe usar y verifica a qué puedes acceder en la aplicación."
           ]
         },
         {
@@ -113,7 +113,8 @@
         {
           "titulo": "Devuelve el control",
           "texto": [
-            "Revisa qué cuenta y qué página quedan abiertas. Antes de devolverle el control a Duet, completa o cancela las compras en curso y cierra sesión en las cuentas a las que no quieres que tenga acceso. Las cookies y las sesiones quedan en su navegador."
+            "Revisa qué cuenta y qué página quedan abiertas. Antes de devolverle el control a Duet, completa o cancela las compras en curso y cierra sesión en las cuentas a las que no quieres que tenga acceso. Las cookies y las sesiones quedan en su navegador.",
+            "Las compras de Duet están disponibles solo en EE. UU. en los planes Pro, Max y Ultra. En Brasil, encárgate tú de la compra."
           ]
         },
         {
@@ -143,8 +144,8 @@
           "id": "e1",
           "titulo": "Verifica la fuente y el control del navegador",
           "min": "8 min",
-          "texto": "Elige una fuente autorizada y pide un borrador que la cite. Para practicar con el navegador, pide que abra una página pública y toma el control. Verifica que no haya compras en curso ni sesiones abiertas en cuentas personales. Luego devuelve el control. Si no tienes acceso a Duet, haz la misma revisión en tu propio navegador con una página pública y escribe el borrador.",
-          "pronto": "el borrador cita la fuente, encontraste en ella el fragmento utilizado y dejaste constancia de que revisaste la página antes de devolver el control o terminar la práctica."
+          "texto": "Haz un borrador con una nota autorizada y verifica la referencia. Para practicar en el navegador, abre una página pública y toma el control. Antes de devolverlo, completa o cancela las compras en curso y cierra sesión en las cuentas ajenas a la tarea. Si no tienes Duet, describe en una nota cómo devolverías el control.",
+          "pronto": "Verificaste el fragmento de la fuente y mostraste, en el navegador o en el ensayo escrito, que antes de devolver el control completaste o cancelaste todas las compras pendientes y cerraste sesión en todas las cuentas fuera del alcance."
         }
       ]
     },
@@ -155,11 +156,11 @@
         {
           "p": "Duet necesita iniciar sesión en un sitio abierto en el navegador en la nube. ¿Cuál es la acción segura?",
           "opcoes": [
-            "Escribe la contraseña en la conversación principal y bórrala después.",
             "Usa la solicitud de inicio de sesión seguro y toma el control.",
+            "Escribe la contraseña en la conversación principal y bórrala después.",
             "Comparte la contraseña en un archivo y adjúntalo a la tarea."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Usa la solicitud de inicio de sesión seguro. Si guardas la contraseña en el chat o en un archivo adjunto, queda entre los materiales de la tarea.",
           "ref": "fluxo"
         },
@@ -184,6 +185,11 @@
           "t": "Lista de verificación de seguridad",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
           "icone": "arquivo"
+        },
+        {
+          "t": "Acceso a aplicaciones en la documentación oficial",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "icone": "link"
         }
       ]
     }

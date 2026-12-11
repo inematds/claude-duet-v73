@@ -96,7 +96,8 @@
         {
           "titulo": "Habilidade",
           "texto": [
-            "Depois de uma entrega bem feita, peça “transforme isso numa skill”. A receita define a entrada, os passos, o entregável e os cuidados. Ajuste depois de um uso que mostrou uma lacuna."
+            "Depois de uma entrega bem feita, peça “transforme isso numa skill”. A receita define a entrada, os passos, o entregável e os cuidados. Ajuste depois de um uso que mostrou uma lacuna.",
+            "Ao pedir a skill, indique pessoa, período e fonte como entradas. Confirme que ela ficou disponível. Nas duas rodadas de teste, use as mesmas notas fictícias."
           ]
         },
         {
@@ -108,7 +109,7 @@
         {
           "titulo": "Faça as contas",
           "texto": [
-            "Na raiz do kit, Python 3 confere o formato da skill e conta as execuções planejadas. Os pesos do exemplo ajudam a comparar esforço. O consumo real está em Settings > Usage.",
+            "Opcional, na raiz do kit: Python 3 confere o formato da skill. O contador compara as execuções planejadas com o teto pessoal que você definiu. Use os pesos como estimativa de esforço e abra Settings > Usage para consultar o consumo real do plano.",
             "Frontmatter é o cabeçalho com nome e descrição. Kebab-case é o nome com palavras minúsculas ligadas por hífen, como promessas-da-semana."
           ]
         }
@@ -126,7 +127,12 @@
         {
           "rot": "Pedido de sexta",
           "icone": "chat",
-          "conteudo": "Toda sexta às 15h, no meu horário local, use a skill Promessas da semana nas notas de [fonte autorizada]. Liste só o que [meu nome] prometeu nesta semana. Mostre o trecho de origem e deixe a lista para minha revisão."
+          "conteudo": "Toda sexta às 15h, no meu horário local, use a skill promessas-da-semana nas notas de [fonte autorizada]. Liste só o que [meu nome] prometeu nesta semana. Mostre o trecho de origem e deixe a lista para minha revisão."
+        },
+        {
+          "rot": "Lembrete para copiar",
+          "icone": "chat",
+          "conteudo": "Toda sexta às 15h, no meu horário local, lembre-me de revisar a lista de promessas da semana."
         },
         {
           "rot": "Terminal · validar a skill",
@@ -162,8 +168,8 @@
           "id": "e1",
           "titulo": "Experimente a lista de promessas",
           "min": "8 min",
-          "texto": "Cole o ensaio e revise a lista. Peça uma skill Promessas da semana que receba pessoa, período e fonte. Rode com as mesmas notas, primeiro para Ana, depois para Rui. Adapte e cole o pedido de sexta. Confira se a rotina foi agendada e o próximo horário. Sem acesso, escreva as duas listas e o agendamento para testar depois.",
-          "pronto": "a lista de Ana tem prazo e fonte. A lista de Rui não tem promessa. O pedido de rotina tem hora, fonte e entregável. Se ativada, você conferiu o próximo horário."
+          "texto": "Cole o ensaio e revise. Peça ao Duet para transformá-lo na skill promessas-da-semana. Rode a skill pelo nome para Ana e Rui. Escolha rotina ou lembrete. Se agendar, confirme o próximo horário. Sem acesso, escreva as duas listas e o pedido.",
+          "pronto": "a lista de Ana tem prazo e fonte, e a de Rui fica sem promessa. Você escreveu um pedido de rotina ou lembrete. Se usou o Duet, testou a skill pelo nome. Se agendou, conferiu o próximo horário."
         }
       ]
     },
@@ -174,22 +180,22 @@
         {
           "p": "O que define o formato recorrente da lista de promessas?",
           "opcoes": [
-            "O dia da semana escolhido para repetir o trabalho.",
-            "O aviso proativo que verifica aplicativos conectados.",
-            "A skill com entradas, passos e entregável."
+            "A rotina com dia, hora e frequência de execução.",
+            "A skill com entradas, passos e entregável.",
+            "O brief que acompanha as fontes autorizadas."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "A skill guarda o procedimento e o formato. A rotina reserva o horário, e um check-in acompanha trabalho.",
           "ref": "fluxo"
         },
         {
           "p": "O que o exemplo do contador de rotinas mede?",
           "opcoes": [
-            "O total do plano semanal gasto pelo Duet.",
-            "Execuções planejadas diante do teto que você escolheu.",
-            "A duração da sessão de 5 h que sobrou no plano."
+            "Uso semanal já consumido no plano.",
+            "Tempo que sobrou na sessão de 5 h.",
+            "Total planejado comparado ao teto pessoal."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "O contador trabalha com seu planejamento. O consumo do plano aparece em Settings > Usage.",
           "ref": "passos"
         }

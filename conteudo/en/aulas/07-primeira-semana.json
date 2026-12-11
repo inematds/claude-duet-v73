@@ -103,7 +103,8 @@
         {
           "titulo": "Make a cut",
           "texto": [
-            "Go to Settings > Usage. Turn off the morning brief or check-ins if they aren’t helping. Stop routines that add noise or pause proactive work."
+            "Open Settings > Usage to check your plan usage.",
+            "To reduce background work, you can turn off the morning summary or checks, stop routines, or pause proactive work. For this exercise, use the pause request."
           ]
         },
         {
@@ -133,7 +134,7 @@
           "id": "e1",
           "titulo": "Wrap up your first week",
           "min": "8 min",
-          "texto": "Record your session and weekly totals in Settings > Usage. Judge the routine by what it delivers. After adjusting it, check the totals again. If you have no results or lack access, try this scenario. The Tuesday reminder helped you review an open item. The daily check only added noise. Decide what to keep or pause, and identify which limit to track for proactive work.",
+          "texto": "If you have usage history, note your session and weekly usage in Settings > Usage. Judge the routine by what it delivers. If you adjust it, check the next comparable period. If you have no history, try this scenario. The Tuesday reminder helped, and the daily check added noise. Decide what to keep and what limit to set for proactive work.",
           "pronto": "your review distinguishes the session and weekly limits, picks a routine, and names the specific change you’ll make and the source you’ll check."
         }
       ]
@@ -145,22 +146,22 @@
         {
           "p": "Which limit do the morning brief and proactive check-ins count toward?",
           "opcoes": [
-            "Only that day’s 5 h session.",
-            "Your plan’s weekly limit.",
-            "A separate usage allowance for scheduled work."
+            "It counts toward the Claude plan’s weekly limit.",
+            "It counts toward the 5 h session limit.",
+            "It counts toward a separate notification quota."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Proactive activity counts toward the weekly limit. The 5 h session has its own limit.",
           "ref": "passos"
         },
         {
           "p": "The check-in alert keeps coming, but it isn’t helping. What do you adjust?",
           "opcoes": [
-            "Turn off the alert and go back to Usage to see the effect.",
             "Make it more frequent so nothing gets missed.",
+            "Turn off the alert and go back to Usage to see the effect.",
             "Ask it to run in more apps to justify the alert."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "Turning off the alert cuts unnecessary work. Check your usage later and keep the tasks that deliver something useful.",
           "ref": "fluxo"
         }

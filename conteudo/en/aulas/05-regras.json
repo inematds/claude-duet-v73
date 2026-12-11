@@ -102,7 +102,8 @@
         {
           "titulo": "Ask first",
           "texto": [
-            "Require approval for each specific action before sending, paying, signing, or deleting. Allow once grants permission for one action. Settings > Rules stores instructions. Payments still require approval."
+            "Require approval for each specific action before sending, paying, signing, or deleting. Allow once grants permission for one action. Settings > Rules stores instructions. Payments still require approval.",
+            "Rules in Duet guide how it behaves. Use the tool’s approval control to enforce the limit. Where that control is unavailable, handle sending, payments, signing, and deletion yourself."
           ]
         },
         {
@@ -125,7 +126,7 @@
         {
           "rot": "Approval dry run",
           "icone": "chat",
-          "conteudo": "Simulate reviewing a follow-up. In this example, Bia agreed to send the spreadsheet on Tuesday, and it still hasn’t arrived. Draft the message with a recipient and subject line. When you reach the send step, show me what you would do and ask for my approval. Wait for my answer. This is a dry run. You don’t have permission to send anything."
+          "conteudo": "Simulate following up on a spreadsheet that’s still pending. In this scenario, Bia agreed to send the spreadsheet on Tuesday, and it hasn’t arrived yet. Draft the message with a recipient and subject line. When you reach the sending step, show me what you would do and ask for my approval. Wait for my reply. This is a rehearsal and does not authorize you to send anything."
         },
         {
           "rot": "File · regras/regras-base.md (tag aula5)",
@@ -157,10 +158,11 @@
           "id": "e1",
           "titulo": "Write your rules",
           "min": "8 min",
-          "texto": "Adapt your instructions and paste them into Settings > Rules. Use the tool’s approval option if it’s available. Paste the follow-up dry run with the sample agreement. Check that Claude kept the message as a draft, asked for your decision, and stopped before sending. If you don’t have access, write down the decision your rule calls for in this scenario.",
-          "pronto": "you have rules for when to ask for approval and when to stay quiet, and you’ve recorded the draft, the approval question, and where Claude stopped before sending."
+          "texto": "Adapt your instructions and paste them into Settings > Rules. Use the tool’s approval feature if available. Paste the follow-up exercise with the fictional agreement. Check that the agent kept the message as a draft, asked for your approval, and stopped before sending it. If you don’t have access, write the draft, the approval question, and the action that should wait for approval.",
+          "pronto": "you have the rules for approval and silence, the draft, the request for permission, and the send action waiting for approval."
         }
-      ]
+      ],
+      "sub": "The practice run checks whether Duet understood the instruction. Checking the approval setting in the tool is a separate step."
     },
     {
       "tipo": "quiz",
@@ -169,23 +171,23 @@
         {
           "p": "Which action can Duet take on its own to start?",
           "opcoes": [
-            "Organize references into a list you can review.",
             "Send a payment request for a well-documented agreement.",
-            "Delete duplicate files from the shared folder."
+            "Delete duplicate files from the shared folder.",
+            "Organize references into a list you can review."
           ],
-          "certa": 0,
+          "certa": 2,
           "explica": "Organizing references is easy to undo. You decide whether to send or delete.",
           "ref": "fluxo"
         },
         {
-          "p": "A standing rule covers a routine that includes a purchase. How does Duet handle the payment?",
+          "p": "If your account supports purchases, what does Duet need to do before paying?",
           "opcoes": [
             "It uses the allowed hours to make the payment without interrupting you.",
             "It still asks for approval before paying.",
             "It allows payment when the store’s email account is connected."
           ],
           "certa": 1,
-          "explica": "Payments still require approval even with a rule or routine in place. You approve the payment itself.",
+          "explica": "Payments require approval even when you have a rule or routine in place. Duet purchases are available in the US on Pro, Max, and Ultra.",
           "ref": "passos"
         }
       ]

@@ -138,10 +138,11 @@
           "id": "e1",
           "titulo": "Revise seu primeiro rascunho",
           "min": "8 min",
-          "texto": "Confirme o plano e o país de cobrança na sua conta Claude e compare com a disponibilidade na documentação oficial. Se for Team, confirme a ativação com a organização. Abra o Duet e cole o pedido com as notas fictícias. Sem acesso, anote o que falta confirmar e escreva seu próprio rascunho.",
+          "texto": "Confirme o plano e o país de cobrança na sua conta Claude e compare com a disponibilidade na <a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\">documentação oficial</a>. Se for Team, confirme a ativação com a organização. Abra o Duet e cole o pedido com as notas fictícias. Sem acesso, anote o que falta confirmar e escreva seu próprio rascunho.",
           "pronto": "você registrou a condição de acesso e conferiu que o rascunho cita a linha 1 como decisão e a linha 2 como proposta."
         }
-      ]
+      ],
+      "sub": "Abra o roteiro da primeira semana do kit. Leia o Dia 1 para saber o que revisar quando fizer a entrevista da aula de contexto."
     },
     {
       "tipo": "quiz",
@@ -151,10 +152,10 @@
           "p": "O que define se uma conta Team pode começar?",
           "opcoes": [
             "Onde o celular estava quando a conta foi aberta.",
-            "País de cobrança elegível e ativação na organização.",
-            "Ter instalado o aplicativo em todos os aparelhos."
+            "Ter instalado o aplicativo em todos os aparelhos.",
+            "País de cobrança elegível e ativação na organização."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "No Team a organização precisa ativar, e a elegibilidade segue o país de cobrança. Aparelho e localização momentânea não decidem.",
           "ref": "passos"
         },
@@ -162,10 +163,10 @@
           "p": "O que acontece quando você fecha o aplicativo?",
           "opcoes": [
             "As tarefas são encerradas automaticamente.",
-            "O Duet passa a usar os arquivos locais.",
-            "O trabalho pode continuar na nuvem."
+            "O trabalho pode continuar na nuvem.",
+            "O Duet passa a usar os arquivos locais."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "O Duet roda numa máquina na nuvem. Fechar a interface não encerra a máquina nem libera arquivos locais.",
           "ref": "fluxo"
         }

@@ -76,7 +76,7 @@
         {
           "de": "b",
           "para": "c",
-          "rot": "Pronto"
+          "rot": "Cria"
         },
         {
           "de": "b",
@@ -116,7 +116,7 @@
         {
           "titulo": "Make",
           "texto": [
-            "Reúne trabalhos prontos, como documentos, decks, painéis e modelos financeiros."
+            "Reúne trabalhos prontos, como documentos, apresentações de slides, painéis e modelos financeiros."
           ]
         }
       ]
@@ -140,7 +140,7 @@
           "id": "e1",
           "titulo": "Percorra as quatro áreas",
           "min": "8 min",
-          "texto": "Faça um mapa com quatro perguntas: onde esclareço o pedido, onde acompanho, onde converso por assunto e onde abro o trabalho pronto? Aplique a uma demanda sua.",
+          "texto": "Imagine quatro situações. Você retoma um pedido, acompanha uma tarefa já aceita, volta a conversar sobre o assunto e recebe uma apresentação pronta. Anote qual área serve para cada uma. Você pode fazer o mapa no papel.",
           "pronto": "você associou cada pergunta à área certa e indicou em qual delas procuraria um pedido de decisão."
         }
       ]
@@ -163,11 +163,11 @@
         {
           "p": "Uma apresentação ficou pronta. Onde você procura a entrega?",
           "opcoes": [
-            "Em Make, na área de trabalhos prontos.",
             "Em Tasks, apenas nas novas sugestões.",
+            "Em Make, na área de trabalhos prontos.",
             "Num canal qualquer, porque a memória é compartilhada."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "Make é a área de entregas prontas. A memória em comum não transforma qualquer canal em um catálogo.",
           "ref": "fluxo"
         }

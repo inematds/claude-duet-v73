@@ -138,10 +138,11 @@
           "id": "e1",
           "titulo": "Revisa tu primer borrador",
           "min": "8 min",
-          "texto": "Confirma el plan y el país de facturación de tu cuenta de Claude y consulta la disponibilidad en la documentación oficial. Si tienes el plan Team, confirma la activación con tu organización. Abre Duet y pega la solicitud con las notas ficticias. Si no tienes acceso, anota lo que falta confirmar y escribe tu propio borrador.",
+          "texto": "Confirma el plan y el país de facturación en tu cuenta de Claude y compáralos con la disponibilidad que indica la <a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\">documentación oficial</a>. Si tienes Team, confirma la activación con tu organización. Abre Duet y pega la solicitud con las notas ficticias. Si no tienes acceso, anota qué falta confirmar y escribe tu propio borrador.",
           "pronto": "registraste las condiciones de acceso y verificaste que el borrador cita la línea 1 como decisión y la línea 2 como propuesta."
         }
-      ]
+      ],
+      "sub": "Abre la guía de la primera semana del kit. Lee el Día 1 para saber qué revisar cuando hagas la entrevista de la clase de contexto."
     },
     {
       "tipo": "quiz",
@@ -151,10 +152,10 @@
           "p": "¿Qué determina si una cuenta Team puede empezar a usar Duet?",
           "opcoes": [
             "Dónde estaba el teléfono cuando se abrió la cuenta.",
-            "Que el país de facturación sea elegible y que la organización active Duet.",
-            "Haber instalado la aplicación en todos los dispositivos."
+            "Haber instalado la aplicación en todos los dispositivos.",
+            "Que el país de facturación sea elegible y que la organización active Duet."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "En Team, la organización debe activar Duet y la disponibilidad depende del país de facturación. El dispositivo y tu ubicación en ese momento no influyen.",
           "ref": "passos"
         },
@@ -162,10 +163,10 @@
           "p": "¿Qué pasa cuando cierras la aplicación?",
           "opcoes": [
             "Las tareas se cierran automáticamente.",
-            "Duet empieza a usar los archivos locales.",
-            "El trabajo puede seguir en la nube."
+            "El trabajo puede seguir en la nube.",
+            "Duet empieza a usar los archivos locales."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "Duet funciona en una máquina en la nube. Cerrar la interfaz no apaga la máquina ni le da acceso a tus archivos locales.",
           "ref": "fluxo"
         }

@@ -76,7 +76,7 @@
         {
           "de": "b",
           "para": "c",
-          "rot": "Listo"
+          "rot": "Crea"
         },
         {
           "de": "b",
@@ -116,7 +116,7 @@
         {
           "titulo": "Make",
           "texto": [
-            "Reúne trabajos terminados, como documentos, presentaciones, paneles y modelos financieros."
+            "Reúne trabajos terminados, como documentos, presentaciones de diapositivas, paneles y modelos financieros."
           ]
         }
       ]
@@ -140,7 +140,7 @@
           "id": "e1",
           "titulo": "Recorre las cuatro áreas",
           "min": "8 min",
-          "texto": "Haz un mapa con cuatro preguntas: ¿dónde aclaro el pedido, dónde sigo su avance, dónde converso por tema y dónde abro el trabajo terminado? Aplícalo a una tarea tuya.",
+          "texto": "Imagina cuatro situaciones. Retomas un pedido, sigues una tarea ya aceptada, vuelves a conversar sobre el tema y recibes una presentación lista. Anota qué área sirve para cada una. Puedes hacer el mapa en papel.",
           "pronto": "asociaste cada pregunta con el área correspondiente e indicaste en cuál buscarías una decisión pendiente."
         }
       ]
@@ -163,11 +163,11 @@
         {
           "p": "Una presentación está lista. ¿Dónde buscas la entrega?",
           "opcoes": [
-            "En Make, en el área de trabajos terminados.",
             "En Tasks, solo en las sugerencias nuevas.",
+            "En Make, en el área de trabajos terminados.",
             "En cualquier canal, porque la memoria es compartida."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "Make es el área de entregas listas. La memoria compartida no convierte cualquier canal en un catálogo.",
           "ref": "fluxo"
         }

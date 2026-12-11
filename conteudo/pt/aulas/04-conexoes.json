@@ -101,7 +101,7 @@
         {
           "titulo": "Comece pequeno",
           "texto": [
-            "Apps conectados ao Claude vêm junto. Escolha um que tenha o que você precisa e autorize só as fontes da tarefa."
+            "Um conector liga o Duet a um aplicativo autorizado. Quando a conta Claude já tem essa conexão, ela vem junto. Delimite a fonte no pedido e confira o acesso disponível no aplicativo."
           ]
         },
         {
@@ -113,7 +113,8 @@
         {
           "titulo": "Devolva o controle",
           "texto": [
-            "Confira a conta e a página que ficam abertas. Antes de devolver o controle ao Duet, finalize ou cancele compras em andamento e saia das contas que quer manter fora do alcance. Cookies e sessões ficam no navegador dele."
+            "Confira a conta e a página que ficam abertas. Antes de devolver o controle ao Duet, finalize ou cancele compras em andamento e saia das contas que quer manter fora do alcance. Cookies e sessões ficam no navegador dele.",
+            "Compras do Duet estão disponíveis apenas nos EUA nos planos Pro, Max e Ultra. No Brasil, trate a compra como ação sua."
           ]
         },
         {
@@ -143,8 +144,8 @@
           "id": "e1",
           "titulo": "Confira a fonte e o controle",
           "min": "8 min",
-          "texto": "Escolha uma fonte autorizada e peça um rascunho com sua referência. Para praticar no navegador, peça uma página pública e assuma o controle. Verifique que não há compra aberta ou conta pessoal conectada, depois devolva o controle. Sem acesso ao Duet, faça a mesma conferência num navegador seu, com uma página pública, e escreva o rascunho.",
-          "pronto": "o rascunho aponta à referência, você encontrou nela o trecho usado e registrou a checagem da página antes de devolver o controle ou terminar o ensaio."
+          "texto": "Faça um rascunho com uma nota autorizada e confira a referência. Para treinar no navegador, abra uma página pública e assuma o controle. Antes de devolver o controle, finalize ou cancele compras abertas e saia de contas fora do escopo. Sem Duet, descreva essa devolução numa nota.",
+          "pronto": "você conferiu o trecho da fonte e mostrou, no navegador ou no ensaio escrito, que nenhuma compra em andamento nem conta fora do escopo ficou aberta ao devolver o controle."
         }
       ]
     },
@@ -155,11 +156,11 @@
         {
           "p": "O Duet precisa entrar num site aberto no navegador na nuvem. Qual é a ação segura?",
           "opcoes": [
-            "Digite a senha na conversa principal e apague depois.",
             "Use o pedido de login seguro e assuma o controle.",
+            "Digite a senha na conversa principal e apague depois.",
             "Compartilhe a senha num arquivo e anexe à tarefa."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Use o pedido seguro. Guardar a senha no chat ou num anexo a coloca no material da tarefa.",
           "ref": "fluxo"
         },
@@ -184,6 +185,11 @@
           "t": "Checklist de segurança",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
           "icone": "arquivo"
+        },
+        {
+          "t": "Acesso a aplicativos na documentação oficial",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "icone": "link"
         }
       ]
     }

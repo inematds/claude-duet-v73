@@ -138,10 +138,11 @@
           "id": "e1",
           "titulo": "Review your first draft",
           "min": "8 min",
-          "texto": "Check your plan and billing country in your Claude account. Compare them with the availability listed in the official documentation. If you’re on Team, confirm with your organization that Duet is enabled. Open Duet and paste the prompt with the sample notes. If you don’t have access, write down what you still need to confirm and draft your own response.",
+          "texto": "Confirm your Claude account plan and billing country, then check availability in the <a href=\"https://support.claude.com/en/articles/17631495-get-started-with-claude-duet\">official documentation</a>. If you’re on Team, confirm with your organization that Duet is enabled. Open Duet and paste the request with the sample notes. If you don’t have access, write down what you still need to confirm and draft it yourself.",
           "pronto": "you recorded whether you have access and checked that the draft cites line 1 as a decision and line 2 as a proposal."
         }
-      ]
+      ],
+      "sub": "Open the kit’s first-week guide. Read Day 1 so you know what to review when you do the interview in the context lesson."
     },
     {
       "tipo": "quiz",
@@ -151,10 +152,10 @@
           "p": "What determines whether a Team account can get started?",
           "opcoes": [
             "Where your phone was when you opened the account.",
-            "An eligible billing country and activation by the organization.",
-            "Whether you installed the app on all your devices."
+            "Whether you installed the app on all your devices.",
+            "An eligible billing country and activation by the organization."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "On Team, your organization must enable Duet, and eligibility depends on your billing country. Your device and current location don’t affect eligibility.",
           "ref": "passos"
         },
@@ -162,10 +163,10 @@
           "p": "What happens when you close the app?",
           "opcoes": [
             "Tasks end automatically.",
-            "Duet starts using your local files.",
-            "Work can continue in the cloud."
+            "Work can continue in the cloud.",
+            "Duet starts using your local files."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "Duet runs on a computer in the cloud. Closing the app leaves that computer running and gives Duet no access to your local files.",
           "ref": "fluxo"
         }

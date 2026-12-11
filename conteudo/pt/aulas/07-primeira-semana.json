@@ -103,7 +103,8 @@
         {
           "titulo": "Faça um corte",
           "texto": [
-            "Veja Settings > Usage. Desligue o brief da manhã ou os check-ins quando não ajudarem. Pare rotinas que trouxeram ruído ou pause o trabalho proativo."
+            "Abra Settings > Usage para conferir o consumo do plano.",
+            "Para reduzir trabalho em segundo plano, você pode desligar o resumo da manhã ou as checagens, parar rotinas ou pausar o trabalho proativo. Neste exercício, use o pedido de pausa."
           ]
         },
         {
@@ -133,7 +134,7 @@
           "id": "e1",
           "titulo": "Feche sua primeira semana",
           "min": "8 min",
-          "texto": "Anote os totais de sessão e semana em Settings > Usage (Configurações > Uso). Avalie a rotina pela entrega e, depois de ajustar, confira os totais novamente. Sem resultados ou acesso, ensaie: o lembrete de terça ajudou a revisar uma pendência e a conferência diária só trouxe ruído. Escolha o que manter ou pausar e indique qual limite acompanha o trabalho proativo.",
+          "texto": "Com histórico, anote o uso da sessão e da semana em Settings > Usage. Avalie a rotina pela entrega. Se ajustar, confira o próximo período comparável. Sem histórico, ensaie: o lembrete de terça ajudou e a conferência diária trouxe ruído. Decida o que manter e qual limite acompanha o trabalho proativo.",
           "pronto": "sua revisão separa sessão e semana, escolhe uma rotina e indica o ajuste concreto e a fonte que vai verificar."
         }
       ]
@@ -145,22 +146,22 @@
         {
           "p": "Onde contam o brief da manhã e os check-ins proativos?",
           "opcoes": [
-            "Apenas na sessão de 5 h daquele dia.",
-            "No limite semanal do plano.",
-            "Em um saldo de uso reservado a agendamentos."
+            "No limite semanal do plano Claude.",
+            "No limite da sessão de 5 h.",
+            "Em uma cota separada de avisos."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "A atividade proativa pesa no semanal. A sessão de 5 h é outro limite.",
           "ref": "passos"
         },
         {
           "p": "O aviso de checagem está chegando sem ajudar. O que você ajusta?",
           "opcoes": [
-            "Desliga o aviso e volta a Usage para avaliar.",
             "Aumenta a frequência para garantir que nada se perca.",
+            "Desliga o aviso e volta a Usage para avaliar.",
             "Pede que rode em mais aplicativos para justificar o aviso."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "Desligar o aviso corta trabalho dispensável. Confira depois o uso e permaneça com as tarefas que trazem uma entrega útil.",
           "ref": "fluxo"
         }
