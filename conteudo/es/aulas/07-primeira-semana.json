@@ -104,7 +104,7 @@
           "titulo": "Reduce el uso",
           "texto": [
             "Abre Settings > Usage para revisar el consumo del plan.",
-            "Para reducir el trabajo en segundo plano, puedes desactivar el resumen de la mañana o las verificaciones, detener rutinas o pausar el trabajo proactivo. En este ejercicio, usa la solicitud de pausa."
+            "Para reducir el trabajo en segundo plano, puedes desactivar el resumen de la mañana o las revisiones, detener rutinas o pausar el trabajo proactivo. Si decides pausar una rutina, usa la solicitud de pausa."
           ]
         },
         {
@@ -134,7 +134,7 @@
           "id": "e1",
           "titulo": "Cierra tu primera semana",
           "min": "8 min",
-          "texto": "Si tienes historial, anota el uso de la sesión y de la semana en Settings > Usage. Evalúa la rutina según lo que entregó. Si la ajustas, revisa el siguiente período comparable. Si no tienes historial, imagina que el recordatorio del martes te ayudó y la revisión diaria te distrajo. Decide qué mantener y qué límite poner al trabajo proactivo.",
+          "texto": "Si tienes historial, anota el uso de la sesión y de la semana en Settings > Usage. Evalúa la rutina por lo que entrega. Si haces un ajuste, anota cuándo volverás a Usage para comparar un período equivalente. Si no tienes historial, practica con este caso. El recordatorio del martes ayudó y la revisión diaria generó ruido. Decide qué mantener y qué límite poner al trabajo proactivo.",
           "pronto": "separaste la sesión y la semana. Anotaste qué rutina mantener, ajustar o pausar, por qué y qué resultado vas a revisar."
         }
       ]

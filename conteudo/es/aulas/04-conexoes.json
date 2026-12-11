@@ -144,8 +144,8 @@
           "id": "e1",
           "titulo": "Verifica la fuente y el control del navegador",
           "min": "8 min",
-          "texto": "Usa la nota ficticia de la lección 1. Escribe o pide un borrador y revisa el fragmento citado. Para practicar la devolución del control, indica qué cerrar. Si usas el navegador de Duet, toma el control en una página pública. Finaliza o cancela las compras abiertas y cierra sesión en las cuentas que queden fuera de la tarea antes de devolver el control.",
-          "pronto": "Verificaste el fragmento de la fuente y mostraste, en el navegador o en el ensayo escrito, que antes de devolver el control completaste o cancelaste todas las compras pendientes y cerraste sesión en todas las cuentas fuera del alcance."
+          "texto": "Indica si usarías un conector o un navegador para acceder a una fuente autorizada y por qué. Con la nota ficticia de la lección 1, escribe un borrador y verifica la referencia. Practica cómo devolver el control. Antes de hacerlo, completa o cancela las compras en curso y cierra sesión en las cuentas que queden fuera del alcance.",
+          "pronto": "Justificaste la forma de acceso, verificaste la fuente y mostraste que no quedaría abierta ninguna compra pendiente ni ninguna cuenta fuera del alcance al devolver el control."
         }
       ]
     },

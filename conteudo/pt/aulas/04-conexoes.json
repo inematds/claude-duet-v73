@@ -144,8 +144,8 @@
           "id": "e1",
           "titulo": "Confira a fonte e o controle",
           "min": "8 min",
-          "texto": "Use a nota fictícia da aula 1. Escreva ou peça um rascunho e confira o trecho citado. Para ensaiar a devolução, diga o que fechar. Se usar o navegador do Duet, assuma em página pública. Finalize ou cancele compras abertas e saia de contas fora do escopo antes de devolver.",
-          "pronto": "você conferiu o trecho da fonte e mostrou, no navegador ou no ensaio escrito, que nenhuma compra em andamento nem conta fora do escopo ficou aberta ao devolver o controle."
+          "texto": "Indique se usaria conector ou navegador para uma fonte autorizada e por quê. Com a nota fictícia da aula 1, escreva um rascunho e confira a referência. Ensaie a devolução: antes de devolver, finalize ou cancele compras em andamento e saia de contas fora do escopo.",
+          "pronto": "você justificou a forma de acesso, conferiu a fonte e mostrou que nenhuma compra pendente nem conta fora do escopo ficaria aberta ao devolver o controle."
         }
       ]
     },

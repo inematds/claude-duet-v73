@@ -104,7 +104,7 @@
           "titulo": "Faça um corte",
           "texto": [
             "Abra Settings > Usage para conferir o consumo do plano.",
-            "Para reduzir trabalho em segundo plano, você pode desligar o resumo da manhã ou as checagens, parar rotinas ou pausar o trabalho proativo. Neste exercício, use o pedido de pausa."
+            "Para reduzir trabalho em segundo plano, você pode desligar o resumo da manhã ou as checagens, parar rotinas ou pausar o trabalho proativo. Se decidir pausar uma rotina, use o pedido de pausa."
           ]
         },
         {
@@ -134,7 +134,7 @@
           "id": "e1",
           "titulo": "Feche sua primeira semana",
           "min": "8 min",
-          "texto": "Com histórico, anote o uso da sessão e da semana em Settings > Usage. Avalie a rotina pela entrega. Se ajustar, confira o próximo período comparável. Sem histórico, ensaie: o lembrete de terça ajudou e a conferência diária trouxe ruído. Decida o que manter e qual limite acompanha o trabalho proativo.",
+          "texto": "Com histórico, anote o uso da sessão e da semana em Settings > Usage. Avalie a rotina pela entrega. Se ajustar, anote quando voltará a Usage para comparar um período equivalente. Sem histórico, ensaie: o lembrete de terça ajudou e a conferência diária trouxe ruído. Decida o que manter e qual limite acompanha o trabalho proativo.",
           "pronto": "você separou sessão e semana e registrou qual rotina manter, ajustar ou pausar, por qual motivo e que resultado vai rever."
         }
       ]
