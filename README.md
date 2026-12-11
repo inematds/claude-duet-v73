@@ -16,3 +16,9 @@ Sete aulas abertas do INEMA Learning v7.3. Aprenda a passar contexto, conectar f
 6. ⚙️ Confira com `python3 validar.py --links` e repita com `--lang en` e `--lang es`. Rode o portão da skill `formato-curso-v73` com `node ~/.agents/skills/formato-curso-v73/scripts/conferir-tela.cjs .`.
 
 [Documentação oficial da Anthropic](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) · INEMA.CLUB, aberto e gratuito.
+
+## Mais no INEMA.CLUB
+
+- [Ficha completa deste curso](https://www.inema.club/cursos/399-claude-duet-o-claude-que-adianta-o-trabalho-sem-decidir-por-voce/)
+- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://www.inema.club/cursos/)
