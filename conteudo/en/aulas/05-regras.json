@@ -123,6 +123,11 @@
           "conteudo": "Start with a draft and cite the source. Ask me to approve the specific action before you send, pay, sign, or delete anything. Use my local time and stay quiet from 18h to 9h. Stay quiet on Saturdays and Sundays. You can organize authorized references and save drafts if those changes can be undone. If you’re missing permission or evidence, wait for my decision."
         },
         {
+          "rot": "Approval dry run",
+          "icone": "chat",
+          "conteudo": "Simulate reviewing a follow-up. In this example, Bia agreed to send the spreadsheet on Tuesday, and it still hasn’t arrived. Draft the message with a recipient and subject line. When you reach the send step, show me what you would do and ask for my approval. Wait for my answer. This is a dry run. You don’t have permission to send anything."
+        },
+        {
           "rot": "File · regras/regras-base.md (tag aula5)",
           "icone": "arquivo",
           "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nDepois de colar, ajuste os controles disponíveis para brief, check-ins e rotinas. As linhas são instruções de trabalho. Use aprovações e limites da ferramenta onde estiverem disponíveis."
@@ -152,8 +157,8 @@
           "id": "e1",
           "titulo": "Write your rules",
           "min": "8 min",
-          "texto": "Adapt the template, paste it into Settings > Rules, and confirm your local time. Use the tool’s approval controls if available. Do a test run by asking for a draft payment reminder. Check that it’s held for your review. If you don’t have access, note in the rule where the tool should stop before sending. If you use Python 3, run the example in the kit folder.",
-          "pronto": "you have one reversible action that’s allowed, four actions that need approval, a rule for when to stay silent, and a clear point to stop before sending."
+          "texto": "Adapt your instructions and paste them into Settings > Rules. Use the tool’s approval option if it’s available. Paste the follow-up dry run with the sample agreement. Check that Claude kept the message as a draft, asked for your decision, and stopped before sending. If you don’t have access, write down the decision your rule calls for in this scenario.",
+          "pronto": "you have rules for when to ask for approval and when to stay quiet, and you’ve recorded the draft, the approval question, and where Claude stopped before sending."
         }
       ]
     },

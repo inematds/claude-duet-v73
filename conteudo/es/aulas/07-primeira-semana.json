@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Cierra tu primera semana",
           "min": "8 min",
-          "texto": "Si tu rutina ya se ejecutó, revisa el consumo en Settings > Usage (Configuración > Uso) y compáralo con lo que entregó. Si todavía no se ejecutó o no tienes acceso, haz una prueba con este caso: el recordatorio del martes ayudó a revisar un pendiente y la revisión diaria generó avisos que nadie usó. Elige qué mantener o pausar e indica qué límite se aplica al trabajo proactivo.",
+          "texto": "Anota los totales de la sesión y de la semana en Settings > Usage. Evalúa la rutina por lo que entrega. Después de ajustarla, vuelve a revisar los totales. Si no tienes resultados o acceso, haz un ensayo. El recordatorio del martes ayudó a revisar un pendiente y la revisión diaria solo generó ruido. Elige qué mantener o pausar e indica qué límite se aplica al trabajo proactivo.",
           "pronto": "tu revisión distingue el límite por sesión del semanal, elige una rutina e indica qué ajuste harás y qué fuente revisarás."
         }
       ]

@@ -108,7 +108,8 @@
         {
           "titulo": "Do the math",
           "texto": [
-            "From the kit’s root folder, use Python 3 to check the skill format and count planned runs. The weights in the example help you compare effort. See actual usage in Settings > Usage."
+            "From the kit’s root folder, use Python 3 to check the skill format and count planned runs. The weights in the example help you compare effort. See actual usage in Settings > Usage.",
+            "Frontmatter is the header with the name and description. Kebab-case means using lowercase words joined by hyphens, as in promessas-da-semana."
           ]
         }
       ]
@@ -125,7 +126,7 @@
         {
           "rot": "Friday request",
           "icone": "chat",
-          "conteudo": "Every Friday at 3 p.m. my local time, use the Weekly Promises skill on the notes from [authorized source]. List what I promised, quote the relevant passage, and leave the list for my review."
+          "conteudo": "Every Friday at 3 p.m. in my local time, use the Weekly Promises skill on the notes from [authorized source]. List only what [my name] promised this week. Include the relevant excerpt from the source and leave the list for me to review."
         },
         {
           "rot": "Terminal · validate the skill",
@@ -161,8 +162,8 @@
           "id": "e1",
           "titulo": "Try the list of promises",
           "min": "8 min",
-          "texto": "Paste in your test run, review the list, and ask Duet to turn it into the Weekly Promises skill. Ask Duet to run the skill on the same notes and check the result. Adapt and paste the Friday request. Check with Duet that the routine is scheduled and when it will run next. If you don’t have access, write the list and the same scheduling request so you can test them later.",
-          "pronto": "the list includes the promise, its deadline, and its source, and lists Rui’s request separately. The scheduling request specifies the time, source, and expected result. If you enabled the routine, you checked when it will run next."
+          "texto": "Paste the practice prompt and review the list. Ask for a Weekly Promises skill that takes a person, a time period, and a source. Run it with the same notes, first for Ana, then for Rui. Adapt and paste the Friday request. Check that the routine was scheduled and confirm the next run time. If you lack access, write both lists and the schedule to test later.",
+          "pronto": "Ana’s list has a deadline and a source. Rui’s list has no promises. The routine request includes a time, a source, and a deliverable. If you enabled the routine, you checked the next run time."
         }
       ]
     },

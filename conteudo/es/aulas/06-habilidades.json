@@ -108,7 +108,8 @@
         {
           "titulo": "Haz las cuentas",
           "texto": [
-            "En la raíz del kit, Python 3 verifica el formato de la skill y cuenta las ejecuciones planificadas. Los pesos del ejemplo ayudan a comparar el esfuerzo. Puedes ver el consumo real en Settings > Usage."
+            "En la raíz del kit, Python 3 verifica el formato de la skill y cuenta las ejecuciones planificadas. Los pesos del ejemplo ayudan a comparar el esfuerzo. Puedes ver el consumo real en Settings > Usage.",
+            "Frontmatter es el encabezado con el nombre y la descripción. Kebab-case es un nombre con palabras en minúsculas unidas por guiones, como promesas-de-la-semana."
           ]
         }
       ]
@@ -125,7 +126,7 @@
         {
           "rot": "Solicitud del viernes",
           "icone": "chat",
-          "conteudo": "Todos los viernes a las 15 h, en mi horario local, usa la skill Promesas de la semana con las notas de [fuente autorizada]. Enumera lo que prometí, muestra el fragmento original y deja la lista para que yo la revise."
+          "conteudo": "Todos los viernes a las 15 h, en mi horario local, usa la skill Promesas de la semana con las notas de [fuente autorizada]. Enumera solo lo que [mi nombre] prometió esta semana. Muestra el fragmento original y deja la lista para que la revise."
         },
         {
           "rot": "Terminal · validar la skill",
@@ -161,8 +162,8 @@
           "id": "e1",
           "titulo": "Prueba la lista de promesas",
           "min": "8 min",
-          "texto": "Pega el pedido de prueba, revisa la lista y pídele a Duet que convierta el pedido en la skill Promesas de la semana. Pídele que ejecute la skill con las mismas notas y revisa el resultado. Adapta y pega el pedido para el viernes. Confirma con Duet si la rutina quedó programada y cuándo se ejecutará la próxima vez. Si no tienes acceso, escribe la lista y el mismo pedido de programación para probarlo después.",
-          "pronto": "la lista cita la promesa con su plazo y fuente, y presenta por separado el pedido de Rui. El pedido de programación indica la hora, la fuente y el resultado esperado. Si activaste la rutina, confirmaste cuándo se ejecutará la próxima vez."
+          "texto": "Pega el ensayo y revisa la lista. Pide una skill llamada Promesas de la semana que reciba la persona, el período y la fuente. Ejecútala con las mismas notas, primero para Ana y luego para Rui. Adapta y pega la solicitud del viernes. Comprueba que la rutina esté programada y revisa el próximo horario. Si no tienes acceso, escribe las dos listas y la programación para probarlas después.",
+          "pronto": "La lista de Ana tiene fecha límite y fuente. La de Rui no tiene ninguna promesa. La solicitud de la rutina incluye hora, fuente y entregable. Si la activaste, comprobaste el próximo horario."
         }
       ]
     },

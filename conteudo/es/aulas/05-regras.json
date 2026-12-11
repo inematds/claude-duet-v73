@@ -123,6 +123,11 @@
           "conteudo": "Empieza con un borrador e indica la fuente. Pídeme que apruebe la acción específica antes de enviar, pagar, firmar o borrar. Usa mi horario local y mantén el silencio de las 18h a las 9h. Mantén el silencio también los sábados y domingos. Puedes organizar referencias autorizadas y guardar borradores cuyos cambios se puedan deshacer. Si falta un permiso o evidencia, espera a que yo decida."
         },
         {
+          "rot": "Simulación de aprobación",
+          "icone": "chat",
+          "conteudo": "Simula la revisión de un cobro. Acuerdo ficticio: Bia iba a enviar la hoja de cálculo el martes y todavía no la ha enviado. Prepara el mensaje con destinatario y asunto. Al llegar al paso de envío, muéstrame qué harías y pídeme aprobación. Espera mi respuesta. Esta simulación no autoriza ningún envío."
+        },
+        {
           "rot": "Archivo · regras/regras-base.md (etiqueta aula5)",
           "icone": "arquivo",
           "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nDepois de colar, ajuste os controles disponíveis para brief, check-ins e rotinas. As linhas são instruções de trabalho. Use aprovações e limites da ferramenta onde estiverem disponíveis."
@@ -152,8 +157,8 @@
           "id": "e1",
           "titulo": "Escribe tus reglas",
           "min": "8 min",
-          "texto": "Adapta la plantilla, pégala en Settings > Rules y confirma la hora local. Usa el control de aprobación de la herramienta si está disponible. Haz una prueba: pide un borrador de cobro y comprueba que quede pendiente de tu revisión. Si no tienes acceso, indica en la regla en qué punto debe detenerse el envío. Si usas Python 3, ejecuta el ejemplo en la carpeta del kit.",
-          "pronto": "tienes una acción reversible permitida, cuatro acciones que requieren aprobación, una regla de silencio y un punto de parada antes de enviar."
+          "texto": "Adapta y pega tus instrucciones en Settings > Rules. Usa la opción de aprobación de la herramienta cuando esté disponible. Pega la simulación del cobro con el acuerdo ficticio. Comprueba que dejó el mensaje como borrador, te pidió que decidieras y se detuvo antes del paso de envío. Si no tienes acceso, escribe la decisión que exige la regla en este caso.",
+          "pronto": "tienes tus reglas de aprobación y silencio y registraste el borrador, la pregunta y el punto en que se detuvo antes del envío."
         }
       ]
     },

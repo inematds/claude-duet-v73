@@ -138,7 +138,7 @@
           "id": "e1",
           "titulo": "Revise seu primeiro rascunho",
           "min": "8 min",
-          "texto": "Anote seu plano e país de cobrança. Se for Team, confira se a organização ativou. Abra o Duet com a conta Claude e cole o pedido com as notas fictícias. Sem acesso, escreva você mesmo o rascunho e use as notas como gabarito.",
+          "texto": "Confirme o plano e o país de cobrança na sua conta Claude e compare com a disponibilidade na documentação oficial. Se for Team, confirme a ativação com a organização. Abra o Duet e cole o pedido com as notas fictícias. Sem acesso, anote o que falta confirmar e escreva seu próprio rascunho.",
           "pronto": "você registrou a condição de acesso e conferiu que o rascunho cita a linha 1 como decisão e a linha 2 como proposta."
         }
       ]
@@ -179,6 +179,11 @@
           "t": "Roteiro da primeira semana",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
           "icone": "arquivo"
+        },
+        {
+          "t": "Disponibilidade e acesso na documentação oficial",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "icone": "link"
         }
       ]
     }

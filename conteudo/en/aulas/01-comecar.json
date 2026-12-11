@@ -138,7 +138,7 @@
           "id": "e1",
           "titulo": "Review your first draft",
           "min": "8 min",
-          "texto": "Write down your plan and billing country. If you’re on Team, check whether your organization enabled access. Open Duet with your Claude account and paste the prompt with the fictional notes. If you don’t have access, write the draft yourself and check it against the notes.",
+          "texto": "Check your plan and billing country in your Claude account. Compare them with the availability listed in the official documentation. If you’re on Team, confirm with your organization that Duet is enabled. Open Duet and paste the prompt with the sample notes. If you don’t have access, write down what you still need to confirm and draft your own response.",
           "pronto": "you recorded whether you have access and checked that the draft cites line 1 as a decision and line 2 as a proposal."
         }
       ]
@@ -179,6 +179,11 @@
           "t": "Your first-week plan",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
           "icone": "arquivo"
+        },
+        {
+          "t": "Availability and access in the official documentation",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "icone": "link"
         }
       ]
     }

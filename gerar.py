@@ -773,7 +773,7 @@ def pagina_inicio(curso, aulas, ui, lang):
             + f'<div class="aula-hero com-img ini-hero"><div class="ah-txt"><nav class="pontos" aria-label="{attr(ui["aulas"])}">{pontos}</nav>'
             + f'<p class="kicker">{p["kicker"]}</p><h1>{p["titulo"]}</h1><p class="lead">{p["lead"]}</p>'
             + f'<div class="ini-acoes"><a class="comecar" href="aulas/{aulas[0]["slug"]}/index.html">{p["cta"]} {ic("seta")}</a>'
-            + f'<a class="ini-link" href="{p["cta2"]["href"]}">{p["cta2"]["t"]}</a></div></div>'
+            + f'<a class="ini-link" href="{href_lang(p["cta2"])}">{p["cta2"]["t"]}</a></div></div>'
             + f'<figure class="ah-img"><img src="{ativo(prefixo)}{img_idioma('assets/img/hero/inicio.jpg')}" alt="{attr(p["capa_alt"])}" width="1536" height="1024"/></figure></div>'
             + f'<ul class="ini-num">{numeros}</ul>' + mapa + visao + cursos
             + f'<section class="secao" id="aulas"><div class="sec-cab"><div><h2>{p["aulas_titulo"]}</h2><p>{p["aulas_sub"]}</p></div></div><ol class="ini-aulas">{lista}</ol></section>'

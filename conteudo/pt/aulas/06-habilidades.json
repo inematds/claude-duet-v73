@@ -108,7 +108,8 @@
         {
           "titulo": "Faça as contas",
           "texto": [
-            "Na raiz do kit, Python 3 confere o formato da skill e conta as execuções planejadas. Os pesos do exemplo ajudam a comparar esforço. O consumo real está em Settings > Usage."
+            "Na raiz do kit, Python 3 confere o formato da skill e conta as execuções planejadas. Os pesos do exemplo ajudam a comparar esforço. O consumo real está em Settings > Usage.",
+            "Frontmatter é o cabeçalho com nome e descrição. Kebab-case é o nome com palavras minúsculas ligadas por hífen, como promessas-da-semana."
           ]
         }
       ]
@@ -125,7 +126,7 @@
         {
           "rot": "Pedido de sexta",
           "icone": "chat",
-          "conteudo": "Toda sexta às 15h, no meu horário local, use a skill Promessas da semana nas notas de [fonte autorizada]. Liste o que prometi, mostre o trecho de origem e deixe a lista para minha revisão."
+          "conteudo": "Toda sexta às 15h, no meu horário local, use a skill Promessas da semana nas notas de [fonte autorizada]. Liste só o que [meu nome] prometeu nesta semana. Mostre o trecho de origem e deixe a lista para minha revisão."
         },
         {
           "rot": "Terminal · validar a skill",
@@ -161,8 +162,8 @@
           "id": "e1",
           "titulo": "Experimente a lista de promessas",
           "min": "8 min",
-          "texto": "Cole o ensaio, revise a lista e peça ao Duet para transformá-lo na skill Promessas da semana. Peça que rode a skill com as mesmas notas e confira o resultado. Adapte e cole o pedido de sexta. Confira com o Duet se a rotina foi agendada e qual é o próximo horário. Sem acesso, escreva a lista e o mesmo pedido de agendamento para testar depois.",
-          "pronto": "a lista cita a promessa com prazo e fonte e separa o pedido de Rui. O pedido de rotina identifica hora, fonte e resultado. Se ativada, você conferiu o próximo horário."
+          "texto": "Cole o ensaio e revise a lista. Peça uma skill Promessas da semana que receba pessoa, período e fonte. Rode com as mesmas notas, primeiro para Ana, depois para Rui. Adapte e cole o pedido de sexta. Confira se a rotina foi agendada e o próximo horário. Sem acesso, escreva as duas listas e o agendamento para testar depois.",
+          "pronto": "a lista de Ana tem prazo e fonte. A lista de Rui não tem promessa. O pedido de rotina tem hora, fonte e entregável. Se ativada, você conferiu o próximo horário."
         }
       ]
     },
