@@ -181,7 +181,7 @@
  "Pedidos que repetem num horário ou lembram você de algo.": "Requests that run on a schedule or remind you about something.",
  "Limites de uso": "Usage limits",
  "Mostram quanto você usou na sessão de 5 h e na semana.": "Shows how much you’ve used in your 5 h session and this week.",
- "baixo": "low",
+ "baixo": "baixo",
  "Começar": "Get started",
  "Posso usar o Claude Duet?": "Can I use Claude Duet?",
  "Você quer que o Claude continue trabalhando quando fechar o aplicativo. Descubra se sua conta pode usar o Duet e escolha uma tarefa simples para a primeira experiência.": "You want Claude to keep working after you close the app. Find out if your account can use Duet and pick a simple task to try first.",
@@ -330,7 +330,7 @@
  "Navegador": "Browser",
  "Sem conector, use o navegador na nuvem. Assuma o controle se precisar entrar.": "If there's no connector, use the cloud browser. Take control if you need to sign in.",
  "Revê": "Review",
- "cima": "up",
+ "cima": "cima",
  "Conexão com escopo claro": "Set a clear scope for access",
  "Comece pequeno": "Start small",
  "Apps conectados ao Claude vêm junto. Escolha um que tenha o que você precisa e autorize só as fontes da tarefa.": "Apps already connected to Claude are available in Duet. Pick one that has what you need and authorize only the sources for the task.",
@@ -581,5 +581,10 @@
  "No limite da sessão de 5 h.": "It counts toward the 5 h session limit.",
  "Em uma cota separada de avisos.": "It counts toward a separate notification quota.",
  "Faça um rascunho com uma nota autorizada e confira a referência. Para treinar no navegador, abra uma página pública e assuma o controle. Antes de devolver o controle, finalize ou cancele compras abertas e saia de contas fora do escopo. Sem Duet, descreva essa devolução numa nota.": "Create a draft using an authorized note and check the reference. To practice in the browser, open a public page and take control. Before handing back control, complete or cancel any unfinished purchases and sign out of any out-of-scope accounts. Without Duet, describe the handoff in a note.",
- "você conferiu o trecho da fonte e mostrou, no navegador ou no ensaio escrito, que nenhuma compra em andamento nem conta fora do escopo ficou aberta ao devolver o controle.": "you checked the source excerpt and showed, in the browser or in a written rehearsal, that you completed or canceled all unfinished purchases and signed out of all out-of-scope accounts before handing back control."
+ "você conferiu o trecho da fonte e mostrou, no navegador ou no ensaio escrito, que nenhuma compra em andamento nem conta fora do escopo ficou aberta ao devolver o controle.": "you checked the source excerpt and showed, in the browser or in a written rehearsal, that you completed or canceled all unfinished purchases and signed out of all out-of-scope accounts before handing back control.",
+ "Associe cada situação à sua área: continuar um pedido na linha principal, acompanhar uma tarefa aceita que pede sua decisão, voltar a um grupo de conversas separado por assunto e abrir uma apresentação pronta. Você pode fazer o mapa no papel.": "Match each situation to its area: continue a request in the main thread, follow an accepted task that needs your decision, return to a group of chats organized by topic, and open a finished presentation. You can map this out on paper.",
+ "Use a nota fictícia da aula 1. Escreva ou peça um rascunho e confira o trecho citado. Para ensaiar a devolução, diga o que fechar. Se usar o navegador do Duet, assuma em página pública. Finalize ou cancele compras abertas e saia de contas fora do escopo antes de devolver.": "Use the fictional note from lesson 1. Write or ask for a draft and check the quoted passage. To practice handing control back, say what to close. If you use the Duet browser, take over on a public page. Complete or cancel any pending purchases and sign out of accounts unrelated to the task before handing control back.",
+ "Cole o ensaio e revise. Peça ao Duet para transformá-lo na skill promessas-da-semana. Teste a skill para Ana e Rui. Escreva um pedido de rotina com hora, fonte e entrega. Se for ativar algo, escolha rotina ou lembrete e confirme o próximo horário. Sem acesso, escreva as listas e o pedido.": "Paste your practice run and review it. Ask Duet to turn it into the promessas-da-semana skill. Test the skill for Ana and Rui. Write a request for a routine with a time, a source, and what to deliver. If you turn something on, choose a routine or a reminder and confirm when it will run next. If you lack access, write the lists and the request.",
+ "a lista de Ana tem prazo e fonte e a de Rui fica sem promessa. Seu pedido tem hora, fonte e entrega. Se usou o Duet, testou a skill pelo nome. Se agendou, conferiu o horário.": "Ana’s list has a deadline and a source. Rui’s list has no promise. Your request has a time, a source, and what to deliver. If you used Duet, you tested the skill by name. If you scheduled it, you checked the time.",
+ "você separou sessão e semana e registrou qual rotina manter, ajustar ou pausar, por qual motivo e que resultado vai rever.": "you separated what happens in one session from what happens over the week. You recorded which routine to keep, adjust, or pause, why, and what result you’ll review."
 }

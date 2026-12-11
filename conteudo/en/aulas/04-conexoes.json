@@ -90,7 +90,7 @@
           "de": "c",
           "para": "a",
           "rot": "Go back",
-          "volta": "up"
+          "volta": "cima"
         }
       ]
     },
@@ -144,7 +144,7 @@
           "id": "e1",
           "titulo": "Check the source and browser control",
           "min": "8 min",
-          "texto": "Create a draft using an authorized note and check the reference. To practice in the browser, open a public page and take control. Before handing back control, complete or cancel any unfinished purchases and sign out of any out-of-scope accounts. Without Duet, describe the handoff in a note.",
+          "texto": "Use the fictional note from lesson 1. Write or ask for a draft and check the quoted passage. To practice handing control back, say what to close. If you use the Duet browser, take over on a public page. Complete or cancel any pending purchases and sign out of accounts unrelated to the task before handing control back.",
           "pronto": "you checked the source excerpt and showed, in the browser or in a written rehearsal, that you completed or canceled all unfinished purchases and signed out of all out-of-scope accounts before handing back control."
         }
       ]

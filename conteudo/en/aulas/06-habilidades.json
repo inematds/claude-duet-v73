@@ -168,8 +168,8 @@
           "id": "e1",
           "titulo": "Try the list of promises",
           "min": "8 min",
-          "texto": "Paste the practice run and review it. Ask Duet to turn it into the promessas-da-semana skill. Run the skill by name for Ana and Rui. Choose a routine or a reminder. If you schedule it, confirm when it will run next. If you don’t have access, write both lists and the request.",
-          "pronto": "Ana’s list includes a deadline and a source, and Rui’s list has no promises. You wrote a request for a routine or a reminder. If you used Duet, you tested the saved skill by name. If you scheduled it, you checked the next run time."
+          "texto": "Paste your practice run and review it. Ask Duet to turn it into the promessas-da-semana skill. Test the skill for Ana and Rui. Write a request for a routine with a time, a source, and what to deliver. If you turn something on, choose a routine or a reminder and confirm when it will run next. If you lack access, write the lists and the request.",
+          "pronto": "Ana’s list has a deadline and a source. Rui’s list has no promise. Your request has a time, a source, and what to deliver. If you used Duet, you tested the skill by name. If you scheduled it, you checked the time."
         }
       ]
     },

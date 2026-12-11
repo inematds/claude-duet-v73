@@ -140,7 +140,7 @@
           "id": "e1",
           "titulo": "Explore the four areas",
           "min": "8 min",
-          "texto": "Imagine four situations. You pick up a request, track a task that’s already been accepted, return to a conversation, and receive a finished presentation. Write down which area you’d use for each one. You can draw the map on paper.",
+          "texto": "Match each situation to its area: continue a request in the main thread, follow an accepted task that needs your decision, return to a group of chats organized by topic, and open a finished presentation. You can map this out on paper.",
           "pronto": "you matched each question to the right area and identified where you’d look for a request for your decision."
         }
       ]

@@ -140,7 +140,7 @@
           "id": "e1",
           "titulo": "Percorra as quatro áreas",
           "min": "8 min",
-          "texto": "Imagine quatro situações. Você retoma um pedido, acompanha uma tarefa já aceita, volta a conversar sobre o assunto e recebe uma apresentação pronta. Anote qual área serve para cada uma. Você pode fazer o mapa no papel.",
+          "texto": "Associe cada situação à sua área: continuar um pedido na linha principal, acompanhar uma tarefa aceita que pede sua decisão, voltar a um grupo de conversas separado por assunto e abrir uma apresentação pronta. Você pode fazer o mapa no papel.",
           "pronto": "você associou cada pergunta à área certa e indicou em qual delas procuraria um pedido de decisão."
         }
       ]

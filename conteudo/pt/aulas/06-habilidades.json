@@ -168,8 +168,8 @@
           "id": "e1",
           "titulo": "Experimente a lista de promessas",
           "min": "8 min",
-          "texto": "Cole o ensaio e revise. Peça ao Duet para transformá-lo na skill promessas-da-semana. Rode a skill pelo nome para Ana e Rui. Escolha rotina ou lembrete. Se agendar, confirme o próximo horário. Sem acesso, escreva as duas listas e o pedido.",
-          "pronto": "a lista de Ana tem prazo e fonte, e a de Rui fica sem promessa. Você escreveu um pedido de rotina ou lembrete. Se usou o Duet, testou a skill pelo nome. Se agendou, conferiu o próximo horário."
+          "texto": "Cole o ensaio e revise. Peça ao Duet para transformá-lo na skill promessas-da-semana. Teste a skill para Ana e Rui. Escreva um pedido de rotina com hora, fonte e entrega. Se for ativar algo, escolha rotina ou lembrete e confirme o próximo horário. Sem acesso, escreva as listas e o pedido.",
+          "pronto": "a lista de Ana tem prazo e fonte e a de Rui fica sem promessa. Seu pedido tem hora, fonte e entrega. Se usou o Duet, testou a skill pelo nome. Se agendou, conferiu o horário."
         }
       ]
     },
