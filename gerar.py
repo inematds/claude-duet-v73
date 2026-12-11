@@ -247,7 +247,7 @@ def sec_passos(s, ui):
 
 def bloco_codigo(b, ui):
     return (f'<div class="cod"><div class="cod-cab">{ic(b.get("icone", "terminal"))}<b>{b["rot"]}</b>'
-            f'<button type="button" class="copiar" data-rot="{attr(ui["copiar"])}" data-ok="{attr(ui["copiado"])}">{ic("copiar")}<span>{ui["copiar"]}</span></button></div>'
+            f'<button type="button" class="copiar" data-rot="{attr(ui["copiar"])}" data-ok="{attr(ui["copiado"])}" data-manual="{attr(ui["copiar_manual"])}">{ic("copiar")}<span aria-live="polite">{ui["copiar"]}</span></button></div>'
             f'<pre>{esc(b["conteudo"])}</pre></div>')
 
 
@@ -507,7 +507,7 @@ def sec_gerador(s, ui, aulas):
             f'<button type="button" class="btn cheio ger-ir">{ic("calendario")}{ui["gerar_plano"]}</button></div>'
             f'<div class="ger-res" hidden><div class="ger-resumo"></div><ol class="ger-semanas"></ol>'
             f'<div class="cod"><div class="cod-cab">{ic("arquivo")}<b>plano.md</b>'
-            f'<button type="button" class="copiar" data-rot="{attr(ui["copiar"])}" data-ok="{attr(ui["copiado"])}">{ic("copiar")}<span>{ui["copiar"]}</span></button></div><pre class="ger-md"></pre></div>'
+            f'<button type="button" class="copiar" data-rot="{attr(ui["copiar"])}" data-ok="{attr(ui["copiado"])}" data-manual="{attr(ui["copiar_manual"])}">{ic("copiar")}<span aria-live="polite">{ui["copiar"]}</span></button></div><pre class="ger-md"></pre></div>'
             f'<div class="ger-acoes"><button type="button" class="btn neutro ger-baixa-md">{ic("arquivo")}{ui["baixar_md"]}</button>'
             f'<button type="button" class="btn neutro ger-baixa-ics">{ic("calendario")}{ui["baixar_ics"]}</button></div></div></div>')
 
@@ -766,7 +766,7 @@ def pagina_inicio(curso, aulas, ui, lang):
         mapa = (f'<section class="secao ini-mapa" id="mapa"><div class="sec-cab"><div><h2>{m["titulo"]}</h2><p>{m["sub"]}</p></div></div>'
                 + sec_fluxo(m, ui, prefixo, estreia=estreias(aulas)) + '</section>')
         css_ini, js_ini = ["v73-fluxo.css"], f'<script src="{ativo(prefixo)}assets/v73-fluxo.js"></script>'
-    return (cabeca(f'{curso["nome"]} · INEMA', p["lead"], prefixo, lang, curso["url"], id_curso(curso), "", css_ini)
+    return (cabeca(f'{curso["nome"]} · INEMA', p["lead"], prefixo, lang, curso["url"], id_curso(curso), "", [*css_ini, "duet.css"])
             + f'<body class="inicio" data-curso="{id_curso(curso)}" data-total="{len(aulas)}" data-total-ex="{total_ex(aulas)}">' + topo(curso, aulas, ui, prefixo)
             + '<div class="casca">' + lado(curso, aulas, ui, prefixo, "")
             + '<main class="principal" id="conteudo"><div class="miolo">'

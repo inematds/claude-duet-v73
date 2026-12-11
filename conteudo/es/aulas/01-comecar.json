@@ -108,13 +108,15 @@
         {
           "titulo": "La misma cuenta",
           "texto": [
-            "Hay versiones para iPhone, Android, Mac y web en claude.ai/duet. Todo se sincroniza. La memoria, las skills y los conectores de tu cuenta de Claude aparecen desde la primera conversación."
+            "Hay versiones para iPhone, Android, Mac y web en claude.ai/duet. Todo se sincroniza. La memoria de tu cuenta ya aparece en la primera conversación.",
+            "Las skills son recetas reutilizables para preparar entregas. Los conectores vinculan Duet con las aplicaciones que autorizas, como el correo. Las skills y los conectores de tu cuenta de Claude también están disponibles en Duet."
           ]
         },
         {
           "titulo": "Aplicación cerrada",
           "texto": [
-            "Duet funciona en su propia computadora en la nube. Puede trabajar en las aplicaciones conectadas antes de que se lo pidas y avisarte cuando te necesite."
+            "Duet funciona en su propia computadora en la nube. Puede trabajar en las aplicaciones conectadas antes de que se lo pidas y avisarte cuando te necesite.",
+            "El brief es el resumen de la mañana, con tu agenda y tus prioridades. Los check-ins son revisiones periódicas de las aplicaciones conectadas para dar seguimiento al trabajo."
           ]
         }
       ]
@@ -151,24 +153,24 @@
         {
           "p": "¿Qué determina si una cuenta Team puede empezar a usar Duet?",
           "opcoes": [
-            "Dónde estaba el teléfono cuando se abrió la cuenta.",
-            "Haber instalado la aplicación en todos los dispositivos.",
-            "Que el país de facturación sea elegible y que la organización active Duet."
+            "País de uso admitido y Duet activado en la organización.",
+            "País de facturación admitido y Duet activado en la organización.",
+            "País de facturación admitido y app instalada en los dispositivos."
           ],
-          "certa": 2,
-          "explica": "En Team, la organización debe activar Duet y la disponibilidad depende del país de facturación. El dispositivo y tu ubicación en ese momento no influyen.",
+          "certa": 1,
+          "explica": "En Team, la organización debe activar Duet. La elegibilidad depende del país de facturación, sin importar desde dónde abras la app.",
           "ref": "passos"
         },
         {
-          "p": "¿Qué pasa cuando cierras la aplicación?",
+          "p": "¿Qué pasa con una tarea en curso cuando cierras la app?",
           "opcoes": [
-            "Las tareas se cierran automáticamente.",
-            "El trabajo puede seguir en la nube.",
-            "Duet empieza a usar los archivos locales."
+            "Continúa en la nube aunque cierres la app.",
+            "Espera a que vuelvas a abrir la app para continuar.",
+            "Continúa mientras el dispositivo siga encendido."
           ],
-          "certa": 1,
-          "explica": "Duet funciona en una máquina en la nube. Cerrar la interfaz no apaga la máquina ni le da acceso a tus archivos locales.",
-          "ref": "fluxo"
+          "certa": 0,
+          "explica": "Duet funciona en su propia computadora en la nube. La tarea sigue aunque cierres la app o apagues tu dispositivo.",
+          "ref": "passos"
         }
       ]
     },
@@ -178,7 +180,7 @@
       "links": [
         {
           "t": "Guía para la primera semana",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/es/checklists/primeira-semana.md",
           "icone": "arquivo"
         },
         {

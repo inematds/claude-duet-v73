@@ -144,26 +144,26 @@
       "titulo": "Confira sua decisão",
       "perguntas": [
         {
-          "p": "Onde contam o brief da manhã e os check-ins proativos?",
+          "p": "Em qual limite contam o brief da manhã e os check-ins proativos?",
           "opcoes": [
-            "No limite semanal do plano Claude.",
-            "No limite da sessão de 5 h.",
-            "Em uma cota separada de avisos."
+            "No limite semanal compartilhado do plano.",
+            "No limite de 5 h da última sessão aberta.",
+            "No limite de 5 h quando o aplicativo está aberto."
           ],
           "certa": 0,
-          "explica": "A atividade proativa pesa no semanal. A sessão de 5 h é outro limite.",
+          "explica": "Esse trabalho em segundo plano conta no limite semanal do plano. A sessão de 5 h tem outro limite.",
           "ref": "passos"
         },
         {
-          "p": "O aviso de checagem está chegando sem ajudar. O que você ajusta?",
+          "p": "Os check-ins trazem avisos dispensáveis. Como reduzir o consumo e manter a rotina de sexta ativa?",
           "opcoes": [
-            "Aumenta a frequência para garantir que nada se perca.",
-            "Desliga o aviso e volta a Usage para avaliar.",
-            "Pede que rode em mais aplicativos para justificar o aviso."
+            "Pausa o trabalho proativo e mantém o resumo da manhã.",
+            "Pausa a rotina de sexta e mantém os check-ins ativos.",
+            "Desliga os check-ins e confere depois em Usage."
           ],
-          "certa": 1,
-          "explica": "Desligar o aviso corta trabalho dispensável. Confira depois o uso e permaneça com as tarefas que trazem uma entrega útil.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "Desative a checagem que não ajuda e mantenha a rotina que entrega valor. Depois compare o consumo em Settings > Usage.",
+          "ref": "passos"
         }
       ]
     },

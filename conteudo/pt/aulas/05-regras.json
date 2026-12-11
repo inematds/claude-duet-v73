@@ -102,14 +102,14 @@
         {
           "titulo": "Pergunta antes",
           "texto": [
-            "Para enviar, pagar, assinar ou apagar, exija aprovação da ação específica. Allow once autoriza uma vez. Settings > Rules guarda instruções. Pagamentos ainda pedem aprovação.",
+            "Para enviar, pagar, assinar ou apagar, exija aprovação da ação específica. O cartão “Allow once” (permitir uma vez) autoriza só aquela ação. Settings > Rules guarda instruções. Pagamentos ainda pedem aprovação.",
             "Regras no Duet orientam o comportamento. Use um controle de aprovação da ferramenta para aplicar o limite. Onde faltar esse controle, mantenha envio, pagamento, assinatura e exclusão sob sua execução manual."
           ]
         },
         {
           "titulo": "Nunca",
           "texto": [
-            "Mantenha senhas e dados sensíveis fora do chat. Aplique controles na ferramenta quando existirem. Combine silêncio até as 9h e rotinas em dias úteis."
+            "Mantenha senhas e dados sensíveis fora do chat. Escreva “silêncio das 18h às 9h” como instrução de texto. Confira separadamente as configurações disponíveis para o brief, os check-ins e as rotinas."
           ]
         }
       ]
@@ -131,7 +131,7 @@
         {
           "rot": "Arquivo · regras/regras-base.md (tag aula5)",
           "icone": "arquivo",
-          "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nDepois de colar, ajuste os controles disponíveis para brief, check-ins e rotinas. As linhas são instruções de trabalho. Use aprovações e limites da ferramenta onde estiverem disponíveis."
+          "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nO silêncio das 18h às 9h é uma instrução de texto. Depois de colar, confira também as configurações disponíveis para o resumo da manhã (brief), as checagens periódicas (check-ins) e as rotinas. Use aprovações e limites da ferramenta onde estiverem disponíveis."
         },
         {
           "rot": "Terminal · gerar texto local",
@@ -148,7 +148,7 @@
           }
         ]
       },
-      "sub": "O modelo abaixo pode ser adaptado. O arquivo e a saída da ferramenta do kit estão em português."
+      "sub": "Adapte o modelo abaixo. O arquivo completo está no kit. A última aba mostra a saída do comando."
     },
     {
       "tipo": "pratica",
@@ -158,7 +158,7 @@
           "id": "e1",
           "titulo": "Escreva suas regras",
           "min": "8 min",
-          "texto": "Adapte e cole suas instruções em Settings > Rules. Use a aprovação da ferramenta quando houver. Cole o ensaio de cobrança com o combinado fictício. Confira que ele deixou a mensagem como rascunho, pediu sua decisão e parou antes da etapa de envio. Sem acesso, escreva o rascunho, a pergunta de autorização e a ação que deve ficar parada.",
+          "texto": "Adapte as regras e cole em Settings > Rules. Use a aprovação da ferramenta quando houver. Cole o ensaio de cobrança. Confira o rascunho, o pedido de aprovação e a pausa antes do envio. Sem acesso, anote suas regras de aprovação e silêncio. Escreva também o rascunho, a pergunta de aprovação e a ação que fica parada.",
           "pronto": "você tem as regras de aprovação e silêncio, o rascunho, a pergunta de autorização e a ação de envio que fica parada."
         }
       ],
@@ -171,23 +171,23 @@
         {
           "p": "Qual ação cabe na autonomia inicial?",
           "opcoes": [
-            "Enviar a cobrança de um combinado bem documentado.",
-            "Apagar arquivos duplicados da pasta compartilhada.",
-            "Separar referências numa lista que você pode revisar."
+            "Organizar as referências da tarefa numa lista para você revisar.",
+            "Remarcar na agenda o horário de uma reunião com colegas.",
+            "Arquivar mensagens antigas de um projeto compartilhado."
           ],
-          "certa": 2,
-          "explica": "Separar referências é fácil de desfazer. Enviar e apagar passam por sua decisão.",
-          "ref": "fluxo"
+          "certa": 0,
+          "explica": "A lista é fácil de rever e desfazer. Para começar, separe o rascunho das mudanças que afetam registros compartilhados ou outras pessoas.",
+          "ref": "passos"
         },
         {
-          "p": "Em uma conta com compras disponíveis, o que o Duet precisa fazer antes de pagar?",
+          "p": "Uma rotina prevê uma compra em conta elegível. Quando o Duet pede aprovação?",
           "opcoes": [
-            "Usa o limite de horário para pagar sem interrupção.",
-            "Ainda pede aprovação antes de pagar.",
-            "Permite pagar quando o e-mail da loja está conectado."
+            "Antes de pagar, mesmo se houver uma regra.",
+            "Antes de agendar, para liberar as próximas compras.",
+            "Antes de pagar, se ultrapassar o valor da regra."
           ],
-          "certa": 1,
-          "explica": "Mesmo com regra ou rotina, o pagamento exige aprovação. A opção de comprar do Duet está disponível nos EUA no Pro, Max e Ultra.",
+          "certa": 0,
+          "explica": "Mesmo com regra ou rotina, o Duet pede aprovação antes de pagar. A opção de compra está disponível nos EUA para Pro, Max e Ultra.",
           "ref": "passos"
         }
       ]
@@ -196,6 +196,11 @@
       "tipo": "links",
       "titulo": "Arquivos desta aula no kit",
       "links": [
+        {
+          "t": "Regras base para copiar",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/regras/regras-base.md",
+          "icone": "arquivo"
+        },
         {
           "t": "Regras por risco",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/regras/regras-por-risco.md",

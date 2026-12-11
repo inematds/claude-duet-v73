@@ -150,26 +150,26 @@
       "titulo": "Confira sua decisão",
       "perguntas": [
         {
-          "p": "Você aceitou uma sugestão e quer ver se falta sua decisão. Onde olhar?",
+          "p": "Qual área reúne as tarefas que você aceitou e destaca as que precisam da sua decisão?",
           "opcoes": [
-            "Em Tasks, na tarefa em andamento.",
-            "Na conversa de outro assunto que compartilha a memória.",
-            "Em Make, junto aos trabalhos que ficaram prontos."
+            "Na conversa principal, no último resumo recebido.",
+            "Em Make, no trabalho final que está preparando.",
+            "Em Tasks, na tarefa que está em andamento."
           ],
-          "certa": 0,
-          "explica": "Tasks mostra o andamento e o que precisa de você. Make reúne trabalhos prontos.",
+          "certa": 2,
+          "explica": "Tasks mostra as tarefas em andamento e destaca as que precisam de você. A conversa principal também pode receber um aviso.",
           "ref": "fluxo"
         },
         {
-          "p": "Uma apresentação ficou pronta. Onde você procura a entrega?",
+          "p": "Uma apresentação ficou pronta. Onde abrir o arquivo entregue?",
           "opcoes": [
-            "Em Tasks, apenas nas novas sugestões.",
-            "Em Make, na área de trabalhos prontos.",
-            "Num canal qualquer, porque a memória é compartilhada."
+            "No canal, entre os pedidos sobre o tema.",
+            "Em Tasks, nos detalhes da tarefa aceita.",
+            "Em Make, na área de trabalhos prontos."
           ],
-          "certa": 1,
-          "explica": "Make é a área de entregas prontas. A memória em comum não transforma qualquer canal em um catálogo.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "Make reúne os trabalhos prontos. Tasks acompanha o andamento e o canal reúne a conversa sobre o assunto.",
+          "ref": "passos"
         }
       ]
     },

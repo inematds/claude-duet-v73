@@ -144,26 +144,26 @@
       "titulo": "Revisa tu decisión",
       "perguntas": [
         {
-          "p": "¿Para qué límite cuentan el resumen de la mañana y los seguimientos proactivos?",
+          "p": "¿A qué límite se aplican el resumen de la mañana y los check-ins proactivos?",
           "opcoes": [
-            "En el límite semanal del plan de Claude.",
-            "En el límite de la sesión de 5 h.",
-            "En un cupo separado para avisos."
+            "Al límite semanal compartido del plan.",
+            "Al límite de 5 h de la última sesión abierta.",
+            "Al límite de 5 h cuando la aplicación está abierta."
           ],
           "certa": 0,
-          "explica": "La actividad proactiva cuenta para el límite semanal. La sesión de 5 h tiene su propio límite.",
+          "explica": "Ese trabajo en segundo plano cuenta para el límite semanal del plan. La sesión de 5 h tiene su propio límite.",
           "ref": "passos"
         },
         {
-          "p": "Te está llegando un aviso de seguimiento que no te ayuda. ¿Qué ajustas?",
+          "p": "Los check-ins incluyen avisos innecesarios. ¿Cómo reduces el consumo y mantienes activa la rutina del viernes?",
           "opcoes": [
-            "Aumentas la frecuencia para que no se te pase nada.",
-            "Desactivas el aviso y vuelves a Usage para evaluar el uso.",
-            "Pides que el seguimiento se ejecute en más aplicaciones para justificar el aviso."
+            "Pausa el trabajo proactivo y conserva el resumen de la mañana.",
+            "Pausa la rutina del viernes y deja activos los check-ins.",
+            "Desactiva los check-ins y revisa el consumo después en Usage."
           ],
-          "certa": 1,
-          "explica": "Desactivar el aviso reduce el trabajo innecesario. Después, revisa el uso y quédate con las tareas que te dan un resultado útil.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "Desactiva la revisión que no te sirve y conserva la rutina que sí te ayuda. Después compara el consumo en Settings > Usage.",
+          "ref": "passos"
         }
       ]
     },
@@ -173,17 +173,17 @@
       "links": [
         {
           "t": "Lista de verificación de uso",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/uso.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/es/checklists/uso.md",
           "icone": "arquivo"
         },
         {
           "t": "Guía para la primera semana",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/es/checklists/primeira-semana.md",
           "icone": "arquivo"
         },
         {
           "t": "Catálogo de rutinas",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/rotinas/catalogo.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/es/rotinas/catalogo.md",
           "icone": "arquivo"
         }
       ]

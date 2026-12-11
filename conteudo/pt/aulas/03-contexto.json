@@ -128,7 +128,7 @@
           "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
         }
       ],
-      "sub": "O arquivo original do kit está em português."
+      "sub": "O mesmo arquivo está disponível para copiar e baixar no kit."
     },
     {
       "tipo": "pratica",
@@ -148,25 +148,25 @@
       "titulo": "Confira sua decisão",
       "perguntas": [
         {
-          "p": "O resumo atribuiu a manutenção da agenda à pessoa errada. O que você faz?",
+          "p": "O resumo atribuiu a agenda à pessoa errada, e você sabe quem a atualiza. O que você faz?",
           "opcoes": [
-            "Guarda o resumo e espera o Duet perceber a diferença.",
-            "Corrige a linha e pede outro resumo antes de guardar.",
-            "Apaga a menção a qualquer responsável do mapa."
+            "Guarda a versão e corrige na próxima revisão.",
+            "Corrige o responsável e pede um novo resumo.",
+            "Guarda o mapa com o responsável a confirmar."
           ],
           "certa": 1,
-          "explica": "A correção precisa entrar antes de guardar. Apagar o campo tira justamente a informação que explica quem mantém a fonte.",
+          "explica": "Quando você já sabe quem atualiza a fonte, incorpore a correção antes de mandar guardar. Marque como a confirmar apenas o que estiver em dúvida.",
           "ref": "fluxo"
         },
         {
-          "p": "Que fonte vale analisar primeiro para a próxima etapa?",
+          "p": "Que fonte vale priorizar para a primeira tarefa?",
           "opcoes": [
-            "A que muda e é necessária à tarefa escolhida.",
-            "A que reúne o maior número de arquivos antigos.",
-            "A que já foi usada por todos os outros times."
+            "A que centraliza mais registros de referência.",
+            "A que já está conectada e dá menos trabalho.",
+            "A que recebe atualizações e sustenta a primeira tarefa."
           ],
-          "certa": 0,
-          "explica": "Comece pela fonte mutável de que a tarefa depende. Volume ou popularidade não indicam utilidade.",
+          "certa": 2,
+          "explica": "A primeira fonte é a que recebe atualizações e sustenta a tarefa. Facilidade de acesso e volume podem ser avaliados depois.",
           "ref": "passos"
         }
       ]

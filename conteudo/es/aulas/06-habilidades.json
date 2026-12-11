@@ -96,8 +96,8 @@
         {
           "titulo": "Habilidad",
           "texto": [
-            "Después de una buena entrega, pide «convierte esto en una skill». El procedimiento define la entrada, los pasos, el entregable y las precauciones. Ajústalo si al usarlo ves que falta algo.",
-            "Cuando pidas la skill, indica la persona, el período y la fuente como datos de entrada. Confirma que quedó disponible. Usa las mismas notas ficticias en las dos rondas de prueba."
+            "La skill define qué datos necesita, qué pasos seguir y qué entregar. Después de revisar un buen resultado, prueba pedir “convierte esto en una skill”.",
+            "Abre la skill de promesas en el kit y pega la receta junto con el ejemplo de prueba. Prueba usar el nombre de la skill si ya está disponible en tu cuenta. Revisa el resultado en ambas rondas."
           ]
         },
         {
@@ -122,12 +122,12 @@
         {
           "rot": "Prueba de la habilidad con notas ficticias",
           "icone": "chat",
-          "conteudo": "Enumera solo los compromisos que asumió Ana. Para cada uno, indica el compromiso, la persona, el plazo y el fragmento de la nota que lo respalda. Separa las solicitudes que aún no se han aceptado y deja la lista para revisión.\n\nNotas ficticias\nAna: Le entrego el resumen a Bia a más tardar el viernes.\nRui: Ana, ¿puedes agendar una conversación? Ana todavía no ha respondido."
+          "conteudo": "Enumera solo los compromisos que asumió Ana del 7 al 11 de diciembre de 2026. Para cada uno, indica el compromiso, la persona, el plazo y el fragmento de origen. Separa los pedidos que aún no se aceptaron y deja la lista para revisión.\n\nNotas ficticias\n7 de dic., Ana: Le entrego el resumen a Bia el viernes como máximo.\n8 de dic., Rui: Ana, ¿puedes agendar una llamada? Ana todavía no responde."
         },
         {
           "rot": "Solicitud del viernes",
           "icone": "chat",
-          "conteudo": "Todos los viernes a las 15h, en mi horario local, usa la skill promessas-da-semana en las notas de [fuente autorizada]. Enumera solo lo que [mi nombre] prometió esta semana. Muestra el fragmento original y deja la lista para que la revise."
+          "conteudo": "Cada viernes a las 15 h, en mi hora local, lee las notas de [fuente autorizada]. Enumera solo los compromisos que asumió [mi nombre] esta semana. Para cada uno, indica la fecha límite y el fragmento de origen. Deja la lista para que la revise."
         },
         {
           "rot": "Recordatorio para copiar",
@@ -137,28 +137,28 @@
         {
           "rot": "Terminal · validar la skill",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/checar_skill.py skills/promessas-da-semana/SKILL.md"
+          "conteudo": "python3 ferramentas/checar_skill.py es/skills/promessas-da-semana/SKILL.md --lang es"
         },
         {
           "rot": "Terminal · contar las repeticiones",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/pesar_rotinas.py exemplos/minhas-rotinas.json"
+          "conteudo": "python3 ferramentas/pesar_rotinas.py es/exemplos/minhas-rotinas.json"
         }
       ],
       "saida": {
         "selo": "real",
         "abas": [
           {
-            "rot": "Salida capturada · skill",
-            "html": "<pre>OK frontmatter delimitado\nOK name único em kebab-case\nOK description única e preenchida\nOK seção Entrada preenchida\nOK seção Passos preenchida\nOK seção Entregável preenchida\nOK seção Cuidados preenchida\nOK tamanho (99 palavras; teto do kit: 800)</pre>"
+            "rot": "Salida capturada (traducida) · skill",
+            "html": "<pre>OK frontmatter delimitado\nOK name único en kebab-case\nOK description única y completada\nOK sección Entrada completada\nOK sección Pasos completada\nOK sección Entregable completada\nOK sección Cuidados completada\nOK longitud (118 palabras; límite del kit: 800)</pre>"
           },
           {
-            "rot": "Salida capturada · rutinas",
-            "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
+            "rot": "Salida capturada (traducida) · rutinas",
+            "html": "<pre>Ejecuciones planificadas por semana: 7\nEjecuciones de peso bajo: 1\nEjecuciones de peso medio: 1\nEjecuciones de peso alto: 5\nLímite personal de ejecuciones: 6\nAVISO: 1 por encima del límite personal.\nConsulta Settings &gt; Usage para verificar el consumo del plan.</pre>"
           }
         ]
       },
-      "sub": "La solicitud de abajo sirve para probar la receta. Las herramientas y sus salidas están en portugués."
+      "sub": "El ejemplo de abajo sirve para probar la receta. Las herramientas locales muestran los resultados en portugués."
     },
     {
       "tipo": "pratica",
@@ -168,8 +168,8 @@
           "id": "e1",
           "titulo": "Prueba la lista de promesas",
           "min": "8 min",
-          "texto": "Pega el ensayo y revísalo. Pídele a Duet que lo convierta en la skill promessas-da-semana. Prueba la skill para Ana y Rui. Escribe una solicitud de rutina con hora, fuente y entrega. Si vas a activar algo, elige una rutina o un recordatorio y confirma la próxima hora. Si no tienes acceso, escribe las listas y la solicitud.",
-          "pronto": "la lista de Ana tiene plazo y fuente, y la de Rui queda sin promesas. Tu solicitud tiene hora, fuente y entrega. Si usaste Duet, probaste la skill por su nombre. Si programaste algo, verificaste la hora."
+          "texto": "Abre la skill de promesas del kit. Pega la receta y el ejemplo en Duet. Pide la lista de Ana y repite el pedido con Rui, conservando las notas. Si no tienes acceso, haz ambas listas en papel. Escribe la solicitud de rutina con hora, fuente y entrega. Si la programas, verifica la próxima ejecución.",
+          "pronto": "la lista de Ana incluye el plazo y la fuente. La lista de Rui queda sin promesas. La solicitud para la rutina incluye la hora, la fuente y lo que se debe entregar. Si la programaste, verificaste la hora de la próxima ejecución."
         }
       ]
     },
@@ -178,25 +178,25 @@
       "titulo": "Revisa tu decisión",
       "perguntas": [
         {
-          "p": "¿Qué define el formato de la lista de promesas que se prepara cada semana?",
+          "p": "¿Qué define cómo se prepara la lista (datos de entrada, pasos y resultado)?",
           "opcoes": [
-            "La rutina con día, hora y frecuencia de ejecución.",
-            "La skill con las entradas, los pasos y el entregable.",
-            "El brief que acompaña a las fuentes autorizadas."
+            "El calendario con la hora en que se prepara la lista.",
+            "La revisión que indica dónde hay novedades.",
+            "La skill que describe cómo preparar la lista."
           ],
-          "certa": 1,
-          "explica": "La skill guarda el procedimiento y el formato. La rutina reserva el horario y un check-in da seguimiento al trabajo.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "La skill guarda la receta para preparar la lista. La rutina fija la hora y los check-ins dan seguimiento al trabajo en las apps conectadas.",
+          "ref": "passos"
         },
         {
           "p": "¿Qué mide el contador de rutinas del ejemplo?",
           "opcoes": [
-            "La parte del límite semanal del plan que ya usaste.",
-            "El tiempo que quedó en la sesión de 5 h.",
-            "El total previsto frente a tu límite personal."
+            "Las ejecuciones ya realizadas en relación con el límite del plan.",
+            "Las ejecuciones previstas en relación con tu límite personal.",
+            "Las ejecuciones que aún caben en la sesión de 5 h."
           ],
-          "certa": 2,
-          "explica": "El contador usa lo que programaste. El consumo del plan aparece en Settings > Usage.",
+          "certa": 1,
+          "explica": "El contador suma las ejecuciones que planeaste. Para ver el consumo real del plan, abre Settings > Usage.",
           "ref": "passos"
         }
       ]
@@ -207,17 +207,17 @@
       "links": [
         {
           "t": "Skill Promesas de la semana",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/skills/promessas-da-semana/SKILL.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/es/skills/promessas-da-semana/SKILL.md",
           "icone": "arquivo"
         },
         {
           "t": "Catálogo de rutinas",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/rotinas/catalogo.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/es/rotinas/catalogo.md",
           "icone": "arquivo"
         },
         {
           "t": "Ejemplo de planificación",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/exemplos/minhas-rotinas.json",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/es/exemplos/minhas-rotinas.json",
           "icone": "arquivo"
         }
       ]

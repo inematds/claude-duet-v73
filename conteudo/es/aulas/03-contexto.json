@@ -123,12 +123,12 @@
           "conteudo": "Entrevístame sobre cómo trabajo, con una pregunta a la vez. Pregúntame cuál es mi meta, cuál es mi prioridad y dónde están mi correo, mi calendario, mis chats, mis notas de reuniones y mis archivos. Para cada fuente, pregunta quién la actualiza y con qué frecuencia. Usa descripciones y omite los datos sensibles. Al final, muestra la prioridad, el tema, la app, la persona responsable y la frecuencia. Marca las dudas como “por confirmar” y espera a que revise el resumen. Cuando lo apruebe, guárdalo."
         },
         {
-          "rot": "Archivo · prompts/entrevista.md (etiqueta aula3)",
+          "rot": "Archivo · es/prompts/entrevista.md (tag aula3)",
           "icone": "arquivo",
-          "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
+          "conteudo": "# Entrevista para conocer tu contexto\n\nPega esto en Duet y responde una pregunta a la vez.\n\n> Entrevístame para entender cómo trabajo. Hazme una pregunta a la vez. Averigua cuáles son mis metas para esta semana, cuáles son mis prioridades, qué suele cambiar y cuándo debes interrumpirme. Pregunta dónde están el correo, el calendario, el chat del equipo, las notas de reuniones y los archivos. Confirma quién actualiza cada fuente y con qué frecuencia.\n>\n> Trabaja con descripciones, sin pedir contraseñas ni datos sensibles. Si falta información, escribe “por confirmar”. Al final, muéstrame un resumen con mis prioridades, un mapa tema → app → quién → frecuencia y el tipo de ayuda que quiero empezar a probar. Espera a que haga las correcciones. Cuando te dé mi confirmación, guarda el resumen para consultarlo en futuras conversaciones."
         }
       ],
-      "sub": "El archivo original del kit está en portugués."
+      "sub": "Puedes copiar y descargar el mismo archivo en el kit."
     },
     {
       "tipo": "pratica",
@@ -148,25 +148,25 @@
       "titulo": "Revisa tu decisión",
       "perguntas": [
         {
-          "p": "El resumen indica que la persona equivocada actualiza el calendario. ¿Qué haces?",
+          "p": "El resumen atribuyó la agenda a la persona equivocada y tú sabes quién la actualiza. ¿Qué haces?",
           "opcoes": [
-            "Guardas el resumen y esperas a que Duet se dé cuenta de la diferencia.",
-            "Corriges la línea y pides otro resumen antes de guardarlo.",
-            "Borras del mapa toda mención a quién se encarga de actualizarlo."
+            "Guardas la versión y la corriges en la próxima revisión.",
+            "Corriges quién está a cargo y pides un nuevo resumen.",
+            "Guardas el mapa con la persona responsable por confirmar."
           ],
           "certa": 1,
-          "explica": "Haz la corrección antes de guardar. Si borras el campo, se pierde el dato de quién actualiza la fuente.",
+          "explica": "Si ya sabes quién actualiza la fuente, haz la corrección antes de pedir que se guarde. Marca como pendiente de confirmación solo lo que esté en duda.",
           "ref": "fluxo"
         },
         {
-          "p": "¿Qué fuente conviene analizar primero para la siguiente etapa?",
+          "p": "¿Qué fuente conviene priorizar para la primera tarea?",
           "opcoes": [
-            "La que cambia y es necesaria para la tarea elegida.",
-            "La que reúne la mayor cantidad de archivos antiguos.",
-            "La que todos los demás equipos ya usaron."
+            "La que reúne más registros de referencia.",
+            "La que ya está conectada y requiere menos trabajo.",
+            "La que se actualiza y aporta lo necesario para la primera tarea."
           ],
-          "certa": 0,
-          "explica": "Empieza por la fuente que cambia y de la que depende la tarea. La cantidad de archivos o la popularidad no indican qué tan útil es.",
+          "certa": 2,
+          "explica": "La primera fuente es la que se actualiza y aporta lo necesario para la tarea. Puedes evaluar después la facilidad de acceso y la cantidad de información.",
           "ref": "passos"
         }
       ]
@@ -177,12 +177,12 @@
       "links": [
         {
           "t": "Entrevista lista",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/entrevista.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/es/prompts/entrevista.md",
           "icone": "arquivo"
         },
         {
           "t": "Tabla de fuentes",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/mapa-onde-mora.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/es/prompts/mapa-onde-mora.md",
           "icone": "arquivo"
         }
       ]

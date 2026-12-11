@@ -150,26 +150,26 @@
       "titulo": "Revisa tu decisión",
       "perguntas": [
         {
-          "p": "Aceptaste una sugerencia y quieres saber si falta que tomes una decisión. ¿Dónde miras?",
+          "p": "¿Qué área reúne las tareas que aceptaste y destaca las que requieren tu decisión?",
           "opcoes": [
-            "En Tasks, dentro de la tarea en curso.",
-            "En la conversación sobre otro tema que comparte la memoria.",
-            "En Make, junto a los trabajos terminados."
+            "En la conversación principal, en el último aviso.",
+            "En Make, en la entrega que se está preparando.",
+            "En Tasks, en la ficha de la tarea que aceptaste."
           ],
-          "certa": 0,
-          "explica": "Tasks muestra el avance y lo que depende de ti. Make reúne los trabajos terminados.",
+          "certa": 2,
+          "explica": "Tasks muestra las tareas en curso y destaca las que requieren tu intervención. También puedes recibir un aviso en la conversación principal.",
           "ref": "fluxo"
         },
         {
-          "p": "Una presentación está lista. ¿Dónde buscas la entrega?",
+          "p": "Una presentación quedó lista. ¿Dónde abres el archivo entregado?",
           "opcoes": [
-            "En Tasks, solo en las sugerencias nuevas.",
-            "En Make, en el área de trabajos terminados.",
-            "En cualquier canal, porque la memoria es compartida."
+            "En el canal, entre las solicitudes sobre el tema.",
+            "En Tasks, en los detalles de la tarea que aceptaste.",
+            "En Make, en el área de trabajos terminados."
           ],
-          "certa": 1,
-          "explica": "Make es el área de entregas listas. La memoria compartida no convierte cualquier canal en un catálogo.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "Make reúne los trabajos terminados. Tasks muestra el avance y el canal reúne la conversación sobre el tema.",
+          "ref": "passos"
         }
       ]
     },
@@ -179,7 +179,7 @@
       "links": [
         {
           "t": "Mapa de dónde está la información",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula2/prompts/mapa-onde-mora.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula2/es/prompts/mapa-onde-mora.md",
           "icone": "arquivo"
         }
       ]

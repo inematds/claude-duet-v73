@@ -123,12 +123,12 @@
           "conteudo": "Interview me about how I work, one question at a time. Ask about my goal, my priority, and where I keep my email, calendar, chats, meeting notes, and files. For each source, ask who updates it and how often. Describe each source without including sensitive data. At the end, show the priority, topic, app, person responsible, and update frequency. Mark anything uncertain as “to confirm” and wait for me to review it. Save the summary after I approve it."
         },
         {
-          "rot": "File · prompts/entrevista.md (tag aula3)",
+          "rot": "File · en/prompts/entrevista.md (tag aula3)",
           "icone": "arquivo",
-          "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
+          "conteudo": "# Context interview\n\nPaste this into Duet and answer one question at a time.\n\n> Interview me to understand how I work. Ask one question at a time. Find out my goals for this week, my priorities, what tends to change, and when you should interrupt me. Ask where I keep my email, calendar, team chat, meeting notes, and files. For each source, confirm who updates it and how often.\n>\n> Work from descriptions. Keep passwords and sensitive data out of the interview. If anything is missing, write “to confirm.” At the end, summarize my priorities, include a map of topic → app → owner → update frequency, and describe the kind of help I want to try first. Wait for my corrections. Once I confirm, save the summary for future conversations."
         }
       ],
-      "sub": "The original file in the kit is in Portuguese."
+      "sub": "You can copy or download the same file from the kit."
     },
     {
       "tipo": "pratica",
@@ -148,25 +148,25 @@
       "titulo": "Check your decision",
       "perguntas": [
         {
-          "p": "The summary says the wrong person maintains the calendar. What do you do?",
+          "p": "The summary assigned the schedule to the wrong person, and you know who updates it. What do you do?",
           "opcoes": [
-            "Save the summary and wait for Duet to notice the difference.",
-            "Correct the line and ask for a new summary before saving it.",
-            "Remove all mentions of who maintains the sources from the map."
+            "Save this version and fix it in the next review.",
+            "Correct who’s responsible and ask for a new summary.",
+            "Save the map with the owner marked as pending confirmation."
           ],
           "certa": 1,
-          "explica": "Make the correction before saving. Removing the field leaves out who maintains the source.",
+          "explica": "If you already know who updates the source, make the correction before asking Claude to save it. Mark only uncertain details as pending confirmation.",
           "ref": "fluxo"
         },
         {
-          "p": "Which source should you look at first for the next step?",
+          "p": "Which source should you prioritize for the first task?",
           "opcoes": [
-            "The one that changes and is needed for the task you chose.",
-            "The one with the most old files.",
-            "The one all the other teams have already used."
+            "The one that brings together the most reference records.",
+            "The one that’s already connected and takes the least effort.",
+            "The one that gets updated and supports the first task."
           ],
-          "certa": 0,
-          "explica": "Start with the source that changes and that your task depends on. The number of files or teams using it tells you little about how useful it is for your task.",
+          "certa": 2,
+          "explica": "Start with the source that gets updates and supports the task. You can weigh ease of access and volume later.",
           "ref": "passos"
         }
       ]
@@ -177,12 +177,12 @@
       "links": [
         {
           "t": "Interview prompt",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/entrevista.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/en/prompts/entrevista.md",
           "icone": "arquivo"
         },
         {
           "t": "Source table",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/mapa-onde-mora.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/en/prompts/mapa-onde-mora.md",
           "icone": "arquivo"
         }
       ]

@@ -96,8 +96,8 @@
         {
           "titulo": "Skill",
           "texto": [
-            "When you get a good result, ask “Turn this into a skill.” The skill defines the input, steps, deliverable, and precautions. Update it when you find a gap.",
-            "When you request the skill, specify the person, time period, and source as inputs. Confirm that the skill is available. Use the same fictional notes in both test runs."
+            "A skill defines the inputs, the steps, and what to deliver. After reviewing a result you’re happy with, try asking, “Turn this into a skill.”",
+            "Open the promises skill in the kit and paste the recipe along with the practice example. Try using the skill by name if it’s already available in your account. Review the output after each run."
           ]
         },
         {
@@ -122,12 +122,12 @@
         {
           "rot": "Test the skill with fictional notes",
           "icone": "chat",
-          "conteudo": "List only the commitments Ana made. For each one, include the commitment, person, deadline, and exact wording from the source. Put requests that haven’t been accepted in a separate list and leave the lists for review.\n\nFictional notes\nAna: I’ll get the summary to Bia by Friday.\nRui: Ana, can you schedule a call? Ana hasn’t replied yet."
+          "conteudo": "List only the commitments Ana made from December 7 through December 11, 2026. For each one, give the commitment, person, deadline, and source excerpt. Separate requests no one has accepted yet and leave the list for review.\n\nFictional notes\nDec. 7, Ana: I’ll send Bia the summary by Friday.\nDec. 8, Rui: Ana, can you schedule a call? Ana hasn’t replied yet."
         },
         {
           "rot": "Friday request",
           "icone": "chat",
-          "conteudo": "Every Friday at 3 p.m. local time, use the promessas-da-semana skill on the notes from [authorized source]. List only what [my name] promised this week. Show the original excerpt and leave the list for me to review."
+          "conteudo": "Every Friday at 3 p.m. local time, read the notes from [authorized source]. List only the commitments that [my name] made this week. For each one, cite the deadline and the source excerpt. Leave the list for my review."
         },
         {
           "rot": "Reminder to copy",
@@ -137,28 +137,28 @@
         {
           "rot": "Terminal · validate the skill",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/checar_skill.py skills/promessas-da-semana/SKILL.md"
+          "conteudo": "python3 ferramentas/checar_skill.py en/skills/promessas-da-semana/SKILL.md --lang en"
         },
         {
           "rot": "Terminal · count scheduled runs",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/pesar_rotinas.py exemplos/minhas-rotinas.json"
+          "conteudo": "python3 ferramentas/pesar_rotinas.py en/exemplos/minhas-rotinas.json"
         }
       ],
       "saida": {
         "selo": "real",
         "abas": [
           {
-            "rot": "Captured output · skill",
-            "html": "<pre>OK frontmatter delimitado\nOK name único em kebab-case\nOK description única e preenchida\nOK seção Entrada preenchida\nOK seção Passos preenchida\nOK seção Entregável preenchida\nOK seção Cuidados preenchida\nOK tamanho (99 palavras; teto do kit: 800)</pre>"
+            "rot": "Captured output (translated) · skill",
+            "html": "<pre>OK frontmatter has delimiters\nOK name is unique and uses kebab-case\nOK description is unique and filled in\nOK Input section is filled in\nOK Steps section is filled in\nOK Deliverable section is filled in\nOK Safeguards section is filled in\nOK length (114 words, kit cap: 800)</pre>"
           },
           {
-            "rot": "Captured output · routines",
-            "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
+            "rot": "Captured output (translated) · routines",
+            "html": "<pre>Planned runs per week: 7\nLow-weight runs: 1\nMedium-weight runs: 1\nHigh-weight runs: 5\nPersonal run cap: 6\nWARNING: 1 above the personal cap.\nCheck Settings &gt; Usage to see your plan usage.</pre>"
           }
         ]
       },
-      "sub": "Use the prompt below to test the workflow. The tools and their outputs are in Portuguese."
+      "sub": "Use the practice example below to test the recipe. The local tools print their output in Portuguese."
     },
     {
       "tipo": "pratica",
@@ -168,8 +168,8 @@
           "id": "e1",
           "titulo": "Try the list of promises",
           "min": "8 min",
-          "texto": "Paste your practice run and review it. Ask Duet to turn it into the promessas-da-semana skill. Test the skill for Ana and Rui. Write a request for a routine with a time, a source, and what to deliver. If you turn something on, choose a routine or a reminder and confirm when it will run next. If you lack access, write the lists and the request.",
-          "pronto": "Ana’s list has a deadline and a source. Rui’s list has no promise. Your request has a time, a source, and what to deliver. If you used Duet, you tested the skill by name. If you scheduled it, you checked the time."
+          "texto": "Open the promises skill in the kit. Paste the recipe and the practice example into Duet. First, ask for Ana’s list. Then repeat the request with Rui in place of Ana, using the same notes. If you don’t have access, make both lists on paper. Write the recurring request and include the time, source, and what to deliver. If you schedule it, check when it will run next.",
+          "pronto": "Ana’s list includes a deadline and a source. Rui’s list has no promises. The recurring request includes the time, source, and what to deliver. If you scheduled it, you checked when it will run next."
         }
       ]
     },
@@ -178,25 +178,25 @@
       "titulo": "Check your decision",
       "perguntas": [
         {
-          "p": "What sets the format for the recurring list of promises?",
+          "p": "What defines how the list is put together (inputs, steps, and what to deliver)?",
           "opcoes": [
-            "The routine with its scheduled day, time, and frequency.",
-            "The skill with its inputs, steps, and deliverable.",
-            "The brief that goes with the authorized sources."
+            "The schedule that says when to create the list.",
+            "The check-in that shows where there are updates.",
+            "The skill that describes how to prepare the list."
           ],
-          "certa": 1,
-          "explica": "The skill saves the steps and format. The routine sets the time. A check-in tracks the work.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "The skill stores the steps for putting the list together. The routine sets the time, and check-ins track work in connected apps.",
+          "ref": "passos"
         },
         {
           "p": "What does the sample routine counter measure?",
           "opcoes": [
-            "How much of your plan’s weekly allowance you’ve used.",
-            "Time left in the 5 h session.",
-            "Your planned total compared with your personal limit."
+            "Completed runs against the plan limit.",
+            "Planned runs against your personal limit.",
+            "The runs you still have room for in the 5 h session."
           ],
-          "certa": 2,
-          "explica": "The counter uses your planned runs. Your plan usage appears in Settings > Usage.",
+          "certa": 1,
+          "explica": "The counter adds up what you planned. To see your actual plan usage, open Settings > Usage.",
           "ref": "passos"
         }
       ]
@@ -207,17 +207,17 @@
       "links": [
         {
           "t": "Promessas da semana skill",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/skills/promessas-da-semana/SKILL.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/en/skills/promessas-da-semana/SKILL.md",
           "icone": "arquivo"
         },
         {
           "t": "Routine catalog",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/rotinas/catalogo.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/en/rotinas/catalogo.md",
           "icone": "arquivo"
         },
         {
           "t": "Planning example",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/exemplos/minhas-rotinas.json",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/en/exemplos/minhas-rotinas.json",
           "icone": "arquivo"
         }
       ]

@@ -146,24 +146,24 @@
         {
           "p": "Which limit do the morning brief and proactive check-ins count toward?",
           "opcoes": [
-            "It counts toward the Claude plan’s weekly limit.",
-            "It counts toward the 5 h session limit.",
-            "It counts toward a separate notification quota."
+            "Against the plan’s shared weekly limit.",
+            "Against the limit for the last 5-hour session.",
+            "Against the 5-hour limit while the app is open."
           ],
           "certa": 0,
-          "explica": "Proactive activity counts toward the weekly limit. The 5 h session has its own limit.",
+          "explica": "This background work counts toward the plan’s weekly limit. The 5 h session has its own limit.",
           "ref": "passos"
         },
         {
-          "p": "The check-in alert keeps coming, but it isn’t helping. What do you adjust?",
+          "p": "The check-ins include unnecessary alerts. How can you reduce usage and keep the Friday routine running?",
           "opcoes": [
-            "Make it more frequent so nothing gets missed.",
-            "Turn off the alert and go back to Usage to see the effect.",
-            "Ask it to run in more apps to justify the alert."
+            "Pause proactive work and keep the morning brief.",
+            "Pause the Friday routine and keep check-ins on.",
+            "Turn off check-ins and check Usage later."
           ],
-          "certa": 1,
-          "explica": "Turning off the alert cuts unnecessary work. Check your usage later and keep the tasks that deliver something useful.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "Turn off the check-in you don’t need and keep the routine you use. Then compare your usage in Settings > Usage.",
+          "ref": "passos"
         }
       ]
     },
@@ -173,17 +173,17 @@
       "links": [
         {
           "t": "Usage checklist",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/uso.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/en/checklists/uso.md",
           "icone": "arquivo"
         },
         {
           "t": "Your first-week plan",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/en/checklists/primeira-semana.md",
           "icone": "arquivo"
         },
         {
           "t": "Routine catalog",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/rotinas/catalogo.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/en/rotinas/catalogo.md",
           "icone": "arquivo"
         }
       ]

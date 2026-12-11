@@ -5,18 +5,18 @@
   "titulo": "Dê acesso à fonte certa",
   "titulo_curto": "Conexões",
   "minutos": 12,
-  "lead": "Comece pelo aplicativo que muda e que a tarefa precisa consultar. Se for usar o navegador na nuvem, saiba como assumir, entrar e devolver o controle sem deixar uma compra aberta.",
-  "objetivo": "Preparar um rascunho com fonte autorizada e conferir os cuidados para devolver o navegador.",
+  "lead": "Comece pelo aplicativo de que a tarefa precisa e que recebe atualizações. Se o Duet usar o navegador na nuvem, escolha entre entrar com segurança e concluir você mesmo uma etapa.",
+  "objetivo": "Escolher uma fonte autorizada e demonstrar quando usar o login seguro ou assumir o navegador.",
   "competencias": [
     "conexoes",
     "revisar-conexoes"
   ],
   "aprende": [
     {
-      "t": "Escolher a forma de acesso para uma fonte autorizada e demonstrar a devolução segura do navegador."
+      "t": "Escolher uma fonte autorizada e demonstrar quando usar o login seguro ou assumir o navegador."
     },
     {
-      "t": "Teste com uma única fonte"
+      "t": "Confira a fonte e ensaie os dois caminhos"
     },
     {
       "t": "Conferir o resultado com suas próprias evidências"
@@ -55,15 +55,15 @@
           "icone": "arquivo",
           "col": 3,
           "lin": 1,
-          "detalhe": "Se houver conector, faça a conexão na conta Claude se for necessário. Confira o rascunho com a fonte e confirme o escopo."
+          "detalhe": "Use uma conexão autorizada da sua conta Claude. Confira o rascunho com a fonte e confirme o escopo."
         },
         {
           "id": "d",
-          "titulo": "Navegador",
+          "titulo": "Login ou etapa?",
           "icone": "arquivo",
           "col": 2,
           "lin": 2,
-          "detalhe": "Sem conector, use o navegador na nuvem. Assuma o controle se precisar entrar."
+          "detalhe": "Em site sem conector, use o navegador na nuvem. Se só precisar entrar no site, use apenas o pedido de login seguro. Assuma o controle para concluir pessoalmente uma etapa na página."
         }
       ],
       "ligacoes": [
@@ -101,19 +101,19 @@
         {
           "titulo": "Comece pequeno",
           "texto": [
-            "Um conector liga o Duet a um aplicativo autorizado. Quando a conta Claude já tem essa conexão, ela vem junto. Delimite a fonte no pedido e confira o acesso disponível no aplicativo."
+            "Um conector liga o Duet a um aplicativo autorizado. As conexões da conta Claude vêm junto. Comece por um app já conectado e delimite a fonte que pode ser consultada no pedido. Se precisar conectar um app, siga o passo a passo oficial no fim da aula."
           ]
         },
         {
           "titulo": "Entre com segurança",
           "texto": [
-            "Em sites sem conector, peça ao Duet para abrir a página. Assuma o controle do navegador na nuvem. Se precisar entrar, use o pedido de login seguro. Mantenha a senha fora do chat."
+            "Para um site sem conector, peça ao Duet para abrir a página. Se o Claude só precisa que você entre no site, use apenas o pedido de login seguro. Digite a senha ali, fora do chat."
           ]
         },
         {
-          "titulo": "Devolva o controle",
+          "titulo": "Conclua uma etapa",
           "texto": [
-            "Confira a conta e a página que ficam abertas. Antes de devolver o controle ao Duet, finalize ou cancele compras em andamento e saia das contas que quer manter fora do alcance. Cookies e sessões ficam no navegador dele.",
+            "Se precisar concluir uma etapa você mesmo, assuma o controle do navegador. Antes de devolver o controle, finalize ou cancele compras em andamento e saia das contas que quer manter fora do alcance. Cookies e sessões ficam no navegador na nuvem.",
             "Compras do Duet estão disponíveis apenas nos EUA nos planos Pro, Max e Ultra. No Brasil, trate a compra como ação sua."
           ]
         },
@@ -142,10 +142,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Confira a fonte e o controle",
+          "titulo": "Confira a fonte e ensaie os dois caminhos",
           "min": "8 min",
-          "texto": "Indique se usaria conector ou navegador para uma fonte autorizada e por quê. Com a nota fictícia da aula 1, escreva um rascunho e confira a referência. Ensaie a devolução: antes de devolver, finalize ou cancele compras em andamento e saia de contas fora do escopo.",
-          "pronto": "você justificou a forma de acesso, conferiu a fonte e mostrou que nenhuma compra pendente nem conta fora do escopo ficaria aberta ao devolver o controle."
+          "texto": "Escolha um app de trabalho e indique se usaria um conector autorizado ou o navegador. Para testar sem abrir esse app, copie as duas linhas fictícias da aula 1 como fonte do pedido com escopo. Peça um resumo de decisão e proposta ou escreva o rascunho no papel. Então anote o que faria para só entrar num site e para concluir uma etapa na página.",
+          "pronto": "você justificou a forma de acesso e conferiu que o rascunho cita a linha 1 como decisão e a linha 2 como proposta. Para só entrar, indicou o pedido seguro. Para concluir uma etapa, indicou tomar o controle e devolver sem compras pendentes nem contas fora do escopo."
         }
       ]
     },
@@ -154,26 +154,26 @@
       "titulo": "Confira sua decisão",
       "perguntas": [
         {
-          "p": "O Duet precisa entrar num site aberto no navegador na nuvem. Qual é a ação segura?",
+          "p": "Claude só precisa que você entre no site. O que você faz?",
           "opcoes": [
-            "Use o pedido de login seguro e assuma o controle.",
-            "Digite a senha na conversa principal e apague depois.",
-            "Compartilhe a senha num arquivo e anexe à tarefa."
+            "Usa apenas o pedido de login seguro.",
+            "Assume o navegador e entra pela página.",
+            "Usa o pedido seguro após assumir o controle."
           ],
           "certa": 0,
-          "explica": "Use o pedido seguro. Guardar a senha no chat ou num anexo a coloca no material da tarefa.",
-          "ref": "fluxo"
+          "explica": "Para só entrar no site, use apenas o pedido seguro. Assumir o controle serve para você concluir uma etapa na página.",
+          "ref": "passos"
         },
         {
-          "p": "Antes de devolver o controle com uma compra em andamento, faça o quê?",
+          "p": "Você assumiu o navegador. Há uma compra em andamento e duas contas abertas. Só a conta de trabalho está no escopo. O que fazer antes de devolver?",
           "opcoes": [
-            "Só feche a janela local e espere o Duet retomar.",
-            "Apague o pedido da conversa e deixe a conta aberta.",
-            "Finalize ou cancele a compra e saia das contas fora do escopo."
+            "Cancela a compra e deixa a conta pessoal aberta.",
+            "Resolve a compra e encerra a sessão pessoal.",
+            "Sai das duas contas e deixa o carrinho aberto."
           ],
-          "certa": 2,
-          "explica": "Compras abertas e sessões de conta persistentes podem deixar ações disponíveis. Resolva a compra e encerre os acessos que devem ficar de fora.",
-          "ref": "fluxo"
+          "certa": 1,
+          "explica": "Finalize ou cancele a compra e encerre cada sessão que deve ficar fora do alcance do Duet. Sessões abertas podem continuar acessíveis.",
+          "ref": "passos"
         }
       ]
     },
@@ -187,8 +187,8 @@
           "icone": "arquivo"
         },
         {
-          "t": "Acesso a aplicativos na documentação oficial",
-          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "t": "Como conectar aplicativos na documentação oficial",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#h_ce3e24b70a",
           "icone": "link"
         }
       ]

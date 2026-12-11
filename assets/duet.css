@@ -1,0 +1,12 @@
+.ini-hero .ah-img {
+  align-self: center;
+  margin: 0;
+}
+
+.ini-hero .ah-img img {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  -webkit-mask-image: none;
+  mask-image: none;
+}

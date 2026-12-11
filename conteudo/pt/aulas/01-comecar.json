@@ -108,13 +108,15 @@
         {
           "titulo": "Mesma conta",
           "texto": [
-            "Há versões para iPhone, Android, Mac e web em claude.ai/duet. Tudo sincroniza. A memória, as skills e os conectores da conta Claude já aparecem na primeira conversa."
+            "Há versões para iPhone, Android, Mac e web em claude.ai/duet. Tudo sincroniza. A memória da sua conta já aparece na primeira conversa.",
+            "As skills são receitas reutilizáveis para preparar entregas. Os conectores ligam o Duet aos aplicativos que você autoriza, como o e-mail. As skills e os conectores da sua conta Claude também vêm junto."
           ]
         },
         {
           "titulo": "App fechado",
           "texto": [
-            "O Duet roda em um computador próprio na nuvem. Ele pode trabalhar nos apps conectados antes de você pedir e avisar quando precisar de você."
+            "O Duet roda em um computador próprio na nuvem. Ele pode trabalhar nos apps conectados antes de você pedir e avisar quando precisar de você.",
+            "O brief é o resumo da manhã, com seu dia e suas prioridades. Os check-ins são checagens periódicas dos aplicativos conectados para acompanhar o trabalho."
           ]
         }
       ]
@@ -151,24 +153,24 @@
         {
           "p": "O que define se uma conta Team pode começar?",
           "opcoes": [
-            "Onde o celular estava quando a conta foi aberta.",
-            "Ter instalado o aplicativo em todos os aparelhos.",
-            "País de cobrança elegível e ativação na organização."
+            "País em que você usa o app e ativação na organização.",
+            "País de cobrança elegível e acesso ativado na organização.",
+            "País de cobrança elegível e instalação do app nos aparelhos."
           ],
-          "certa": 2,
-          "explica": "No Team a organização precisa ativar, e a elegibilidade segue o país de cobrança. Aparelho e localização momentânea não decidem.",
+          "certa": 1,
+          "explica": "No Team, a organização precisa ativar o Duet. A elegibilidade segue o país de cobrança, independentemente do local onde você abre o app.",
           "ref": "passos"
         },
         {
-          "p": "O que acontece quando você fecha o aplicativo?",
+          "p": "O que acontece com uma tarefa em andamento quando você fecha o app?",
           "opcoes": [
-            "As tarefas são encerradas automaticamente.",
-            "O trabalho pode continuar na nuvem.",
-            "O Duet passa a usar os arquivos locais."
+            "Continua na nuvem mesmo com o app fechado.",
+            "Espera você reabrir o app para continuar.",
+            "Continua enquanto o dispositivo fica ligado."
           ],
-          "certa": 1,
-          "explica": "O Duet roda numa máquina na nuvem. Fechar a interface não encerra a máquina nem libera arquivos locais.",
-          "ref": "fluxo"
+          "certa": 0,
+          "explica": "O Duet roda em um computador próprio na nuvem. Fechar o app ou desligar seu dispositivo não encerra a tarefa.",
+          "ref": "passos"
         }
       ]
     },

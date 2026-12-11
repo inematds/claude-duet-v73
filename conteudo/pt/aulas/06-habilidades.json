@@ -96,8 +96,8 @@
         {
           "titulo": "Habilidade",
           "texto": [
-            "Depois de uma entrega bem feita, peça “transforme isso numa skill”. A receita define a entrada, os passos, o entregável e os cuidados. Ajuste depois de um uso que mostrou uma lacuna.",
-            "Ao pedir a skill, indique pessoa, período e fonte como entradas. Confirme que ela ficou disponível. Nas duas rodadas de teste, use as mesmas notas fictícias."
+            "A skill define as entradas, os passos e o que entregar. Como sugestão de uso, depois de revisar uma boa entrega, experimente pedir “transforme isso numa skill”.",
+            "Abra a skill de promessas no kit e cole a receita com o ensaio. Experimente usar o nome da skill se ela já estiver disponível na sua conta. Revise a saída nas duas rodadas."
           ]
         },
         {
@@ -122,12 +122,12 @@
         {
           "rot": "Ensaio da habilidade com notas fictícias",
           "icone": "chat",
-          "conteudo": "Liste apenas os compromissos que Ana assumiu. Para cada um, escreva compromisso, pessoa, prazo e trecho de origem. Separe pedidos ainda sem aceite e deixe a lista para revisão.\n\nNotas fictícias\nAna: Eu entrego o resumo para Bia até sexta.\nRui: Ana, pode agendar uma conversa? Ana ainda não respondeu."
+          "conteudo": "Liste apenas os compromissos que Ana assumiu de 7 a 11 de dezembro de 2026. Para cada um, escreva compromisso, pessoa, prazo e trecho de origem. Separe pedidos ainda sem aceite e deixe a lista para revisão.\n\nNotas fictícias\n7/12, Ana: Eu entrego o resumo para Bia até sexta.\n8/12, Rui: Ana, pode agendar uma conversa? Ana ainda não respondeu."
         },
         {
           "rot": "Pedido de sexta",
           "icone": "chat",
-          "conteudo": "Toda sexta às 15h, no meu horário local, use a skill promessas-da-semana nas notas de [fonte autorizada]. Liste só o que [meu nome] prometeu nesta semana. Mostre o trecho de origem e deixe a lista para minha revisão."
+          "conteudo": "Toda sexta às 15h, no meu horário local, leia as notas de [fonte autorizada]. Liste só os compromissos que [meu nome] assumiu nesta semana. Para cada um, cite o prazo e o trecho de origem. Deixe a lista para minha revisão."
         },
         {
           "rot": "Lembrete para copiar",
@@ -154,11 +154,11 @@
           },
           {
             "rot": "Saída capturada · rotinas",
-            "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
+            "html": "<pre>Execuções planejadas por semana: 7\nExecuções de peso baixo: 1\nExecuções de peso médio: 1\nExecuções de peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
           }
         ]
       },
-      "sub": "O pedido abaixo serve para testar a receita. As ferramentas e suas saídas estão em português."
+      "sub": "O ensaio abaixo serve para testar a receita. As ferramentas locais imprimem em português."
     },
     {
       "tipo": "pratica",
@@ -168,8 +168,8 @@
           "id": "e1",
           "titulo": "Experimente a lista de promessas",
           "min": "8 min",
-          "texto": "Cole o ensaio e revise. Peça ao Duet para transformá-lo na skill promessas-da-semana. Teste a skill para Ana e Rui. Escreva um pedido de rotina com hora, fonte e entrega. Se for ativar algo, escolha rotina ou lembrete e confirme o próximo horário. Sem acesso, escreva as listas e o pedido.",
-          "pronto": "a lista de Ana tem prazo e fonte e a de Rui fica sem promessa. Seu pedido tem hora, fonte e entrega. Se usou o Duet, testou a skill pelo nome. Se agendou, conferiu o horário."
+          "texto": "Abra a skill de promessas no kit. Cole a receita e o ensaio no Duet. Primeiro peça a lista de Ana. Em seguida, repita com Rui no lugar de Ana no pedido, mantendo as mesmas notas. Sem acesso, faça as duas listas no papel. Escreva o pedido de rotina com hora, fonte e entrega. Se agendar, confira o próximo horário.",
+          "pronto": "a lista de Ana tem prazo e fonte. A lista de Rui fica sem promessa. O pedido de rotina tem hora, fonte e entrega. Se agendou, você conferiu o próximo horário."
         }
       ]
     },
@@ -178,25 +178,25 @@
       "titulo": "Confira sua decisão",
       "perguntas": [
         {
-          "p": "O que define o formato recorrente da lista de promessas?",
+          "p": "O que define como a lista é montada (entradas, passos, entrega)?",
           "opcoes": [
-            "A rotina com dia, hora e frequência de execução.",
-            "A skill com entradas, passos e entregável.",
-            "O brief que acompanha as fontes autorizadas."
+            "A agenda com o horário de execução da lista.",
+            "A checagem que indica onde há novidades.",
+            "A skill que descreve como preparar a lista."
           ],
-          "certa": 1,
-          "explica": "A skill guarda o procedimento e o formato. A rotina reserva o horário, e um check-in acompanha trabalho.",
-          "ref": "fluxo"
+          "certa": 2,
+          "explica": "A skill guarda a receita para montar a lista. A rotina marca o horário e os check-ins acompanham o trabalho nos apps conectados.",
+          "ref": "passos"
         },
         {
           "p": "O que o exemplo do contador de rotinas mede?",
           "opcoes": [
-            "Uso semanal já consumido no plano.",
-            "Tempo que sobrou na sessão de 5 h.",
-            "Total planejado comparado ao teto pessoal."
+            "As execuções já feitas em relação ao limite do plano.",
+            "As execuções planejadas em relação ao teto pessoal.",
+            "As execuções que ainda cabem na sessão de 5 h."
           ],
-          "certa": 2,
-          "explica": "O contador trabalha com seu planejamento. O consumo do plano aparece em Settings > Usage.",
+          "certa": 1,
+          "explica": "O contador soma o que você planejou. Para saber o consumo real do plano, abra Settings > Usage.",
           "ref": "passos"
         }
       ]

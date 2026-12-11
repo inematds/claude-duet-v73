@@ -108,13 +108,15 @@
         {
           "titulo": "Same account",
           "texto": [
-            "Duet is available on iPhone, Android, Mac, and the web at claude.ai/duet. Everything syncs. Your Claude account’s memory, skills, and connectors are available from your first conversation."
+            "It’s available on iPhone, Android, Mac, and the web at claude.ai/duet. Everything syncs. Your account memory is already there in your first conversation.",
+            "Skills are reusable recipes for preparing work. Connectors link Duet to apps you authorize, like email. The skills and connectors from your Claude account carry over, too."
           ]
         },
         {
           "titulo": "With the app closed",
           "texto": [
-            "Duet runs on its own computer in the cloud. It can work in your connected apps before you ask and let you know when it needs you."
+            "Duet runs on its own computer in the cloud. It can work in your connected apps before you ask and let you know when it needs you.",
+            "The brief is your morning summary of the day ahead and your priorities. Check-ins regularly review your connected apps to keep track of work."
           ]
         }
       ]
@@ -151,24 +153,24 @@
         {
           "p": "What determines whether a Team account can get started?",
           "opcoes": [
-            "Where your phone was when you opened the account.",
-            "Whether you installed the app on all your devices.",
-            "An eligible billing country and activation by the organization."
+            "Eligible country of use and Duet enabled for the team.",
+            "Eligible billing country and Duet enabled for the team.",
+            "Eligible billing country and the app installed on each device."
           ],
-          "certa": 2,
-          "explica": "On Team, your organization must enable Duet, and eligibility depends on your billing country. Your device and current location don’t affect eligibility.",
+          "certa": 1,
+          "explica": "On Team, your organization needs to enable Duet. Eligibility depends on your billing country, regardless of where you open the app.",
           "ref": "passos"
         },
         {
-          "p": "What happens when you close the app?",
+          "p": "What happens to a task in progress when you close the app?",
           "opcoes": [
-            "Tasks end automatically.",
-            "Work can continue in the cloud.",
-            "Duet starts using your local files."
+            "It keeps running in the cloud even with the app closed.",
+            "It waits for you to reopen the app before continuing.",
+            "It keeps running as long as your device stays on."
           ],
-          "certa": 1,
-          "explica": "Duet runs on a computer in the cloud. Closing the app leaves that computer running and gives Duet no access to your local files.",
-          "ref": "fluxo"
+          "certa": 0,
+          "explica": "Duet runs on its own computer in the cloud. The task keeps running if you close the app or turn off your device.",
+          "ref": "passos"
         }
       ]
     },
@@ -178,7 +180,7 @@
       "links": [
         {
           "t": "Your first-week plan",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/en/checklists/primeira-semana.md",
           "icone": "arquivo"
         },
         {

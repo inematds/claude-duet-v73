@@ -30,7 +30,7 @@
       "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
       "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
     },
-    "capa_alt": "Caderno, calendário, bandeja de papel e chave sobre uma mesa.",
+    "capa_alt": "Claude Duet · INEMA.CLUB. Caderno, checklist com chave e calendário representam contexto, regras e rotina.",
     "numeros": [
       {
         "v": "7",
@@ -163,7 +163,8 @@
     "conv_placar": "Você fez {p} de {m} pontos possíveis.",
     "conv_licao": "Lição:",
     "conv_recomecar": "Recomeçar a conversa",
-    "conv_feita": "Seu melhor placar: {p} de {m} pontos."
+    "conv_feita": "Seu melhor placar: {p} de {m} pontos.",
+    "copiar_manual": "Copie o texto selecionado"
   },
   "icone": "chat",
   "kit": {
@@ -246,7 +247,7 @@
         "icone": "lupa",
         "col": 3,
         "lin": 3,
-        "detalhe": "Abre sites sem conector e permite que você assuma o controle."
+        "detalhe": "Abre sites sem conector. Use o pedido de login seguro para entrar ou assuma o controle para concluir uma etapa na página."
       },
       {
         "id": "skills",

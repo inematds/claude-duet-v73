@@ -5,18 +5,18 @@
   "titulo": "Da acceso a la fuente adecuada",
   "titulo_curto": "Conexiones",
   "minutos": 12,
-  "lead": "Empieza por la app que la tarea necesita consultar y cuya información cambia. Si vas a usar el navegador en la nube, aprende a tomar el control, iniciar sesión y devolver el control sin dejar una compra abierta.",
-  "objetivo": "Preparar un borrador con una fuente autorizada y revisar qué hacer antes de devolver el control del navegador.",
+  "lead": "Empieza por la aplicación que necesitas para la tarea y que se actualiza. Si Duet usa el navegador en la nube, elige entre iniciar sesión de forma segura o completar un paso por tu cuenta.",
+  "objetivo": "Elegir una fuente autorizada y demostrar cuándo usar el inicio de sesión seguro o tomar el control del navegador.",
   "competencias": [
     "conexoes",
     "revisar-conexoes"
   ],
   "aprende": [
     {
-      "t": "Elegir cómo acceder a una fuente autorizada y demostrar cómo devolver el control del navegador de forma segura."
+      "t": "Elegir una fuente autorizada y demostrar cuándo usar el inicio de sesión seguro o tomar el control del navegador."
     },
     {
-      "t": "Prueba con una sola fuente"
+      "t": "Revisa la fuente y practica las dos opciones"
     },
     {
       "t": "Verificar el resultado con tus propias evidencias"
@@ -55,15 +55,15 @@
           "icone": "arquivo",
           "col": 3,
           "lin": 1,
-          "detalhe": "Si existe un conector, conéctalo en tu cuenta de Claude si hace falta. Revisa el borrador con la fuente y confirma el alcance."
+          "detalhe": "Usa una conexión autorizada de tu cuenta de Claude. Revisa el borrador con la fuente y confirma el alcance."
         },
         {
           "id": "d",
-          "titulo": "Navegador",
+          "titulo": "¿Iniciar sesión o completar un paso?",
           "icone": "arquivo",
           "col": 2,
           "lin": 2,
-          "detalhe": "Si no hay conector, usa el navegador en la nube. Toma el control si necesitas iniciar sesión."
+          "detalhe": "Si el sitio no tiene conector, usa el navegador en la nube. Si solo necesitas entrar al sitio, usa la solicitud de inicio de sesión seguro. Toma el control para completar personalmente un paso en la página."
         }
       ],
       "ligacoes": [
@@ -101,19 +101,19 @@
         {
           "titulo": "Empieza con poco",
           "texto": [
-            "Un conector vincula Duet a una aplicación autorizada. Si tu cuenta de Claude ya tiene esa conexión, Duet la aprovecha. Especifica qué fuente debe usar y verifica a qué puedes acceder en la aplicación."
+            "Un conector vincula Duet a una aplicación autorizada. Las conexiones de tu cuenta de Claude se conservan. Empieza por una app ya conectada y delimita la fuente que se puede consultar. Si necesitas conectar una app, sigue las instrucciones oficiales al final de la lección."
           ]
         },
         {
           "titulo": "Inicia sesión de forma segura",
           "texto": [
-            "En sitios sin conector, pídele a Duet que abra la página. Toma el control del navegador en la nube. Si necesitas iniciar sesión, usa la solicitud de inicio de sesión seguro. Mantén la contraseña fuera del chat."
+            "Si el sitio no tiene conector, pídele a Duet que abra la página. Si Claude solo necesita que entres al sitio, usa la solicitud de inicio de sesión seguro. Escribe la contraseña ahí, fuera del chat."
           ]
         },
         {
-          "titulo": "Devuelve el control",
+          "titulo": "Completa un paso",
           "texto": [
-            "Revisa qué cuenta y qué página quedan abiertas. Antes de devolverle el control a Duet, completa o cancela las compras en curso y cierra sesión en las cuentas a las que no quieres que tenga acceso. Las cookies y las sesiones quedan en su navegador.",
+            "Si necesitas completar un paso por tu cuenta, toma el control del navegador. Antes de devolver el control, finaliza o cancela las compras en curso y cierra sesión en las cuentas que quieras mantener fuera del alcance de Duet. Las cookies y las sesiones quedan en el navegador en la nube.",
             "Las compras de Duet están disponibles solo en EE. UU. en los planes Pro, Max y Ultra. En Brasil, encárgate tú de la compra."
           ]
         },
@@ -142,10 +142,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Verifica la fuente y el control del navegador",
+          "titulo": "Revisa la fuente y practica las dos opciones",
           "min": "8 min",
-          "texto": "Indica si usarías un conector o un navegador para acceder a una fuente autorizada y por qué. Con la nota ficticia de la lección 1, escribe un borrador y verifica la referencia. Practica cómo devolver el control. Antes de hacerlo, completa o cancela las compras en curso y cierra sesión en las cuentas que queden fuera del alcance.",
-          "pronto": "Justificaste la forma de acceso, verificaste la fuente y mostraste que no quedaría abierta ninguna compra pendiente ni ninguna cuenta fuera del alcance al devolver el control."
+          "texto": "Elige una app de trabajo y di si usarías un conector autorizado o el navegador. Para el ensayo, pega las dos líneas ficticias de la lección 1 como única fuente. Pide un resumen de la decisión y la propuesta o escríbelo en papel. Después, anota qué harías para iniciar sesión y para completar un paso en la página.",
+          "pronto": "justificaste cómo accederías y comprobaste que el borrador cita la línea 1 como decisión y la línea 2 como propuesta. Para solo entrar, indicaste qué pedir de forma segura. Para completar un paso, indicaste que tomarías el control y lo devolverías sin compras pendientes ni cuentas fuera del alcance."
         }
       ]
     },
@@ -154,26 +154,26 @@
       "titulo": "Revisa tu decisión",
       "perguntas": [
         {
-          "p": "Duet necesita iniciar sesión en un sitio abierto en el navegador en la nube. ¿Cuál es la acción segura?",
+          "p": "Claude solo necesita que entres al sitio. ¿Qué haces?",
           "opcoes": [
-            "Usa la solicitud de inicio de sesión seguro y toma el control.",
-            "Escribe la contraseña en la conversación principal y bórrala después.",
-            "Comparte la contraseña en un archivo y adjúntalo a la tarea."
+            "Usa solo la solicitud de inicio de sesión seguro.",
+            "Toma el control del navegador e inicia sesión en la página.",
+            "Usa la solicitud segura después de tomar el control."
           ],
           "certa": 0,
-          "explica": "Usa la solicitud de inicio de sesión seguro. Si guardas la contraseña en el chat o en un archivo adjunto, queda entre los materiales de la tarea.",
-          "ref": "fluxo"
+          "explica": "Si solo quieres iniciar sesión en el sitio, usa la solicitud segura. Tomar el control te permite completar un paso en la página.",
+          "ref": "passos"
         },
         {
-          "p": "¿Qué debes hacer si hay una compra en curso antes de devolver el control?",
+          "p": "Tomaste el control del navegador. Hay una compra en curso y dos sesiones abiertas. Solo la cuenta de trabajo está dentro del alcance. ¿Qué haces antes de devolver el control?",
           "opcoes": [
-            "Solo cierra la ventana local y espera a que Duet retome la tarea.",
-            "Borra el pedido de la conversación y deja la sesión abierta.",
-            "Completa o cancela la compra y cierra sesión en las cuentas fuera del alcance."
+            "Cancela la compra y deja abierta la sesión de la cuenta personal.",
+            "Resuelve la compra y cierra la sesión de la cuenta personal.",
+            "Cierra sesión en ambas cuentas y deja abierto el carrito."
           ],
-          "certa": 2,
-          "explica": "Las compras en curso y las sesiones abiertas pueden dejar acciones disponibles. Resuelve la compra y cierra sesión en las cuentas que deban quedar fuera del alcance.",
-          "ref": "fluxo"
+          "certa": 1,
+          "explica": "Completa o cancela la compra y cierra cada sesión que quieras dejar fuera del alcance de Duet. Las sesiones abiertas pueden seguir accesibles.",
+          "ref": "passos"
         }
       ]
     },
@@ -183,12 +183,12 @@
       "links": [
         {
           "t": "Lista de verificación de seguridad",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/es/checklists/seguranca.md",
           "icone": "arquivo"
         },
         {
-          "t": "Acceso a aplicaciones en la documentación oficial",
-          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "t": "Cómo conectar aplicaciones según la documentación oficial",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#h_ce3e24b70a",
           "icone": "link"
         }
       ]

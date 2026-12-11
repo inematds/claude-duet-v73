@@ -5,18 +5,18 @@
   "titulo": "Give access to the right source",
   "titulo_curto": "Connections",
   "minutos": 12,
-  "lead": "Start with the app that has changing information your task depends on. If you use the cloud browser, know how to take control, sign in, and hand it back without leaving a purchase in progress.",
-  "objetivo": "Prepare a draft using an authorized source and check what to do before handing back browser control.",
+  "lead": "Start with the app your task needs and that gets updates. If Duet uses the cloud browser, choose whether to sign in securely or complete a step yourself.",
+  "objetivo": "Choose an authorized source and show when to use secure sign-in or take control of the browser.",
   "competencias": [
     "conexoes",
     "revisar-conexoes"
   ],
   "aprende": [
     {
-      "t": "Choose how to access an authorized source and show how to hand back control of the browser safely."
+      "t": "Choose an authorized source and show when to use secure sign-in or take control of the browser."
     },
     {
-      "t": "Test with one source"
+      "t": "Check the source and practice both options"
     },
     {
       "t": "Check the result against your own evidence"
@@ -55,15 +55,15 @@
           "icone": "arquivo",
           "col": 3,
           "lin": 1,
-          "detalhe": "If a connector exists, connect it to your Claude account if needed. Check the draft against the source and confirm the scope."
+          "detalhe": "Use an authorized connection from your Claude account. Check the draft against the source and confirm the scope."
         },
         {
           "id": "d",
-          "titulo": "Browser",
+          "titulo": "Sign in or complete a step?",
           "icone": "arquivo",
           "col": 2,
           "lin": 2,
-          "detalhe": "If there's no connector, use the cloud browser. Take control if you need to sign in."
+          "detalhe": "For a site without a connector, use the cloud browser. If all you need to do is sign in, use the secure sign-in prompt. Take control if you need to complete a step yourself on the page."
         }
       ],
       "ligacoes": [
@@ -101,19 +101,19 @@
         {
           "titulo": "Start small",
           "texto": [
-            "A connector links Duet to an authorized app. If your Claude account already has that connection, it carries over. Specify the source in your request and check what you can access in the app."
+            "A connector links Duet to an app you authorize. Existing connections carry over from your Claude account. Start with an app you’ve already connected and specify which source Duet can use. If you need to connect an app, see the official instructions at the end of the lesson."
           ]
         },
         {
           "titulo": "Sign in safely",
           "texto": [
-            "For sites without a connector, ask Duet to open the page. Take control of the cloud browser. If you need to sign in, use the secure sign-in prompt. Keep your password out of the chat."
+            "For a site without a connector, ask Duet to open the page. If Claude only needs you to sign in, use the secure sign-in prompt. Enter your password there, outside the chat."
           ]
         },
         {
-          "titulo": "Hand back control",
+          "titulo": "Complete a step",
           "texto": [
-            "Check which account and page are still open. Before handing control back to Duet, complete or cancel any purchases in progress and sign out of any accounts you want to keep private. Cookies and sessions stay in Duet’s browser.",
+            "If you need to complete a step yourself, take control of the browser. Before handing back control, finish or cancel any purchases in progress and sign out of accounts you want to keep out of reach. Cookies and sessions stay in the cloud browser.",
             "Duet purchases are available only in the US on Pro, Max, and Ultra plans. In Brazil, make the purchase yourself."
           ]
         },
@@ -142,10 +142,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Check the source and browser control",
+          "titulo": "Check the source and practice both options",
           "min": "8 min",
-          "texto": "Say whether you’d use a connector or a browser to access an authorized source, and why. Use the fictional note from lesson 1 to write a draft and check the reference. Practice handing back control. First, complete or cancel any purchases in progress and sign out of accounts that are out of scope.",
-          "pronto": "you explained why you chose that access method, checked the source, and showed that no pending purchase or out-of-scope account would remain open when you handed control back."
+          "texto": "Choose a work app and say whether you’d use an authorized connector or the browser. For the rehearsal, paste the two fictional lines from lesson 1 as the only source. Ask for a summary of the decision and proposal or draft it on paper. Then note what you’d do to sign in to a site and to finish a step on the page.",
+          "pronto": "you explained your choice of access method and checked that the draft cites line 1 as the decision and line 2 as the proposal. For sign-in only, you identified the safe request. To finish a step, you said you’d take control and hand it back with no pending purchases or accounts outside the scope left open."
         }
       ]
     },
@@ -154,26 +154,26 @@
       "titulo": "Check your decision",
       "perguntas": [
         {
-          "p": "Duet needs to sign in to a site open in the cloud browser. What's the safe action?",
+          "p": "Claude only needs you to sign in to the site. What do you do?",
           "opcoes": [
-            "Use the secure sign-in request and take control.",
-            "Type your password in the main chat and delete it afterward.",
-            "Share your password in a file and attach it to the task."
+            "Use only the secure sign-in prompt.",
+            "Take over the browser and sign in on the page.",
+            "Use the secure sign-in prompt after taking control."
           ],
           "certa": 0,
-          "explica": "Use the secure sign-in request. Putting your password in the chat or an attachment makes it part of the task materials.",
-          "ref": "fluxo"
+          "explica": "If you only need to sign in, use the secure sign-in prompt. Take control when you need to complete a step on the page yourself.",
+          "ref": "passos"
         },
         {
-          "p": "What should you do about a purchase in progress before handing back control?",
+          "p": "You took control of the browser. A purchase is in progress, and two accounts are signed in. Only the work account is in scope. What should you do before handing control back?",
           "opcoes": [
-            "Just close your local window and wait for Duet to pick up where you left off.",
-            "Delete the request from the chat and leave the account signed in.",
-            "Complete or cancel the purchase and sign out of accounts outside the task's scope."
+            "Cancel the purchase and leave the personal account signed in.",
+            "Handle the purchase and sign out of the personal account.",
+            "Sign out of both accounts and leave the cart open."
           ],
-          "certa": 2,
-          "explica": "Unfinished purchases and signed-in accounts can leave actions available. Complete or cancel the purchase and sign out of the accounts you want to keep out of scope.",
-          "ref": "fluxo"
+          "certa": 1,
+          "explica": "Complete or cancel the purchase and sign out of each account Duet should have no access to. Open sessions may still be accessible.",
+          "ref": "passos"
         }
       ]
     },
@@ -183,12 +183,12 @@
       "links": [
         {
           "t": "Safety checklist",
-          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/en/checklists/seguranca.md",
           "icone": "arquivo"
         },
         {
-          "t": "App access in the official documentation",
-          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet",
+          "t": "How to connect apps in the official documentation",
+          "href": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet#h_ce3e24b70a",
           "icone": "link"
         }
       ]

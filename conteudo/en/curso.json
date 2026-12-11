@@ -30,7 +30,7 @@
       "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
       "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
     },
-    "capa_alt": "A notebook, calendar, paper tray, and key on a desk.",
+    "capa_alt": "Claude Duet · INEMA.CLUB. A notebook, a checklist with a key, and a calendar represent context, rules, and routine.",
     "numeros": [
       {
         "v": "7",
@@ -164,6 +164,7 @@
     "conv_licao": "Lesson:",
     "conv_recomecar": "Restart conversation",
     "conv_feita": "Your best score: {p} out of {m} points.",
+    "copiar_manual": "Copy the selected text",
     "comecar": "Start lesson",
     "nesta_vai": "In this lesson, you’ll",
     "trocar_tema": "Switch between light and dark themes",
@@ -277,7 +278,7 @@
         "icone": "lupa",
         "col": 3,
         "lin": 3,
-        "detalhe": "Opens websites without a connector and lets you take over."
+        "detalhe": "It opens sites without a connector. Use the secure sign-in prompt to sign in, or take control to complete a step on the page."
       },
       {
         "id": "skills",

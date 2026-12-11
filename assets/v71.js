@@ -202,16 +202,37 @@
 
   /* copiar */
   document.querySelectorAll(".copiar").forEach(function (b) {
+    var aviso;
     b.addEventListener("click", function () {
       var pre = b.closest(".cod").querySelector("pre");
-      var txt = pre ? pre.innerText : "";
-      var feito = function () {
-        var orig = b.getAttribute("data-rot");
-        b.classList.add("ok"); b.lastChild.textContent = b.getAttribute("data-ok");
-        setTimeout(function () { b.classList.remove("ok"); b.lastChild.textContent = orig; }, 1800);
+      if (!pre) return;
+      var mostrar = function (rotulo, copiado) {
+        clearTimeout(aviso);
+        b.classList.toggle("ok", copiado);
+        b.lastChild.textContent = b.getAttribute(rotulo);
+        aviso = setTimeout(function () {
+          b.classList.remove("ok");
+          b.lastChild.textContent = b.getAttribute("data-rot");
+        }, copiado ? 1800 : 4000);
       };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(feito, feito);
-      else { var r = document.createRange(); r.selectNodeContents(pre); var s = getSelection(); s.removeAllRanges(); s.addRange(r); try { document.execCommand("copy"); } catch (e) {} feito(); }
+      var feito = function () {
+        mostrar("data-ok", true);
+      };
+      var copiarManualmente = function () {
+        var faixa = document.createRange();
+        faixa.selectNodeContents(pre);
+        var selecao = window.getSelection();
+        selecao.removeAllRanges();
+        selecao.addRange(faixa);
+        var copiado = false;
+        try { copiado = document.execCommand("copy"); } catch (e) {}
+        mostrar(copiado ? "data-ok" : "data-manual", copiado);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(pre.innerText).then(feito, copiarManualmente);
+      } else {
+        copiarManualmente();
+      }
     });
   });
 
