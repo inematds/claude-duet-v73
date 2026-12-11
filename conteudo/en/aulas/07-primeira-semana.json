@@ -1,0 +1,186 @@
+{
+  "slug": "primeira-semana",
+  "num": 7,
+  "menu": "Weekly usage",
+  "titulo": "Adjust the schedule after the first week",
+  "titulo_curto": "Weekly usage",
+  "minutos": 12,
+  "lead": "Duet can monitor your sources while the app is closed. At the end of the week, check whether the alerts were worth the usage. Keep only the routine that gave you something to review or decide.",
+  "objetivo": "Review your Duet usage and choose a routine to keep, adjust, or pause.",
+  "competencias": [
+    "primeira-semana",
+    "revisar-primeira-semana"
+  ],
+  "aprende": [
+    {
+      "t": "Review your Duet usage and choose a routine to keep, adjust, or pause."
+    },
+    {
+      "t": "Wrap up your first week"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "A paper weekly planner with a marker.",
+  "pecas": [
+    "rotinas",
+    "limites",
+    "voce"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Check your usage and decide",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Usage",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Check your session and weekly limits in Settings > Usage."
+        },
+        {
+          "id": "b",
+          "titulo": "Was it useful?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Compare the alerts and deliverables with the decisions they helped you make."
+        },
+        {
+          "id": "c",
+          "titulo": "Keep",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Keep a useful routine with a clear schedule and deliverable."
+        },
+        {
+          "id": "d",
+          "titulo": "Pause",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Turn off the brief or check-ins, stop routines, or pause proactive work. Check back later."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Yes"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Go back",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "What to consider in your review",
+      "passos": [
+        {
+          "titulo": "Two limits",
+          "texto": [
+            "These are the same limits as your Claude plan: a 5 h session and a weekly limit. The brief and proactive check-ins count toward the weekly limit."
+          ]
+        },
+        {
+          "titulo": "Make a cut",
+          "texto": [
+            "Go to Settings > Usage. Turn off the morning brief or check-ins if they aren’t helping. Stop routines that add noise or pause proactive work."
+          ]
+        },
+        {
+          "titulo": "Check the source",
+          "texto": [
+            "Duet checks sources at intervals and can misread a conversation. Check urgent matters directly and review drafts before you approve them."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "Prompt to adjust a routine",
+          "icone": "chat",
+          "conteudo": "Pause the [name] routine. Before I confirm, tell me which routine you identified. After the change, tell me what’s still active so I can check."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Wrap up your first week",
+          "min": "8 min",
+          "texto": "Open Settings > Usage, identify the two limits, and compare a routine with what it delivered. Note what you’d keep, turn off, or pause. If you don’t have access, write down which fields you’ll check and practice making the decision using the catalog.",
+          "pronto": "your review distinguishes the session and weekly limits, picks a routine, and names the specific change you’ll make and the source you’ll check."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "Which limit do the morning brief and proactive check-ins count toward?",
+          "opcoes": [
+            "Your plan’s weekly limit.",
+            "Only that day’s 5 h session.",
+            "A separate usage allowance for scheduled work."
+          ],
+          "certa": 0,
+          "explica": "Proactive activity counts toward the weekly limit. The 5 h session has its own limit.",
+          "ref": "passos"
+        },
+        {
+          "p": "The check-in alert keeps coming, but it isn’t helping. What do you adjust?",
+          "opcoes": [
+            "Make it more frequent so nothing gets missed.",
+            "Turn off the alert and go back to Usage to see the effect.",
+            "Ask it to run in more apps to justify the alert."
+          ],
+          "certa": 1,
+          "explica": "Turning off the alert cuts unnecessary work. Check your usage later and keep the tasks that deliver something useful.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Usage checklist",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/uso.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Your first-week plan",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

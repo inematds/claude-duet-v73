@@ -1,0 +1,186 @@
+{
+  "slug": "comecar",
+  "num": 1,
+  "menu": "Começar",
+  "titulo": "Posso usar o Claude Duet?",
+  "titulo_curto": "Começar",
+  "minutos": 12,
+  "lead": "Você quer que o Claude continue trabalhando quando fechar o aplicativo. Descubra se sua conta pode usar o Duet e escolha uma tarefa simples para a primeira experiência.",
+  "objetivo": "Conferir se sua conta tem acesso e definir um primeiro rascunho seguro.",
+  "competencias": [
+    "comecar",
+    "revisar-comecar"
+  ],
+  "aprende": [
+    {
+      "t": "Conferir se sua conta tem acesso e definir um primeiro rascunho seguro."
+    },
+    {
+      "t": "Escolha seu primeiro rascunho"
+    },
+    {
+      "t": "Conferir o resultado com suas próprias evidências"
+    }
+  ],
+  "hero_alt": "Computador e telefone sobre uma mesa, com luz de janela.",
+  "pecas": [
+    "voce",
+    "nuvem"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Da sua conta ao primeiro rascunho",
+      "sub": "Clique nos blocos e siga as setas. Veja o caminho quando faltar uma condição.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Sua conta",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Use a conta Claude que você já tem."
+        },
+        {
+          "id": "b",
+          "titulo": "Tem acesso?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Confira plano, país de cobrança e, no Team, se a organização ativou."
+        },
+        {
+          "id": "c",
+          "titulo": "Rascunho",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Escolha um pedido que permita revisão e seja simples desfazer."
+        },
+        {
+          "id": "d",
+          "titulo": "Verifique",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Identifique qual requisito está faltando antes de depender da ferramenta."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sim"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Não"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Volte",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Quem pode usar e onde abrir",
+      "passos": [
+        {
+          "titulo": "Planos",
+          "texto": [
+            "Pro, Max, Ultra e Team incluem Duet sem custo extra. No Team a organização precisa ativá-lo. Enterprise está em beta privado por vendas."
+          ]
+        },
+        {
+          "titulo": "Onde funciona",
+          "texto": [
+            "O país de cobrança importa. Brasil está incluído. Espaço Econômico Europeu, Reino Unido e Suíça ficam de fora."
+          ]
+        },
+        {
+          "titulo": "Mesma conta",
+          "texto": [
+            "Há versões para iPhone, Android, Mac e web em claude.ai/duet. Tudo sincroniza. A memória, as skills e os conectores da conta Claude já aparecem na primeira conversa."
+          ]
+        },
+        {
+          "titulo": "App fechado",
+          "texto": [
+            "O Duet roda em um computador próprio na nuvem. Ele pode trabalhar nos apps conectados antes de você pedir e avisar quando precisar de você."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Pedido curto",
+          "icone": "chat",
+          "conteudo": "Prepare um rascunho com as próximas decisões de uma reunião minha. Use apenas as notas que eu fornecer. Mostre a fonte e deixe para eu revisar."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Faça no seu trabalho",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Escolha seu primeiro rascunho",
+          "min": "8 min",
+          "texto": "Anote seu plano, país de cobrança e, se for Team, se houve ativação. Escolha uma tarefa pequena e descreva a fonte que você autorizaria. Se já tiver acesso, abra o Duet com a conta Claude.",
+          "pronto": "sua ficha diz se o acesso está confirmado ou o que ainda falta, e qual rascunho você começaria sem ação externa."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Confira sua decisão",
+      "perguntas": [
+        {
+          "p": "O que define se uma conta Team pode começar?",
+          "opcoes": [
+            "País de cobrança elegível e ativação na organização.",
+            "Onde o celular estava quando a conta foi aberta.",
+            "Ter instalado o aplicativo em todos os aparelhos."
+          ],
+          "certa": 0,
+          "explica": "No Team a organização precisa ativar, e a elegibilidade segue o país de cobrança. Aparelho e localização momentânea não decidem.",
+          "ref": "passos"
+        },
+        {
+          "p": "O que acontece quando você fecha o aplicativo?",
+          "opcoes": [
+            "As tarefas são encerradas automaticamente.",
+            "O trabalho pode continuar na nuvem.",
+            "O Duet passa a usar os arquivos locais."
+          ],
+          "certa": 1,
+          "explica": "O Duet roda numa máquina na nuvem. Fechar a interface não encerra a máquina nem libera arquivos locais.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Arquivos desta aula no kit",
+      "links": [
+        {
+          "t": "Roteiro da primeira semana",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

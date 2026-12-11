@@ -1,0 +1,186 @@
+{
+  "slug": "primeira-semana",
+  "num": 7,
+  "menu": "Uso semanal",
+  "titulo": "Ajusta el ritmo después de la primera semana",
+  "titulo_curto": "Uso semanal",
+  "minutos": 12,
+  "lead": "Duet puede dar seguimiento a tus fuentes con la aplicación cerrada. Al final de la semana, revisa si los avisos valieron el consumo y conserva solo la rutina que te dejó algo por revisar o decidir.",
+  "objetivo": "Revisa el uso de Duet y elige una rutina para mantener, ajustar o pausar.",
+  "competencias": [
+    "primeira-semana",
+    "revisar-primeira-semana"
+  ],
+  "aprende": [
+    {
+      "t": "Revisa el uso de Duet y elige una rutina para mantener, ajustar o pausar."
+    },
+    {
+      "t": "Cierra tu primera semana"
+    },
+    {
+      "t": "Verificar el resultado con tus propias evidencias"
+    }
+  ],
+  "hero_alt": "Agenda semanal de papel con un marcador.",
+  "pecas": [
+    "rotinas",
+    "limites",
+    "voce"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Revisa el uso y decide",
+      "sub": "Haz clic en los bloques y sigue las flechas. Mira qué camino seguir si falta algún requisito.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Usage",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Revisa el límite por sesión y el límite semanal en Settings > Usage."
+        },
+        {
+          "id": "b",
+          "titulo": "¿Fue útil?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Compara los avisos y las entregas con las decisiones que te ayudaron a tomar."
+        },
+        {
+          "id": "c",
+          "titulo": "Mantén",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Mantén una rutina útil con un horario claro y un resultado definido."
+        },
+        {
+          "id": "d",
+          "titulo": "Pausa",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Desactiva el resumen o los seguimientos, detén rutinas o pausa el trabajo proactivo. Vuelve a revisar."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sí"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Vuelve",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Qué tener en cuenta al revisar",
+      "passos": [
+        {
+          "titulo": "Dos límites",
+          "texto": [
+            "Son los mismos del plan de Claude: sesión de 5 h y límite semanal. El resumen y los seguimientos proactivos cuentan para el límite semanal."
+          ]
+        },
+        {
+          "titulo": "Reduce el uso",
+          "texto": [
+            "Ve a Settings > Usage. Desactiva el resumen de la mañana o los seguimientos si no te ayudan. Detén las rutinas que generaron ruido o pausa el trabajo proactivo."
+          ]
+        },
+        {
+          "titulo": "Revisa la fuente",
+          "texto": [
+            "Duet revisa las fuentes cada cierto tiempo y puede malinterpretar una conversación. Verifica los asuntos urgentes en la fuente y revisa los borradores antes de aprobarlos."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Cómo pedir un ajuste",
+          "icone": "chat",
+          "conteudo": "Pausa la rutina [nombre]. Antes de que yo confirme, dime qué rutina identificaste. Después del cambio, dime qué sigue activo para que pueda revisarlo."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Ponlo en práctica en tu trabajo",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Cierra tu primera semana",
+          "min": "8 min",
+          "texto": "Abre Settings > Usage, distingue los dos límites y compara una rutina con el resultado que te dio. Anota qué mantendrías, desactivarías o pausarías. Si no tienes acceso, escribe qué campos consultarías y practica la decisión con el catálogo.",
+          "pronto": "tu revisión distingue el límite por sesión del semanal, elige una rutina e indica qué ajuste harás y qué fuente revisarás."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Revisa tu decisión",
+      "perguntas": [
+        {
+          "p": "¿Para qué límite cuentan el resumen de la mañana y los seguimientos proactivos?",
+          "opcoes": [
+            "Para el límite semanal del plan.",
+            "Solo para la sesión de 5 h de ese día.",
+            "Para una cuota de uso reservada a las tareas programadas."
+          ],
+          "certa": 0,
+          "explica": "La actividad proactiva cuenta para el límite semanal. La sesión de 5 h tiene su propio límite.",
+          "ref": "passos"
+        },
+        {
+          "p": "Te está llegando un aviso de seguimiento que no te ayuda. ¿Qué ajustas?",
+          "opcoes": [
+            "Aumentas la frecuencia para que no se te pase nada.",
+            "Desactivas el aviso y vuelves a Usage para evaluar el uso.",
+            "Pides que el seguimiento se ejecute en más aplicaciones para justificar el aviso."
+          ],
+          "certa": 1,
+          "explica": "Desactivar el aviso reduce el trabajo innecesario. Después, revisa el uso y quédate con las tareas que te dan un resultado útil.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Archivos de esta lección en el kit",
+      "links": [
+        {
+          "t": "Lista de verificación de uso",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/uso.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Guía para la primera semana",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "habilidades",
+  "num": 6,
+  "menu": "Skills y rutinas",
+  "titulo": "Repite lo que funcionó con una skill",
+  "titulo_curto": "Skills y rutinas",
+  "minutos": 12,
+  "lead": "Una skill guarda cómo preparar la entrega. Una rutina indica cuándo hacerla. Prueba el procedimiento en un caso pequeño antes de reservarle un horario.",
+  "objetivo": "Probar una skill y escribir la solicitud de una rutina con hora, fuente y entrega.",
+  "competencias": [
+    "habilidades",
+    "revisar-habilidades"
+  ],
+  "aprende": [
+    {
+      "t": "Probar una skill y escribir la solicitud de una rutina con hora, fuente y entrega."
+    },
+    {
+      "t": "Prueba la lista de promesas"
+    },
+    {
+      "t": "Verificar el resultado con tus propias evidencias"
+    }
+  ],
+  "hero_alt": "Fichas de papel y reloj de mesa.",
+  "pecas": [
+    "skills",
+    "rotinas"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "De la entrega revisada a la rutina",
+      "sub": "Haz clic en los bloques y sigue las flechas. Mira qué camino seguir si falta algún requisito.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Entrada",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Elige ejemplos autorizados y di qué esperas recibir."
+        },
+        {
+          "id": "b",
+          "titulo": "¿Funcionó?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Revisa la entrega y la evidencia antes de preparar el proceso para repetirlo."
+        },
+        {
+          "id": "c",
+          "titulo": "Programa",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Indica en lenguaje natural la frecuencia, la hora y el resultado."
+        },
+        {
+          "id": "d",
+          "titulo": "Ajusta",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Corrige el paso que falló y pide que se actualice la skill."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sí"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Vuelve",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Procedimiento y horario",
+      "passos": [
+        {
+          "titulo": "Habilidad",
+          "texto": [
+            "Después de una buena entrega, pide «convierte esto en una skill». El procedimiento define la entrada, los pasos, el entregable y las precauciones. Ajústalo si al usarlo ves que falta algo."
+          ]
+        },
+        {
+          "titulo": "Rutina",
+          "texto": [
+            "Indica la hora en lenguaje natural. Puedes pedir que se cambie, se pause o se borre la rutina. Mantén las reglas de aprobación."
+          ]
+        },
+        {
+          "titulo": "Haz las cuentas",
+          "texto": [
+            "En la raíz del kit, Python 3 verifica el formato de la skill y cuenta las ejecuciones planificadas. Los pesos del ejemplo ayudan a comparar el esfuerzo. Puedes ver el consumo real en Settings > Usage."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Solicitud del viernes",
+          "icone": "chat",
+          "conteudo": "Todos los viernes a las 15h, en mi horario local, usa las notas autorizadas de esta semana para hacer una lista de lo que prometí. Muestra el fragmento original y deja la lista lista para que la revise."
+        },
+        {
+          "rot": "Terminal · validar la skill",
+          "icone": "terminal",
+          "conteudo": "python3 ferramentas/checar_skill.py skills/promessas-da-semana/SKILL.md"
+        },
+        {
+          "rot": "Terminal · contar las repeticiones",
+          "icone": "terminal",
+          "conteudo": "python3 ferramentas/pesar_rotinas.py exemplos/minhas-rotinas.json"
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "Salida capturada · skill",
+            "html": "<pre>OK frontmatter delimitado\nOK name único em kebab-case\nOK description única e preenchida\nOK seção Entrada preenchida\nOK seção Passos preenchida\nOK seção Entregável preenchida\nOK seção Cuidados preenchida\nOK tamanho (99 palavras; teto do kit: 800)</pre>"
+          },
+          {
+            "rot": "Salida capturada · rutinas",
+            "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Ponlo en práctica en tu trabajo",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Prueba la lista de promesas",
+          "min": "8 min",
+          "texto": "Abre la skill Promesas de la semana. Dale notas autorizadas con una promesa y una solicitud que aún no se haya aceptado. Pide que convierta el resultado revisado en una skill y escribe la programación. Si quieres probar los comandos, ejecútalos en la raíz del kit.",
+          "pronto": "la lista incluye la promesa con su fuente y separa la solicitud aún sin aceptar. La programación indica la hora, la fuente y el resultado."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Revisa tu decisión",
+      "perguntas": [
+        {
+          "p": "¿Qué define el formato de la lista de promesas que se prepara cada semana?",
+          "opcoes": [
+            "El día de la semana elegido para repetir el trabajo.",
+            "La skill con las entradas, los pasos y el entregable.",
+            "El aviso proactivo que revisa las aplicaciones conectadas."
+          ],
+          "certa": 1,
+          "explica": "La skill guarda el procedimiento y el formato. La rutina reserva el horario y un check-in da seguimiento al trabajo.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "¿Qué mide el contador de rutinas del ejemplo?",
+          "opcoes": [
+            "El consumo total de Duet en el plan semanal.",
+            "La duración de la sesión de 5 h que queda en el plan.",
+            "Las ejecuciones planificadas en relación con el límite que elegiste."
+          ],
+          "certa": 2,
+          "explica": "El contador usa lo que programaste. El consumo del plan aparece en Settings > Usage.",
+          "ref": "passos"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Archivos de esta lección en el kit",
+      "links": [
+        {
+          "t": "Skill Promesas de la semana",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/skills/promessas-da-semana/SKILL.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Catálogo de rutinas",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/rotinas/catalogo.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Ejemplo de planificación",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/exemplos/minhas-rotinas.json",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

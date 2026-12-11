@@ -1,0 +1,188 @@
+{
+  "slug": "areas",
+  "num": 2,
+  "menu": "Áreas de Duet",
+  "titulo": "Encuentra el trabajo que ya empezaste",
+  "titulo_curto": "Áreas de Duet",
+  "minutos": 12,
+  "lead": "El pedido, su avance y la entrega están en lugares distintos. Saber dónde mirar te evita pedir lo mismo dos veces o buscar un documento en medio de la conversación.",
+  "objetivo": "Elegir entre la conversación principal, Tasks, los canales y Make para una tarea concreta.",
+  "competencias": [
+    "areas",
+    "revisar-areas"
+  ],
+  "aprende": [
+    {
+      "t": "Elegir entre la conversación principal, Tasks, los canales y Make para una tarea concreta."
+    },
+    {
+      "t": "Recorre las cuatro áreas"
+    },
+    {
+      "t": "Verificar el resultado con tus propias evidencias"
+    }
+  ],
+  "hero_alt": "Tres bandejas de documentos sobre una mesa.",
+  "pecas": [
+    "conversa",
+    "canais",
+    "tasks",
+    "make"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "De la conversación al trabajo listo",
+      "sub": "Haz clic en los bloques y sigue las flechas. Mira qué camino seguir si falta algún requisito.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Conversación",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Retoma un pedido en la conversación principal o en un canal por tema."
+        },
+        {
+          "id": "b",
+          "titulo": "Tasks",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Acepta o crea la tarea y revisa qué depende de ti."
+        },
+        {
+          "id": "c",
+          "titulo": "Make",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Consulta trabajos terminados, como documentos y presentaciones."
+        },
+        {
+          "id": "d",
+          "titulo": "Tu decisión",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Si Tasks indica que Duet te necesita, responde antes de esperar la entrega."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Listo"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Pide"
+        },
+        {
+          "de": "d",
+          "para": "b",
+          "rot": "Vuelve",
+          "volta": "dir"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Dónde mirar ahora",
+      "passos": [
+        {
+          "titulo": "Conversación principal",
+          "texto": [
+            "Es una conversación que puedes retomar donde la dejaste. Úsala para aclarar el pedido."
+          ]
+        },
+        {
+          "titulo": "Canales",
+          "texto": [
+            "Agrupa las conversaciones por tema. Los canales comparten la memoria."
+          ]
+        },
+        {
+          "titulo": "Tasks",
+          "texto": [
+            "Es la lista compartida. Cuando creas una tarea o aceptas una sugerencia, el trabajo empieza de inmediato. Ahí puedes ver qué depende de ti."
+          ]
+        },
+        {
+          "titulo": "Make",
+          "texto": [
+            "Reúne trabajos terminados, como documentos, presentaciones, paneles y modelos financieros."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Modelo para planear una tarea",
+          "icone": "chat",
+          "conteudo": "Tema: [cuál]\nPedido: [qué preparar]\nFuente: [dónde está]\nSi depende de mí: [qué decisión]\nEntrega: [qué voy a abrir y revisar]"
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Ponlo en práctica en tu trabajo",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Recorre las cuatro áreas",
+          "min": "8 min",
+          "texto": "Haz un mapa con cuatro preguntas: ¿dónde aclaro el pedido, dónde sigo su avance, dónde converso por tema y dónde abro el trabajo terminado? Aplícalo a una tarea tuya.",
+          "pronto": "asociaste cada pregunta con el área correspondiente e indicaste en cuál buscarías una decisión pendiente."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Revisa tu decisión",
+      "perguntas": [
+        {
+          "p": "Aceptaste una sugerencia y quieres saber si falta que tomes una decisión. ¿Dónde miras?",
+          "opcoes": [
+            "En la conversación sobre otro tema que comparte la memoria.",
+            "En Make, junto a los trabajos terminados.",
+            "En Tasks, dentro de la tarea en curso."
+          ],
+          "certa": 2,
+          "explica": "Tasks muestra el avance y lo que depende de ti. Make reúne los trabajos terminados.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "Una presentación está lista. ¿Dónde buscas la entrega?",
+          "opcoes": [
+            "En Make, en el área de trabajos terminados.",
+            "En Tasks, solo en las sugerencias nuevas.",
+            "En cualquier canal, porque la memoria es compartida."
+          ],
+          "certa": 0,
+          "explica": "Make es el área de entregas listas. La memoria compartida no convierte cualquier canal en un catálogo.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Archivos de esta lección en el kit",
+      "links": [
+        {
+          "t": "Mapa de dónde está la información",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula2/prompts/mapa-onde-mora.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

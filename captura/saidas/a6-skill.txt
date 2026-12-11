@@ -1,0 +1,8 @@
+OK frontmatter delimitado
+OK name único em kebab-case
+OK description única e preenchida
+OK seção Entrada preenchida
+OK seção Passos preenchida
+OK seção Entregável preenchida
+OK seção Cuidados preenchida
+OK tamanho (99 palavras; teto do kit: 800)

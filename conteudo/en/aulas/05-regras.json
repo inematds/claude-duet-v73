@@ -1,0 +1,199 @@
+{
+  "slug": "regras",
+  "num": 5,
+  "menu": "Rules",
+  "titulo": "Decide when Duet can act on its own",
+  "titulo_curto": "Rules",
+  "minutos": 12,
+  "lead": "You can fix a draft. Sending an email or making a payment has consequences. Sort actions by what a mistake would cost, and require approval for actions you need to decide on.",
+  "objetivo": "Set rules for reversible actions, approvals, and quiet hours.",
+  "competencias": [
+    "regras",
+    "revisar-regras"
+  ],
+  "aprende": [
+    {
+      "t": "Set rules for reversible actions, approvals, and quiet hours."
+    },
+    {
+      "t": "Write your rules"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "A folder with a draft and a pencil for review.",
+  "pecas": [
+    "regras",
+    "voce"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Would a mistake here be cheap to fix and easy to undo?",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Draft",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Start with a proposal and check that the source supports it."
+        },
+        {
+          "id": "b",
+          "titulo": "Low risk?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Is the action authorized, cheap to fix, and easy to undo?"
+        },
+        {
+          "id": "c",
+          "titulo": "Save",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Save a draft when the action is within scope."
+        },
+        {
+          "id": "d",
+          "titulo": "Approve",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "If it affects someone else, money, or data, make the decision yourself. Keep prohibited actions out of the workflow."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Yes"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Go back",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Rules that help you decide",
+      "passos": [
+        {
+          "titulo": "Can act on its own",
+          "texto": [
+            "Start with actions you can undo, like organizing references or saving a draft."
+          ]
+        },
+        {
+          "titulo": "Ask first",
+          "texto": [
+            "Require approval for each specific action before sending, paying, signing, or deleting. Allow once grants permission for one action. Settings > Rules stores instructions. Payments still require approval."
+          ]
+        },
+        {
+          "titulo": "Never",
+          "texto": [
+            "Keep passwords and sensitive data out of the chat. Use the tool’s controls where available. Set quiet hours until 9 a.m. and schedule routines for weekdays."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "File · regras/regras-base.md (tag aula5)",
+          "icone": "arquivo",
+          "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nDepois de colar, ajuste os controles disponíveis para brief, check-ins e rotinas. As linhas são instruções de trabalho. Use aprovações e limites da ferramenta onde estiverem disponíveis."
+        },
+        {
+          "rot": "Terminal · generate text locally",
+          "icone": "terminal",
+          "conteudo": "python3 ferramentas/montar_regras.py exemplos/minhas-regras.json"
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "Captured output · rules",
+            "html": "<pre>- Comece com um rascunho e indique a fonte para minha revisão.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Use meu horário local (America/Sao_Paulo). Mantenha silêncio das 18:00 às 09:00.\n- Nada antes das 9h. Deixe o fim de semana em silêncio salvo autorização expressa para uma ocasião.\n- As aprovações acima prevalecem. Só prossiga sozinho se o erro for barato e desfazível.\n- Ações de baixo risco no meu escopo:\n  - Organizar as referências autorizadas\n  - Salvar rascunhos para minha revisão\n- Se houver dúvida, peça minha decisão. Mantenha senhas e dados sensíveis fora do chat.</pre>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Write your rules",
+          "min": "8 min",
+          "texto": "Adapt and paste the template. Confirm your local time zone with Duet. If you use Python 3, open the kit folder and run the lesson command with the example first.",
+          "pronto": "You have one allowed action you can undo, four actions that require approval, and a rule to stay quiet before 9 a.m. and on weekends."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "Which action can Duet take on its own to start?",
+          "opcoes": [
+            "Organize references into a list you can review.",
+            "Send a payment request for a well-documented agreement.",
+            "Delete duplicate files from the shared folder."
+          ],
+          "certa": 0,
+          "explica": "Organizing references is easy to undo. You decide whether to send or delete.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "A standing rule covers a routine that includes a purchase. How does Duet handle the payment?",
+          "opcoes": [
+            "It uses the allowed hours to make the payment without interrupting you.",
+            "It still asks for approval before paying.",
+            "It allows payment when the store’s email account is connected."
+          ],
+          "certa": 1,
+          "explica": "Payments still require approval even with a rule or routine in place. You approve the payment itself.",
+          "ref": "passos"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Rules by risk level",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/regras/regras-por-risco.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Example for generating rules",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula5/exemplos/minhas-regras.json",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

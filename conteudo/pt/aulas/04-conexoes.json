@@ -1,0 +1,191 @@
+{
+  "slug": "conexoes",
+  "num": 4,
+  "menu": "Conexões",
+  "titulo": "Dê acesso à fonte certa",
+  "titulo_curto": "Conexões",
+  "minutos": 12,
+  "lead": "Comece pelo aplicativo que muda e que a tarefa precisa consultar. Se for usar o navegador na nuvem, saiba como assumir, entrar e devolver o controle sem deixar uma compra aberta.",
+  "objetivo": "Escolher a forma de acesso para uma fonte autorizada e demonstrar a devolução segura do navegador.",
+  "competencias": [
+    "conexoes",
+    "revisar-conexoes"
+  ],
+  "aprende": [
+    {
+      "t": "Escolher a forma de acesso para uma fonte autorizada e demonstrar a devolução segura do navegador."
+    },
+    {
+      "t": "Teste com uma única fonte"
+    },
+    {
+      "t": "Conferir o resultado com suas próprias evidências"
+    }
+  ],
+  "hero_alt": "Chave metálica ao lado de uma bolsa fechada.",
+  "pecas": [
+    "conectores",
+    "navegador"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Da fonte autorizada à conferência",
+      "sub": "Clique nos blocos e siga as setas. Veja o caminho quando faltar uma condição.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Fonte",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Escolha uma fonte autorizada que muda e é útil agora."
+        },
+        {
+          "id": "b",
+          "titulo": "Conector?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Veja se o app já está conectado à sua conta Claude."
+        },
+        {
+          "id": "c",
+          "titulo": "Confira",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Compare o rascunho com a fonte e confirme o escopo."
+        },
+        {
+          "id": "d",
+          "titulo": "Navegador",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Sem conector, use o navegador na nuvem. Assuma o controle se precisar entrar."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sim"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Não"
+        },
+        {
+          "de": "d",
+          "para": "c",
+          "rot": "Revê"
+        },
+        {
+          "de": "c",
+          "para": "a",
+          "rot": "Volte",
+          "volta": "cima"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Conexão com escopo claro",
+      "passos": [
+        {
+          "titulo": "Comece pequeno",
+          "texto": [
+            "Apps conectados ao Claude vêm junto. Escolha um que tenha o que você precisa e autorize só as fontes da tarefa."
+          ]
+        },
+        {
+          "titulo": "Entre com segurança",
+          "texto": [
+            "Em sites sem conector, use o pedido de login seguro do navegador na nuvem. Mantenha a senha fora do chat."
+          ]
+        },
+        {
+          "titulo": "Devolva o controle",
+          "texto": [
+            "Finalize ou cancele compras em andamento e saia das contas que você quer manter fora do alcance. Cookies e logins ficam no navegador dele."
+          ]
+        },
+        {
+          "titulo": "Dados e arquivos",
+          "texto": [
+            "Mantenha saúde e finanças fora desse fluxo. Arquivos locais precisam ser anexados ou estar numa pasta liberada no app Mac."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Pedido com escopo",
+          "icone": "chat",
+          "conteudo": "Use só [fonte autorizada] para preparar [rascunho]. Indique a data e a referência do que encontrar. Se faltar acesso ou evidência, explique o que falta e espere minha decisão."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Faça no seu trabalho",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Teste com uma única fonte",
+          "min": "8 min",
+          "texto": "Escolha uma fonte que você pode consultar. Indique se a verificaria por conector ou navegador. Se testar no navegador, siga o checklist. Para praticar sem login, descreva os passos de devolução.",
+          "pronto": "você delimitou a fonte, sabe usar o pedido seguro e consegue dizer o que fechar e de quais contas sair antes de devolver o controle."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Confira sua decisão",
+      "perguntas": [
+        {
+          "p": "O Duet precisa entrar num site aberto no navegador na nuvem. Qual é a ação segura?",
+          "opcoes": [
+            "Digite a senha na conversa principal e apague depois.",
+            "Use o pedido de login seguro e assuma o controle.",
+            "Compartilhe a senha num arquivo e anexe à tarefa."
+          ],
+          "certa": 1,
+          "explica": "Use o pedido seguro. Guardar a senha no chat ou num anexo a coloca no material da tarefa.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "Antes de devolver o controle com uma compra em andamento, faça o quê?",
+          "opcoes": [
+            "Só feche a janela local e espere o Duet retomar.",
+            "Apague o pedido da conversa e deixe a conta aberta.",
+            "Finalize ou cancele a compra e saia das contas fora do escopo."
+          ],
+          "certa": 2,
+          "explica": "Compras abertas e sessões de conta persistentes podem deixar ações disponíveis. Resolva a compra e encerre os acessos que devem ficar de fora.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Arquivos desta aula no kit",
+      "links": [
+        {
+          "t": "Checklist de segurança",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

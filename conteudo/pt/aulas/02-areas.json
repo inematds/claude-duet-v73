@@ -1,0 +1,188 @@
+{
+  "slug": "areas",
+  "num": 2,
+  "menu": "Áreas do Duet",
+  "titulo": "Encontre o trabalho que já começou",
+  "titulo_curto": "Áreas do Duet",
+  "minutos": 12,
+  "lead": "Uma solicitação, o andamento e a entrega têm lugares diferentes. Saber onde olhar evita pedir a mesma coisa duas vezes ou procurar um documento no meio da conversa.",
+  "objetivo": "Escolher entre conversa principal, Tasks, canais e Make para uma tarefa concreta.",
+  "competencias": [
+    "areas",
+    "revisar-areas"
+  ],
+  "aprende": [
+    {
+      "t": "Escolher entre conversa principal, Tasks, canais e Make para uma tarefa concreta."
+    },
+    {
+      "t": "Percorra as quatro áreas"
+    },
+    {
+      "t": "Conferir o resultado com suas próprias evidências"
+    }
+  ],
+  "hero_alt": "Três bandejas de documentos sobre uma mesa.",
+  "pecas": [
+    "conversa",
+    "canais",
+    "tasks",
+    "make"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Da conversa ao trabalho pronto",
+      "sub": "Clique nos blocos e siga as setas. Veja o caminho quando faltar uma condição.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Conversa",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Retome um pedido na conversa principal ou num canal por assunto."
+        },
+        {
+          "id": "b",
+          "titulo": "Tasks",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Aceite ou crie a tarefa e acompanhe o que depende de você."
+        },
+        {
+          "id": "c",
+          "titulo": "Make",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Veja trabalhos prontos, como documentos e apresentações."
+        },
+        {
+          "id": "d",
+          "titulo": "Sua decisão",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Se Tasks mostrar que o Duet precisa de você, responda antes de esperar pela entrega."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Pronto"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Pede"
+        },
+        {
+          "de": "d",
+          "para": "b",
+          "rot": "Volte",
+          "volta": "dir"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Onde olhar agora",
+      "passos": [
+        {
+          "titulo": "Conversa principal",
+          "texto": [
+            "É uma linha de conversa que retoma de onde parou. Use para esclarecer o pedido."
+          ]
+        },
+        {
+          "titulo": "Canais",
+          "texto": [
+            "Agrupe conversas por assunto. Os canais compartilham a memória."
+          ]
+        },
+        {
+          "titulo": "Tasks",
+          "texto": [
+            "É a lista compartilhada. Ao criar uma tarefa ou aceitar uma sugerida, o trabalho começa na hora. Veja ali o que depende de você."
+          ]
+        },
+        {
+          "titulo": "Make",
+          "texto": [
+            "Reúne trabalhos prontos, como documentos, decks, painéis e modelos financeiros."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Modelo para planejar uma tarefa",
+          "icone": "chat",
+          "conteudo": "Assunto: [qual]\nPedido: [o que preparar]\nFonte: [onde mora]\nSe depender de mim: [qual decisão]\nEntrega: [o que vou abrir e revisar]"
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Faça no seu trabalho",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Percorra as quatro áreas",
+          "min": "8 min",
+          "texto": "Faça um mapa com quatro perguntas: onde esclareço o pedido, onde acompanho, onde converso por assunto e onde abro o trabalho pronto? Aplique a uma demanda sua.",
+          "pronto": "você associou cada pergunta à área certa e indicou em qual delas procuraria um pedido de decisão."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Confira sua decisão",
+      "perguntas": [
+        {
+          "p": "Você aceitou uma sugestão e quer ver se falta sua decisão. Onde olhar?",
+          "opcoes": [
+            "Na conversa de outro assunto que compartilha a memória.",
+            "Em Make, junto aos trabalhos que ficaram prontos.",
+            "Em Tasks, na tarefa em andamento."
+          ],
+          "certa": 2,
+          "explica": "Tasks mostra o andamento e o que precisa de você. Make reúne trabalhos prontos.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "Uma apresentação ficou pronta. Onde você procura a entrega?",
+          "opcoes": [
+            "Em Make, na área de trabalhos prontos.",
+            "Em Tasks, apenas nas novas sugestões.",
+            "Num canal qualquer, porque a memória é compartilhada."
+          ],
+          "certa": 0,
+          "explica": "Make é a área de entregas prontas. A memória em comum não transforma qualquer canal em um catálogo.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Arquivos desta aula no kit",
+      "links": [
+        {
+          "t": "Mapa de onde mora a informação",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula2/prompts/mapa-onde-mora.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

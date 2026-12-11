@@ -1,0 +1,186 @@
+{
+  "slug": "primeira-semana",
+  "num": 7,
+  "menu": "Uso semanal",
+  "titulo": "Ajuste o ritmo depois da primeira semana",
+  "titulo_curto": "Uso semanal",
+  "minutos": 12,
+  "lead": "O Duet pode acompanhar suas fontes com o aplicativo fechado. Ao fim da semana, veja se os avisos valeram o uso e mantenha só a rotina que trouxe algo para revisar ou decidir.",
+  "objetivo": "Conferir o uso do Duet e escolher uma rotina para manter, ajustar ou pausar.",
+  "competencias": [
+    "primeira-semana",
+    "revisar-primeira-semana"
+  ],
+  "aprende": [
+    {
+      "t": "Conferir o uso do Duet e escolher uma rotina para manter, ajustar ou pausar."
+    },
+    {
+      "t": "Feche sua primeira semana"
+    },
+    {
+      "t": "Conferir o resultado com suas próprias evidências"
+    }
+  ],
+  "hero_alt": "Agenda semanal de papel com um marcador.",
+  "pecas": [
+    "rotinas",
+    "limites",
+    "voce"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Confira o uso e decida",
+      "sub": "Clique nos blocos e siga as setas. Veja o caminho quando faltar uma condição.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Usage",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Confira os limites de sessão e semanal em Settings > Usage."
+        },
+        {
+          "id": "b",
+          "titulo": "Foi útil?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Compare os avisos e entregas com as decisões que ajudaram a tomar."
+        },
+        {
+          "id": "c",
+          "titulo": "Mantenha",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Mantenha uma rotina útil com horário e entregável claros."
+        },
+        {
+          "id": "d",
+          "titulo": "Pause",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Desligue brief ou check-ins, pare rotinas ou pause proativo. Volte para conferir."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sim"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Não"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Volte",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "O que pesar na revisão",
+      "passos": [
+        {
+          "titulo": "Dois limites",
+          "texto": [
+            "São os mesmos do plano Claude: sessão de 5 h e limite semanal. Brief e check-ins proativos contam no semanal."
+          ]
+        },
+        {
+          "titulo": "Faça um corte",
+          "texto": [
+            "Veja Settings > Usage. Desligue o brief da manhã ou os check-ins quando não ajudarem. Pare rotinas que trouxeram ruído ou pause o trabalho proativo."
+          ]
+        },
+        {
+          "titulo": "Revise a fonte",
+          "texto": [
+            "O Duet verifica as fontes em intervalos e pode interpretar uma conversa errado. Confira urgências diretamente e revise os rascunhos antes de aprovar."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Pedido para ajustar",
+          "icone": "chat",
+          "conteudo": "Pause a rotina [nome]. Antes de eu confirmar, diga qual rotina você identificou. Depois da mudança, diga o que ficou ativo para eu conferir."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Faça no seu trabalho",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Feche sua primeira semana",
+          "min": "8 min",
+          "texto": "Abra Settings > Usage, diferencie os dois limites e compare uma rotina com o que ela entregou. Anote o que manteria, desligaria ou pausaria. Sem acesso, escreva quais campos vai consultar e ensaie a decisão com o catálogo.",
+          "pronto": "sua revisão separa sessão e semana, escolhe uma rotina e indica o ajuste concreto e a fonte que vai verificar."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Confira sua decisão",
+      "perguntas": [
+        {
+          "p": "Onde contam o brief da manhã e os check-ins proativos?",
+          "opcoes": [
+            "No limite semanal do plano.",
+            "Apenas na sessão de 5 h daquele dia.",
+            "Em um saldo de uso reservado a agendamentos."
+          ],
+          "certa": 0,
+          "explica": "A atividade proativa pesa no semanal. A sessão de 5 h é outro limite.",
+          "ref": "passos"
+        },
+        {
+          "p": "O aviso de checagem está chegando sem ajudar. O que você ajusta?",
+          "opcoes": [
+            "Aumenta a frequência para garantir que nada se perca.",
+            "Desliga o aviso e volta a Usage para avaliar.",
+            "Pede que rode em mais aplicativos para justificar o aviso."
+          ],
+          "certa": 1,
+          "explica": "Desligar o aviso corta trabalho dispensável. Confira depois o uso e permaneça com as tarefas que trazem uma entrega útil.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Arquivos desta aula no kit",
+      "links": [
+        {
+          "t": "Checklist de uso",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/uso.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Roteiro da primeira semana",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

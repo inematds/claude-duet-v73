@@ -1,0 +1,191 @@
+{
+  "slug": "conexoes",
+  "num": 4,
+  "menu": "Connections",
+  "titulo": "Give access to the right source",
+  "titulo_curto": "Connections",
+  "minutos": 12,
+  "lead": "Start with the app that has changing information your task depends on. If you use the cloud browser, know how to take control, sign in, and hand it back without leaving a purchase in progress.",
+  "objetivo": "Choose how to access an authorized source and show how to hand back control of the browser safely.",
+  "competencias": [
+    "conexoes",
+    "revisar-conexoes"
+  ],
+  "aprende": [
+    {
+      "t": "Choose how to access an authorized source and show how to hand back control of the browser safely."
+    },
+    {
+      "t": "Test with one source"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "A metal key beside a closed bag.",
+  "pecas": [
+    "conectores",
+    "navegador"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From authorized source to verification",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Source",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Choose an authorized source that changes and is useful now."
+        },
+        {
+          "id": "b",
+          "titulo": "Connector?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "See if the app is already connected to your Claude account."
+        },
+        {
+          "id": "c",
+          "titulo": "Check",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Compare the draft with the source and confirm the scope."
+        },
+        {
+          "id": "d",
+          "titulo": "Browser",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "If there's no connector, use the cloud browser. Take control if you need to sign in."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Yes"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "c",
+          "rot": "Review"
+        },
+        {
+          "de": "c",
+          "para": "a",
+          "rot": "Go back",
+          "volta": "up"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Set a clear scope for access",
+      "passos": [
+        {
+          "titulo": "Start small",
+          "texto": [
+            "Apps already connected to Claude are available in Duet. Pick one that has what you need and authorize only the sources for the task."
+          ]
+        },
+        {
+          "titulo": "Sign in safely",
+          "texto": [
+            "For sites without a connector, use the cloud browser's secure sign-in request. Keep your password out of the chat."
+          ]
+        },
+        {
+          "titulo": "Hand back control",
+          "texto": [
+            "Complete or cancel any purchases in progress and sign out of accounts you want to keep out of reach. Cookies and sign-ins stay in Duet's browser."
+          ]
+        },
+        {
+          "titulo": "Data and files",
+          "texto": [
+            "Keep health and financial information out of this workflow. Attach local files or put them in a folder you've granted access to in the Mac app."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "Request with a clear scope",
+          "icone": "chat",
+          "conteudo": "Use only [authorized source] to prepare [draft]. Include the date and a reference for what you find. If you lack access or evidence, explain what's missing and wait for my decision."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Test with one source",
+          "min": "8 min",
+          "texto": "Choose a source you can access. Say whether you'd check it with a connector or the browser. If you test in the browser, follow the checklist. To practice without signing in, describe how you'd hand back control.",
+          "pronto": "you've defined the source, know how to use the secure sign-in request, and can say what to close and which accounts to sign out of before handing back control."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "Duet needs to sign in to a site open in the cloud browser. What's the safe action?",
+          "opcoes": [
+            "Type your password in the main chat and delete it afterward.",
+            "Use the secure sign-in request and take control.",
+            "Share your password in a file and attach it to the task."
+          ],
+          "certa": 1,
+          "explica": "Use the secure sign-in request. Putting your password in the chat or an attachment makes it part of the task materials.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "What should you do about a purchase in progress before handing back control?",
+          "opcoes": [
+            "Just close your local window and wait for Duet to pick up where you left off.",
+            "Delete the request from the chat and leave the account signed in.",
+            "Complete or cancel the purchase and sign out of accounts outside the task's scope."
+          ],
+          "certa": 2,
+          "explica": "Unfinished purchases and signed-in accounts can leave actions available. Complete or cancel the purchase and sign out of the accounts you want to keep out of scope.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Safety checklist",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

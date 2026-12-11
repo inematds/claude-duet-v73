@@ -1,0 +1,185 @@
+{
+  "slug": "contexto",
+  "num": 3,
+  "menu": "Contexto",
+  "titulo": "Deixe o Duet entender como você trabalha",
+  "titulo_curto": "Contexto",
+  "minutos": 12,
+  "lead": "O Duet precisa reconhecer suas prioridades e saber onde as informações mudam. Uma entrevista curta e um resumo revisado dão uma base para o primeiro pedido.",
+  "objetivo": "Aprovar um resumo com prioridades e um mapa de fontes que você consegue verificar.",
+  "competencias": [
+    "contexto",
+    "revisar-contexto"
+  ],
+  "aprende": [
+    {
+      "t": "Aprovar um resumo com prioridades e um mapa de fontes que você consegue verificar."
+    },
+    {
+      "t": "Aprove seu resumo de contexto"
+    },
+    {
+      "t": "Conferir o resultado com suas próprias evidências"
+    }
+  ],
+  "hero_alt": "Mãos registrando notas numa folha de papel.",
+  "pecas": [
+    "voce",
+    "conversa"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Entreviste, revise e guarde",
+      "sub": "Clique nos blocos e siga as setas. Veja o caminho quando faltar uma condição.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Perguntas",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Conte a meta, a prioridade e onde cada assunto mora."
+        },
+        {
+          "id": "b",
+          "titulo": "Está certo?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Compare o resumo com o que você conhece. Marque o que está a confirmar."
+        },
+        {
+          "id": "c",
+          "titulo": "Guarde",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Peça para guardar o resumo depois que você o aprovar."
+        },
+        {
+          "id": "d",
+          "titulo": "Corrija",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Diga qual fonte, prioridade ou frequência deve mudar e peça nova revisão."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sim"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Não"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Volte",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "O que precisa aparecer no resumo",
+      "passos": [
+        {
+          "titulo": "Metas e prioridades",
+          "texto": [
+            "Escolha a meta do momento e diga o que vem primeiro quando dois assuntos disputam seu tempo."
+          ]
+        },
+        {
+          "titulo": "Mapa de fontes",
+          "texto": [
+            "Para e-mail, agenda, chat do time, reuniões e arquivos, escreva assunto, app, quem atualiza e com que frequência muda."
+          ]
+        },
+        {
+          "titulo": "Confirmação",
+          "texto": [
+            "Peça uma pergunta de cada vez e revise o resumo antes de pedir que o Duet o guarde. Se ainda não sabe, escreva “a confirmar”."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Arquivo · prompts/entrevista.md (tag aula3)",
+          "icone": "arquivo",
+          "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Faça no seu trabalho",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Aprove seu resumo de contexto",
+          "min": "8 min",
+          "texto": "Cole o pedido de entrevista, responda sem incluir senhas ou dados sensíveis e revise o resumo. Se ainda estiver sem acesso, responda às perguntas numa nota e faça a mesma revisão.",
+          "pronto": "o resumo contém sua prioridade, uma fonte com responsável e frequência, e o que precisa de confirmação."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Confira sua decisão",
+      "perguntas": [
+        {
+          "p": "O resumo atribuiu a manutenção da agenda à pessoa errada. O que você faz?",
+          "opcoes": [
+            "Guarda o resumo e espera o Duet perceber a diferença.",
+            "Apaga a menção a qualquer responsável do mapa.",
+            "Corrige a linha e pede outro resumo antes de guardar."
+          ],
+          "certa": 2,
+          "explica": "A correção precisa entrar antes de guardar. Apagar o campo tira justamente a informação que explica quem mantém a fonte.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "Que fonte vale analisar primeiro para a próxima etapa?",
+          "opcoes": [
+            "A que muda e é necessária à tarefa escolhida.",
+            "A que reúne o maior número de arquivos antigos.",
+            "A que já foi usada por todos os outros times."
+          ],
+          "certa": 0,
+          "explica": "Comece pela fonte mutável de que a tarefa depende. Volume ou popularidade não indicam utilidade.",
+          "ref": "passos"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Arquivos desta aula no kit",
+      "links": [
+        {
+          "t": "Entrevista pronta",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/entrevista.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Tabela de fontes",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/mapa-onde-mora.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

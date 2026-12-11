@@ -1,0 +1,188 @@
+{
+  "slug": "areas",
+  "num": 2,
+  "menu": "Areas in Duet",
+  "titulo": "Find work you’ve already started",
+  "titulo_curto": "Areas in Duet",
+  "minutos": 12,
+  "lead": "Your request, its progress, and the finished work each have a place. Knowing where to look saves you from asking twice or digging through the conversation for a document.",
+  "objetivo": "Choose between the main conversation, Tasks, channels, and Make for a specific task.",
+  "competencias": [
+    "areas",
+    "revisar-areas"
+  ],
+  "aprende": [
+    {
+      "t": "Choose between the main conversation, Tasks, channels, and Make for a specific task."
+    },
+    {
+      "t": "Explore the four areas"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "Three document trays on a desk.",
+  "pecas": [
+    "conversa",
+    "canais",
+    "tasks",
+    "make"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From conversation to finished work",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Conversation",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Return to a request in the main conversation or a channel for that topic."
+        },
+        {
+          "id": "b",
+          "titulo": "Tasks",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Accept or create a task and see what needs your input."
+        },
+        {
+          "id": "c",
+          "titulo": "Make",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "View finished work, such as documents and presentations."
+        },
+        {
+          "id": "d",
+          "titulo": "Your decision",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "If Tasks shows that Duet needs your input, respond before waiting for the finished work."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Ready"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "Asks"
+        },
+        {
+          "de": "d",
+          "para": "b",
+          "rot": "Go back",
+          "volta": "dir"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Where to look now",
+      "passos": [
+        {
+          "titulo": "Main conversation",
+          "texto": [
+            "This thread picks up where you left off. Use it to clarify your request."
+          ]
+        },
+        {
+          "titulo": "Channels",
+          "texto": [
+            "Group conversations by topic. Channels share memory."
+          ]
+        },
+        {
+          "titulo": "Tasks",
+          "texto": [
+            "This is the shared task list. When you create a task or accept a suggested one, work starts right away. Check here for anything that needs your input."
+          ]
+        },
+        {
+          "titulo": "Make",
+          "texto": [
+            "Find finished work here, including documents, slide decks, dashboards, and financial models."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "Task planning template",
+          "icone": "chat",
+          "conteudo": "Topic: [which one]\nRequest: [what to prepare]\nSource: [where to find it]\nIf you need my input: [what decision]\nDeliverable: [what I’ll open and review]"
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Explore the four areas",
+          "min": "8 min",
+          "texto": "Map out four questions for one of your own requests. Where do you clarify it? Where do you track it? Where do you discuss it by topic? Where do you open the finished work?",
+          "pronto": "you matched each question to the right area and identified where you’d look for a request for your decision."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "You accepted a suggestion and want to see if it’s waiting on your decision. Where do you look?",
+          "opcoes": [
+            "In a conversation about another topic that shares memory.",
+            "In Make, with the finished work.",
+            "In Tasks, under the task in progress."
+          ],
+          "certa": 2,
+          "explica": "Tasks shows progress and what needs your input. Make brings finished work together.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "A presentation is ready. Where do you find it?",
+          "opcoes": [
+            "In Make, in the finished work area.",
+            "In Tasks, under new suggestions only.",
+            "In any channel, because memory is shared."
+          ],
+          "certa": 0,
+          "explica": "Make is where finished work goes. Shared memory doesn't turn every channel into a catalog.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Where your information lives",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula2/prompts/mapa-onde-mora.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "id": "claude-duet-v73",
+  "lang": "en",
+  "url": "https://inematds.github.io/claude-duet-v73/en/",
+  "nome": "Claude Duet",
+  "sub": "Your assistant, with you in control",
+  "volta": {
+    "t": "INEMA.CLUB",
+    "href": "https://inema.club/"
+  },
+  "lado_card": {
+    "rot": "Free kit",
+    "t": "Templates for Duet",
+    "texto": "Interview yourself, set approval boundaries, and try your first routine.",
+    "link": "Open the kit",
+    "href": "https://inematds.github.io/claude-duet-kit/guia/",
+    "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
+    "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+  },
+  "rodape": "INEMA.CLUB · free and open content · INEMA Learning v7.3 format",
+  "videos": {},
+  "inicio": {
+    "kicker": "Free course · INEMA Learning",
+    "titulo": "Put Claude Duet to work with clear rules for approval",
+    "lead": "You want to get outstanding tasks off your mind while keeping important decisions in your hands. In seven lessons, teach Claude Duet where to look, what to prepare, and when to ask for your approval. Start with a draft and review your first week.",
+    "cta": "Start with lesson 1",
+    "cta2": {
+      "t": "Open the kit guide",
+      "href": "https://inematds.github.io/claude-duet-kit/guia/",
+      "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
+      "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+    },
+    "capa_alt": "A notebook and pen on a desk, with the title Claude Duet.",
+    "numeros": [
+      {
+        "v": "7",
+        "t": "lessons"
+      },
+      {
+        "v": "7",
+        "t": "practice activities"
+      }
+    ],
+    "aulas_titulo": "Learn in the order you’ll use it",
+    "aulas_sub": "Explore Duet’s features, set up your context, and work toward your first weekly review.",
+    "blocos": [
+      {
+        "t": "For people who use Claude at work",
+        "itens": [
+          "You want to stay on top of commitments without watching the chat.",
+          "You’d rather try a real task and get a draft you can review."
+        ]
+      },
+      {
+        "t": "What you’ll be able to do",
+        "itens": [
+          "Map the sources that change, set approval rules, and test a skill.",
+          "Schedule a routine for a time that works for you and review your usage for the week."
+        ]
+      }
+    ]
+  },
+  "ui": {
+    "pular": "Skip to content",
+    "aulas": "Lessons",
+    "concluido": "completed",
+    "aula": "Lesson",
+    "nesta_aula": "What you’ll learn",
+    "objetivo": "Objective",
+    "proxima_aula": "Next lesson",
+    "aula_anterior": "Previous lesson",
+    "voltar_inicio": "Back to course home",
+    "marcar_concluida": "Mark lesson as complete",
+    "dg_dica": "Tap each block in the diagram to see what it does.",
+    "copiar": "Copy",
+    "copiado": "Copied",
+    "selo_simulacao": "Sample simulation",
+    "selo_real": "Example from the repository",
+    "pronto_quando": "Done when",
+    "fiz": "I finished this exercise",
+    "pratica_cmd": "Command",
+    "pratica_confere": "Check",
+    "video_pagina": "Video page with script",
+    "pergunta": "Question",
+    "de": "of",
+    "cert_tag": "skill",
+    "correto": "Correct",
+    "errado": "Incorrect",
+    "quiz_aguarda": "Choose an answer. You’ll see the explanation after you answer.",
+    "proxima_pergunta": "Next question",
+    "quiz_ver": "See results",
+    "quiz_fim": "Quiz complete",
+    "quiz_total": "You got {a} out of {n} right. Get every answer right to complete the lesson.",
+    "aparencia": "Appearance",
+    "tamanho_texto": "Text size",
+    "tema": "Theme",
+    "tema_escuro": "Dark",
+    "tema_papel": "Light paper",
+    "role_dica": "As you scroll, each step below highlights its part of the diagram.",
+    "pre_requisito": "requires",
+    "ver_aula": "View lesson",
+    "mapa_dica": "Tap an exercise to see what to do and when it counts as done.",
+    "etapas": "Steps",
+    "exercicios": "exercises",
+    "rever": "Review",
+    "revisar_erradas": "Review missed questions",
+    "refazer": "Retake the quiz",
+    "h_semana": "h per week",
+    "data_inicio": "Start date",
+    "ritmo": "Time available",
+    "gerar_plano": "Create my plan",
+    "baixar_md": "Download plano.md",
+    "baixar_ics": "Download calendar file (.ics)",
+    "ind_estudo": "Study (lessons)",
+    "ind_pratica": "Self-reported practice",
+    "ind_nota": "The bar tracks the exercises you’ve marked as done.",
+    "estudo": {
+      "titulo": "Your progress",
+      "continuar": "Pick up where I left off",
+      "comecar": "Start with lesson 1",
+      "cta_continuar": "Continue lesson {n}",
+      "hoje": "today",
+      "ontem": "yesterday",
+      "ha_dias": "{n} days ago",
+      "desempenho": "Quiz scores",
+      "notas": "My notes",
+      "dados": "Copy my data",
+      "sem_testes": "You haven’t taken any quizzes yet. There’s a quiz at the end of each lesson.",
+      "nao_fez": "quiz pending",
+      "ultimo": "Latest",
+      "melhor": "Best",
+      "tentativas": "attempts",
+      "tentativa": "attempt",
+      "tudo_certo": "You got every question right on your last quiz.",
+      "rever": "To review",
+      "resposta": "Correct answer:",
+      "ir_teste": "Retake the quiz",
+      "sem_notas": "No notes yet. Select some text in a lesson and tap Highlight or Add note.",
+      "so_marcado": "(highlight only)",
+      "marcar": "Highlight",
+      "anotar": "Add note",
+      "salvar": "Save",
+      "apagar": "Remove highlight",
+      "fechar": "Close",
+      "nota_ph": "Write your note about this passage…",
+      "um_bloco": "Select text within a single paragraph.",
+      "nao_marca": "You can’t highlight this passage.",
+      "dados_exp": "Your progress, notes, and quiz scores are stored only in this browser. Download a copy (.json) to keep it or to pick up on another computer or browser. Load the copy there to add it to any existing data.",
+      "exportar": "Download copy",
+      "importar": "Load copy",
+      "import_ok": "Copy loaded ({n} items). Refreshing the page…",
+      "import_erro": "File not recognized. No changes were made.",
+      "import_outro": "This copy is from a different course. No changes were made.",
+      "export_ok": "Copy downloaded."
+    },
+    "conv_dica": "Choose your answer. You’ll see feedback right away, and the conversation will continue based on your choice.",
+    "conv_voce": "You",
+    "conv_escolha": "Your answer",
+    "conv_boa": "Good choice",
+    "conv_meio": "Room for improvement",
+    "conv_ruim": "Weak choice",
+    "conv_fim": "End of conversation",
+    "conv_placar": "You earned {p} out of {m} points.",
+    "conv_licao": "Lesson:",
+    "conv_recomecar": "Restart conversation",
+    "conv_feita": "Your best score: {p} out of {m} points.",
+    "comecar": "Start lesson",
+    "nesta_vai": "In this lesson, you’ll",
+    "trocar_tema": "Switch between light and dark themes",
+    "fx_ant": "Previous",
+    "fx_prox": "Next step",
+    "conf_vazio": "Paste your text or load the file before checking.",
+    "conf_falta": "Almost there. Here’s what’s missing:",
+    "conf_campo": "Add a line starting with {c}: and include a description of at least {x} letters.",
+    "conf_planos": "Found {n} numbered shots. You need {x} to {y}. Start each shot with its number (1 | ...).",
+    "conf_no_plano": "Shot {i} is missing {g}.",
+    "conf_um_so": "Shot {i} has {n} choices for {g}. Keep just one.",
+    "conf_variedade": "The shots use only {n} distinct types of {g}. Use at least {x}.",
+    "conf_sem_duracao": "Shot {i} needs a duration in seconds (e.g., 4 s).",
+    "conf_duracao": "The shots add up to {s} s. The required length is {x} to {y} s.",
+    "conf_termo": "Mention {g}.",
+    "conf_proibe": "For {g}, replace \"{c}\" with something you can check.",
+    "conf_mais": "… and {n} more.",
+    "conf_rot": "Paste your file contents here or load the .txt file:",
+    "conf_conferir": "Check",
+    "conf_exemplo": "Passing example",
+    "conf_errado": "Example with an error",
+    "conf_carregar": "Load .txt file",
+    "conf_baixar": "Download file",
+    "conf_limpar": "Clear",
+    "conf_video_dur": "Your video is {s} s long. The required length is {x} to {y} s.",
+    "conf_video_prop": "Your video is {w}×{h} ({p}). The required format is {q}.",
+    "conf_video_larg": "Your video is {w} px wide. The minimum width is {x} px.",
+    "conf_video_ler": "This video couldn’t be read. Export it as MP4 (H.264) or WebM and try again.",
+    "conf_video_rot": "Choose your video. It’s processed here in your browser without uploading it.",
+    "conf_video_escolher": "Choose video",
+    "conf_video_lendo": "Reading video…"
+  },
+  "icone": "chat",
+  "kit": {
+    "repo": "inematds/claude-duet-kit",
+    "local": "~/projetos/claude-duet-kit"
+  },
+  "mapa": {
+    "titulo": "Parts of Claude Duet",
+    "sub": "Select a part to see what it handles and which lesson uses it.",
+    "aqui": "You are here",
+    "aqui_sub": "The highlighted parts are the ones you’ll use in this lesson.",
+    "nos": [
+      {
+        "id": "voce",
+        "titulo": "You",
+        "icone": "usuario",
+        "col": 1,
+        "lin": 1,
+        "detalhe": "You choose the task, review the source, and decide when to approve."
+      },
+      {
+        "id": "conversa",
+        "titulo": "Conversation",
+        "icone": "chat",
+        "col": 2,
+        "lin": 1,
+        "detalhe": "The main conversation picks up where you left off. It’s where Duet asks you questions to get context."
+      },
+      {
+        "id": "nuvem",
+        "titulo": "Cloud computer",
+        "icone": "robo",
+        "col": 3,
+        "lin": 1,
+        "detalhe": "Duet can keep working after you close the app."
+      },
+      {
+        "id": "canais",
+        "titulo": "Channels",
+        "icone": "camadas",
+        "col": 1,
+        "lin": 2,
+        "detalhe": "Separate conversations by topic that share the same memory."
+      },
+      {
+        "id": "tasks",
+        "titulo": "Tasks",
+        "icone": "lista",
+        "col": 2,
+        "lin": 2,
+        "detalhe": "A shared list where you create, accept, and track tasks."
+      },
+      {
+        "id": "make",
+        "titulo": "Make",
+        "icone": "arquivo",
+        "col": 3,
+        "lin": 2,
+        "detalhe": "Where you find finished work like documents and presentations."
+      },
+      {
+        "id": "conectores",
+        "titulo": "Connectors",
+        "icone": "link",
+        "col": 1,
+        "lin": 3,
+        "detalhe": "Let Duet use information from apps you’ve authorized."
+      },
+      {
+        "id": "regras",
+        "titulo": "Rules",
+        "icone": "cadeado",
+        "col": 2,
+        "lin": 3,
+        "detalhe": "Tell Duet how to work and what needs your approval."
+      },
+      {
+        "id": "navegador",
+        "titulo": "Cloud browser",
+        "icone": "lupa",
+        "col": 3,
+        "lin": 3,
+        "detalhe": "Opens websites without a connector and lets you take over."
+      },
+      {
+        "id": "skills",
+        "titulo": "Skills",
+        "icone": "arquivo",
+        "col": 1,
+        "lin": 4,
+        "detalhe": "Reusable instructions for turning an input into a consistent type of deliverable."
+      },
+      {
+        "id": "rotinas",
+        "titulo": "Routines",
+        "icone": "relogio",
+        "col": 2,
+        "lin": 4,
+        "detalhe": "Requests that run on a schedule or remind you about something."
+      },
+      {
+        "id": "limites",
+        "titulo": "Usage limits",
+        "icone": "check",
+        "col": 3,
+        "lin": 4,
+        "detalhe": "Shows how much you’ve used in your 5 h session and this week."
+      }
+    ],
+    "ligacoes": [
+      {
+        "de": "voce",
+        "para": "conversa"
+      },
+      {
+        "de": "conversa",
+        "para": "nuvem"
+      },
+      {
+        "de": "conversa",
+        "para": "tasks"
+      },
+      {
+        "de": "canais",
+        "para": "tasks"
+      },
+      {
+        "de": "tasks",
+        "para": "make"
+      },
+      {
+        "de": "conectores",
+        "para": "regras"
+      },
+      {
+        "de": "navegador",
+        "para": "regras",
+        "volta": "low"
+      },
+      {
+        "de": "regras",
+        "para": "rotinas"
+      },
+      {
+        "de": "skills",
+        "para": "rotinas"
+      },
+      {
+        "de": "rotinas",
+        "para": "limites"
+      }
+    ]
+  }
+}

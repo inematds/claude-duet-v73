@@ -1,0 +1,191 @@
+{
+  "slug": "conexoes",
+  "num": 4,
+  "menu": "Conexiones",
+  "titulo": "Da acceso a la fuente adecuada",
+  "titulo_curto": "Conexiones",
+  "minutos": 12,
+  "lead": "Empieza por la app que la tarea necesita consultar y cuya información cambia. Si vas a usar el navegador en la nube, aprende a tomar el control, iniciar sesión y devolver el control sin dejar una compra abierta.",
+  "objetivo": "Elegir cómo acceder a una fuente autorizada y demostrar cómo devolver el control del navegador de forma segura.",
+  "competencias": [
+    "conexoes",
+    "revisar-conexoes"
+  ],
+  "aprende": [
+    {
+      "t": "Elegir cómo acceder a una fuente autorizada y demostrar cómo devolver el control del navegador de forma segura."
+    },
+    {
+      "t": "Prueba con una sola fuente"
+    },
+    {
+      "t": "Verificar el resultado con tus propias evidencias"
+    }
+  ],
+  "hero_alt": "Una llave metálica junto a una bolsa cerrada.",
+  "pecas": [
+    "conectores",
+    "navegador"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "De la fuente autorizada a la verificación",
+      "sub": "Haz clic en los bloques y sigue las flechas. Mira qué camino seguir si falta algún requisito.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Fuente",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Elige una fuente autorizada que cambie y te sirva ahora."
+        },
+        {
+          "id": "b",
+          "titulo": "¿Conector?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Revisa si la app ya está conectada a tu cuenta de Claude."
+        },
+        {
+          "id": "c",
+          "titulo": "Verifica",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Compara el borrador con la fuente y confirma el alcance."
+        },
+        {
+          "id": "d",
+          "titulo": "Navegador",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Si no hay conector, usa el navegador en la nube. Toma el control si necesitas iniciar sesión."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sí"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "c",
+          "rot": "Revisa"
+        },
+        {
+          "de": "c",
+          "para": "a",
+          "rot": "Vuelve",
+          "volta": "arriba"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Conexión con un alcance claro",
+      "passos": [
+        {
+          "titulo": "Empieza con poco",
+          "texto": [
+            "También puedes usar las apps que ya están conectadas a Claude. Elige una que tenga lo que necesitas y autoriza solo las fuentes necesarias para la tarea."
+          ]
+        },
+        {
+          "titulo": "Inicia sesión de forma segura",
+          "texto": [
+            "En sitios sin conector, usa la solicitud de inicio de sesión seguro del navegador en la nube. Mantén tu contraseña fuera del chat."
+          ]
+        },
+        {
+          "titulo": "Devuelve el control",
+          "texto": [
+            "Completa o cancela las compras en curso y cierra sesión en las cuentas que quieras dejar fuera del alcance de Duet. Las cookies y las sesiones quedan en su navegador."
+          ]
+        },
+        {
+          "titulo": "Datos y archivos",
+          "texto": [
+            "Mantén los datos de salud y finanzas fuera de este flujo. Los archivos locales deben adjuntarse o estar en una carpeta con acceso autorizado en la app para Mac."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Pedido con alcance definido",
+          "icone": "chat",
+          "conteudo": "Usa solo [fuente autorizada] para preparar [borrador]. Indica la fecha y la referencia de lo que encuentres. Si te falta acceso o evidencia, explica qué falta y espera mi decisión."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Ponlo en práctica en tu trabajo",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Prueba con una sola fuente",
+          "min": "8 min",
+          "texto": "Elige una fuente que puedas consultar. Indica si la revisarías con un conector o con el navegador. Si haces la prueba en el navegador, sigue la lista de verificación. Para practicar sin iniciar sesión, describe cómo devolverías el control.",
+          "pronto": "definiste qué fuente se puede consultar, sabes usar la solicitud de inicio de sesión seguro y puedes decir qué debes cerrar y en qué cuentas debes cerrar sesión antes de devolver el control."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Revisa tu decisión",
+      "perguntas": [
+        {
+          "p": "Duet necesita iniciar sesión en un sitio abierto en el navegador en la nube. ¿Cuál es la acción segura?",
+          "opcoes": [
+            "Escribe la contraseña en la conversación principal y bórrala después.",
+            "Usa la solicitud de inicio de sesión seguro y toma el control.",
+            "Comparte la contraseña en un archivo y adjúntalo a la tarea."
+          ],
+          "certa": 1,
+          "explica": "Usa la solicitud de inicio de sesión seguro. Si guardas la contraseña en el chat o en un archivo adjunto, queda entre los materiales de la tarea.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "¿Qué debes hacer si hay una compra en curso antes de devolver el control?",
+          "opcoes": [
+            "Solo cierra la ventana local y espera a que Duet retome la tarea.",
+            "Borra el pedido de la conversación y deja la sesión abierta.",
+            "Completa o cancela la compra y cierra sesión en las cuentas fuera del alcance."
+          ],
+          "certa": 2,
+          "explica": "Las compras en curso y las sesiones abiertas pueden dejar acciones disponibles. Resuelve la compra y cierra sesión en las cuentas que deban quedar fuera del alcance.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Archivos de esta lección en el kit",
+      "links": [
+        {
+          "t": "Lista de verificación de seguridad",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula4/checklists/seguranca.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

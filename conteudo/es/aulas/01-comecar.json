@@ -1,0 +1,186 @@
+{
+  "slug": "comecar",
+  "num": 1,
+  "menu": "Empezar",
+  "titulo": "¿Puedo usar Claude Duet?",
+  "titulo_curto": "Empezar",
+  "minutos": 12,
+  "lead": "Quieres que Claude siga trabajando cuando cierres la aplicación. Descubre si tu cuenta tiene acceso a Duet y elige una tarea sencilla para probarlo.",
+  "objetivo": "Verificar si tu cuenta tiene acceso y definir un primer borrador seguro.",
+  "competencias": [
+    "comecar",
+    "revisar-comecar"
+  ],
+  "aprende": [
+    {
+      "t": "Verificar si tu cuenta tiene acceso y definir un primer borrador seguro."
+    },
+    {
+      "t": "Elige tu primer borrador"
+    },
+    {
+      "t": "Verificar el resultado con tus propias evidencias"
+    }
+  ],
+  "hero_alt": "Computadora y teléfono sobre una mesa, con luz de una ventana.",
+  "pecas": [
+    "voce",
+    "nuvem"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "De tu cuenta al primer borrador",
+      "sub": "Haz clic en los bloques y sigue las flechas. Mira qué camino seguir si falta algún requisito.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Tu cuenta",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Usa la cuenta de Claude que ya tienes."
+        },
+        {
+          "id": "b",
+          "titulo": "¿Tienes acceso?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Revisa tu plan, el país de facturación y, si tienes Team, si tu organización activó Duet."
+        },
+        {
+          "id": "c",
+          "titulo": "Borrador",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Elige un pedido que puedas revisar y deshacer fácilmente."
+        },
+        {
+          "id": "d",
+          "titulo": "Verifica",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Identifica qué requisito falta antes de depender de la herramienta."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Sí"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Vuelve",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Quién puede usarlo y dónde abrirlo",
+      "passos": [
+        {
+          "titulo": "Planes",
+          "texto": [
+            "Pro, Max, Ultra y Team incluyen Duet sin costo adicional. En Team, tu organización debe activarlo. Enterprise está en beta privada a través del equipo de ventas."
+          ]
+        },
+        {
+          "titulo": "Dónde funciona",
+          "texto": [
+            "El país de facturación importa. Brasil está incluido. El Espacio Económico Europeo, el Reino Unido y Suiza quedan fuera."
+          ]
+        },
+        {
+          "titulo": "La misma cuenta",
+          "texto": [
+            "Hay versiones para iPhone, Android, Mac y web en claude.ai/duet. Todo se sincroniza. La memoria, las skills y los conectores de tu cuenta de Claude aparecen desde la primera conversación."
+          ]
+        },
+        {
+          "titulo": "Aplicación cerrada",
+          "texto": [
+            "Duet funciona en su propia computadora en la nube. Puede trabajar en las aplicaciones conectadas antes de que se lo pidas y avisarte cuando te necesite."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Modelos para copiar",
+      "blocos": [
+        {
+          "rot": "Pedido breve",
+          "icone": "chat",
+          "conteudo": "Prepara un borrador con las próximas decisiones de una reunión mía. Usa solo las notas que te dé. Muestra la fuente y deja el borrador listo para que lo revise."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Ponlo en práctica en tu trabajo",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Elige tu primer borrador",
+          "min": "8 min",
+          "texto": "Anota tu plan, el país de facturación y, si tienes Team, si tu organización activó Duet. Elige una tarea pequeña y describe la fuente que autorizarías. Si ya tienes acceso, abre Duet con tu cuenta de Claude.",
+          "pronto": "tu ficha indica si el acceso está confirmado o qué falta, y con qué borrador empezarías sin realizar acciones externas."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Revisa tu decisión",
+      "perguntas": [
+        {
+          "p": "¿Qué determina si una cuenta Team puede empezar a usar Duet?",
+          "opcoes": [
+            "Que el país de facturación sea elegible y que la organización active Duet.",
+            "Dónde estaba el teléfono cuando se abrió la cuenta.",
+            "Haber instalado la aplicación en todos los dispositivos."
+          ],
+          "certa": 0,
+          "explica": "En Team, la organización debe activar Duet y la disponibilidad depende del país de facturación. El dispositivo y tu ubicación en ese momento no influyen.",
+          "ref": "passos"
+        },
+        {
+          "p": "¿Qué pasa cuando cierras la aplicación?",
+          "opcoes": [
+            "Las tareas se cierran automáticamente.",
+            "El trabajo puede seguir en la nube.",
+            "Duet empieza a usar los archivos locales."
+          ],
+          "certa": 1,
+          "explica": "Duet funciona en una máquina en la nube. Cerrar la interfaz no apaga la máquina ni le da acceso a tus archivos locales.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Archivos de esta lección en el kit",
+      "links": [
+        {
+          "t": "Guía para la primera semana",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

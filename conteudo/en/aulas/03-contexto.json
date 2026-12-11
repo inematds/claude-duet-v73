@@ -1,0 +1,185 @@
+{
+  "slug": "contexto",
+  "num": 3,
+  "menu": "Context",
+  "titulo": "Help Duet understand how you work",
+  "titulo_curto": "Context",
+  "minutos": 12,
+  "lead": "Duet needs to know your priorities and where information changes. A short interview and a summary you've reviewed give you a starting point for your first request.",
+  "objetivo": "Approve a summary with your priorities and a source map you can verify.",
+  "competencias": [
+    "contexto",
+    "revisar-contexto"
+  ],
+  "aprende": [
+    {
+      "t": "Approve a summary with your priorities and a source map you can verify."
+    },
+    {
+      "t": "Approve your context summary"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "Hands taking notes on a sheet of paper.",
+  "pecas": [
+    "voce",
+    "conversa"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "Answer, review, and save",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Questions",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Share your goal, your priority, and where each topic lives."
+        },
+        {
+          "id": "b",
+          "titulo": "Is it right?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Compare the summary with what you know. Mark anything that needs confirmation."
+        },
+        {
+          "id": "c",
+          "titulo": "Save",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Ask Duet to save the summary after you approve it."
+        },
+        {
+          "id": "d",
+          "titulo": "Correct",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Say which source, priority, or update frequency should change, then ask for another review."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Yes"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Go back",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "What to include in the summary",
+      "passos": [
+        {
+          "titulo": "Goals and priorities",
+          "texto": [
+            "Pick your current goal and say what comes first when two things compete for your time."
+          ]
+        },
+        {
+          "titulo": "Source map",
+          "texto": [
+            "For email, calendar, team chat, meetings, and files, list the topic, the app, who updates it, and how often it changes."
+          ]
+        },
+        {
+          "titulo": "Confirmation",
+          "texto": [
+            "Ask for one question at a time. Review the summary before asking Duet to save it. If you're still unsure, write “to confirm.”"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "File · prompts/entrevista.md (tag aula3)",
+          "icone": "arquivo",
+          "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Approve your context summary",
+          "min": "8 min",
+          "texto": "Paste the interview prompt, answer without sharing passwords or sensitive data, and review the summary. If you still don't have access, answer the questions in a note and review it the same way.",
+          "pronto": "the summary includes your priority, one source with its owner and update frequency, and anything that needs confirmation."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "The summary says the wrong person maintains the calendar. What do you do?",
+          "opcoes": [
+            "Save the summary and wait for Duet to notice the difference.",
+            "Remove all mentions of who maintains the sources from the map.",
+            "Correct the line and ask for a new summary before saving it."
+          ],
+          "certa": 2,
+          "explica": "Make the correction before saving. Removing the field leaves out who maintains the source.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "Which source should you look at first for the next step?",
+          "opcoes": [
+            "The one that changes and is needed for the task you chose.",
+            "The one with the most old files.",
+            "The one all the other teams have already used."
+          ],
+          "certa": 0,
+          "explica": "Start with the source that changes and that your task depends on. The number of files or teams using it tells you little about how useful it is for your task.",
+          "ref": "passos"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Interview prompt",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/entrevista.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Source table",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula3/prompts/mapa-onde-mora.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

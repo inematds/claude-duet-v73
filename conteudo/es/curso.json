@@ -1,0 +1,351 @@
+{
+  "id": "claude-duet-v73",
+  "lang": "es",
+  "url": "https://inematds.github.io/claude-duet-v73/es/",
+  "nome": "Claude Duet",
+  "sub": "Tu asistente, contigo al mando",
+  "volta": {
+    "t": "INEMA.CLUB",
+    "href": "https://inema.club/"
+  },
+  "lado_card": {
+    "rot": "Kit gratuito",
+    "t": "Plantillas para usar en Duet",
+    "texto": "Hazte una entrevista, define qué requiere tu aprobación y prueba tu primera rutina.",
+    "link": "Abrir el kit",
+    "href": "https://inematds.github.io/claude-duet-kit/guia/",
+    "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
+    "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+  },
+  "rodape": "INEMA.CLUB · contenido abierto y gratuito · formato INEMA Learning v7.3",
+  "videos": {},
+  "inicio": {
+    "kicker": "Curso gratuito · INEMA Learning",
+    "titulo": "Haz que Claude Duet trabaje por ti con reglas claras de aprobación",
+    "lead": "Quieres quitarte los pendientes de la cabeza sin delegar decisiones importantes. En siete clases, enséñale a Claude Duet dónde buscar, qué preparar y cuándo pedirte autorización. Empieza con un borrador y revisa cómo te fue la primera semana.",
+    "cta": "Empezar por la clase 1",
+    "cta2": {
+      "t": "Abrir la guía del kit",
+      "href": "https://inematds.github.io/claude-duet-kit/guia/",
+      "href_en": "https://inematds.github.io/claude-duet-kit/guia/en/",
+      "href_es": "https://inematds.github.io/claude-duet-kit/guia/es/"
+    },
+    "capa_alt": "Cuaderno de trabajo y bolígrafo sobre una mesa, con el título Claude Duet.",
+    "numeros": [
+      {
+        "v": "7",
+        "t": "clases"
+      },
+      {
+        "v": "7",
+        "t": "prácticas"
+      }
+    ],
+    "aulas_titulo": "Aprende en el orden en que lo vas a usar",
+    "aulas_sub": "Conoce las secciones de Duet. Empieza por el contexto y llega hasta tu primera revisión semanal.",
+    "blocos": [
+      {
+        "t": "Para quienes usan Claude en el trabajo",
+        "itens": [
+          "Quieres seguir tus compromisos sin estar pendiente del chat.",
+          "Prefieres probar con una tarea real y un borrador que puedas revisar."
+        ]
+      },
+      {
+        "t": "Qué podrás hacer",
+        "itens": [
+          "Identificar las fuentes que cambian, definir qué requiere tu aprobación y probar una habilidad.",
+          "Elegir un horario útil para una rutina y revisar tu uso de la semana."
+        ]
+      }
+    ]
+  },
+  "ui": {
+    "pular": "Saltar al contenido",
+    "aulas": "Clases",
+    "concluido": "completado",
+    "aula": "Clase",
+    "nesta_aula": "En esta clase vas a aprender:",
+    "objetivo": "Objetivo:",
+    "proxima_aula": "Siguiente clase",
+    "aula_anterior": "Clase anterior",
+    "voltar_inicio": "Volver al inicio del curso",
+    "marcar_concluida": "Marcar la clase como completada",
+    "dg_dica": "Toca cada bloque del diagrama para ver qué hace.",
+    "copiar": "Copiar",
+    "copiado": "Copiado",
+    "selo_simulacao": "Simulación: ejemplo ilustrativo",
+    "selo_real": "Ejemplo del repositorio",
+    "pronto_quando": "Listo cuando:",
+    "fiz": "Hice este ejercicio",
+    "pratica_cmd": "Comando",
+    "pratica_confere": "Comprobar",
+    "video_pagina": "Página del video con guion",
+    "pergunta": "Pregunta",
+    "de": "de",
+    "cert_tag": "competencia",
+    "correto": "Correcto",
+    "errado": "Esa no es la respuesta",
+    "quiz_aguarda": "Elige una opción. La explicación aparece después de que respondas.",
+    "proxima_pergunta": "Siguiente pregunta",
+    "quiz_ver": "Ver resultado",
+    "quiz_fim": "Prueba completada",
+    "quiz_total": "Acertaste {a} de {n}. Si aciertas todas, la clase se marca como completada.",
+    "aparencia": "Apariencia",
+    "tamanho_texto": "Tamaño del texto",
+    "tema": "Tema",
+    "tema_escuro": "Oscuro",
+    "tema_papel": "Papel claro",
+    "role_dica": "Al desplazarte por la página, cada etapa resalta su parte del diagrama.",
+    "pre_requisito": "requiere",
+    "ver_aula": "Ver la clase",
+    "mapa_dica": "Toca un ejercicio para ver qué hacer y el criterio «listo cuando».",
+    "etapas": "Etapas",
+    "exercicios": "ejercicios",
+    "rever": "Volver a revisar:",
+    "revisar_erradas": "Revisar las respuestas incorrectas",
+    "refazer": "Repetir la prueba",
+    "h_semana": "h por semana",
+    "data_inicio": "Fecha de inicio",
+    "ritmo": "Tiempo disponible",
+    "gerar_plano": "Generar mi plan",
+    "baixar_md": "Descargar plano.md",
+    "baixar_ics": "Descargar para el calendario (.ics)",
+    "ind_estudo": "Estudio (clases)",
+    "ind_pratica": "Práctica registrada",
+    "ind_nota": "La barra muestra los ejercicios que marcaste como hechos.",
+    "estudo": {
+      "titulo": "Tu estudio",
+      "continuar": "Continuar donde me quedé",
+      "comecar": "Empezar por la clase 1",
+      "cta_continuar": "Continuar la clase {n}",
+      "hoje": "hoy",
+      "ontem": "ayer",
+      "ha_dias": "hace {n} días",
+      "desempenho": "Resultados de las pruebas",
+      "notas": "Mis notas",
+      "dados": "Copiar mis datos",
+      "sem_testes": "Todavía no has hecho ninguna prueba. La prueba está al final de cada clase.",
+      "nao_fez": "prueba pendiente",
+      "ultimo": "Último",
+      "melhor": "Mejor",
+      "tentativas": "intentos",
+      "tentativa": "intento",
+      "tudo_certo": "Acertaste todo en el último test.",
+      "rever": "Para repasar",
+      "resposta": "Respuesta correcta:",
+      "ir_teste": "Repetir la prueba",
+      "sem_notas": "Todavía no tienes anotaciones. En la lección, selecciona un fragmento del texto y toca Resaltar o Anotar.",
+      "so_marcado": "(solo resaltado)",
+      "marcar": "Resaltar",
+      "anotar": "Anotar",
+      "salvar": "Guardar",
+      "apagar": "Quitar resaltado",
+      "fechar": "Cerrar",
+      "nota_ph": "Escribe tu anotación sobre este fragmento…",
+      "um_bloco": "Resalta texto dentro de un solo párrafo.",
+      "nao_marca": "Este fragmento no se puede resaltar.",
+      "dados_exp": "Tu progreso, tus anotaciones y las calificaciones de los tests se guardan solo en este navegador. Descarga una copia (.json) para guardarla o seguir en otro equipo o navegador. Allí, carga la copia. Al cargarla, se suma a lo que ya tienes sin borrar nada.",
+      "exportar": "Descargar copia",
+      "importar": "Cargar copia",
+      "import_ok": "Copia cargada ({n} elementos). Actualizando la página…",
+      "import_erro": "Archivo no reconocido. No se hizo ningún cambio.",
+      "import_outro": "Esta copia es de otro curso. No se hizo ningún cambio.",
+      "export_ok": "Copia descargada."
+    },
+    "conv_dica": "Elige tu respuesta. El comentario aparece enseguida y la conversación sigue según lo que elijas.",
+    "conv_voce": "Tú",
+    "conv_escolha": "Tu respuesta",
+    "conv_boa": "Buena elección",
+    "conv_meio": "Puedes mejorar",
+    "conv_ruim": "Elección poco acertada",
+    "conv_fim": "Fin de la conversación",
+    "conv_placar": "Obtuviste {p} de {m} puntos posibles.",
+    "conv_licao": "Lección:",
+    "conv_recomecar": "Reiniciar la conversación",
+    "conv_feita": "Tu mejor puntaje: {p} de {m} puntos.",
+    "comecar": "Empezar la lección",
+    "nesta_vai": "En esta lección vas a",
+    "trocar_tema": "Cambiar entre tema claro y oscuro",
+    "fx_ant": "Anterior",
+    "fx_prox": "Siguiente paso",
+    "conf_vazio": "Pega el texto o carga el archivo antes de verificar.",
+    "conf_falta": "Todavía no. Esto es lo que falta:",
+    "conf_campo": "Falta la línea {c}: con la descripción (al menos {x} letras).",
+    "conf_planos": "Encontré {n} planos numerados. Se piden de {x} a {y}. Empieza cada plano con el número (1 | ...).",
+    "conf_no_plano": "Plano {i}: falta {g}.",
+    "conf_um_so": "Plano {i}: hay {n} opciones de {g}. Quédate con una sola.",
+    "conf_variedade": "Solo hay {n} tipo(s) distinto(s) de {g} en los planos. Usa al menos {x}.",
+    "conf_sem_duracao": "Plano {i}: falta la duración en segundos (p. ej., 4 s).",
+    "conf_duracao": "Los planos suman {s} s. Se piden de {x} a {y} s.",
+    "conf_termo": "Falta mencionar {g}.",
+    "conf_proibe": "{g}: cambia \"{c}\" por algo que se pueda verificar.",
+    "conf_mais": "… y {n} más.",
+    "conf_rot": "Pega aquí el contenido de tu archivo (o carga el .txt):",
+    "conf_conferir": "Comprobar",
+    "conf_exemplo": "Ejemplo que cumple",
+    "conf_errado": "Ejemplo con error",
+    "conf_carregar": "Cargar .txt",
+    "conf_baixar": "Descargar el archivo",
+    "conf_limpar": "Limpiar",
+    "conf_video_dur": "El video dura {s} s. Se piden de {x} a {y} s.",
+    "conf_video_prop": "El video es de {w}×{h} ({p}). Se pide {q}.",
+    "conf_video_larg": "El video mide {w} px de ancho. El mínimo es {x} px.",
+    "conf_video_ler": "No pude leer este video. Expórtalo en MP4 (H.264) o WebM e inténtalo de nuevo.",
+    "conf_video_rot": "Elige tu video. El navegador lo lee aquí mismo sin enviar nada.",
+    "conf_video_escolher": "Elegir el video",
+    "conf_video_lendo": "Leyendo el video…"
+  },
+  "icone": "chat",
+  "kit": {
+    "repo": "inematds/claude-duet-kit",
+    "local": "~/projetos/claude-duet-kit"
+  },
+  "mapa": {
+    "titulo": "Piezas de Claude Duet",
+    "sub": "Toca una pieza para ver qué pasa por ella y en qué lección la usas.",
+    "aqui": "Estás aquí",
+    "aqui_sub": "Las piezas resaltadas son las que usas en esta lección.",
+    "nos": [
+      {
+        "id": "voce",
+        "titulo": "Tú",
+        "icone": "usuario",
+        "col": 1,
+        "lin": 1,
+        "detalhe": "Tú eliges la tarea, revisas la fuente y decides cuándo aprobar."
+      },
+      {
+        "id": "conversa",
+        "titulo": "Conversación",
+        "icone": "chat",
+        "col": 2,
+        "lin": 1,
+        "detalhe": "En la conversación principal retomas donde lo dejaste y respondes preguntas para dar contexto."
+      },
+      {
+        "id": "nuvem",
+        "titulo": "Computadora en la nube",
+        "icone": "robo",
+        "col": 3,
+        "lin": 1,
+        "detalhe": "Duet puede seguir trabajando con la aplicación cerrada."
+      },
+      {
+        "id": "canais",
+        "titulo": "Canales",
+        "icone": "camadas",
+        "col": 1,
+        "lin": 2,
+        "detalhe": "Conversaciones por tema que comparten la misma memoria."
+      },
+      {
+        "id": "tasks",
+        "titulo": "Tasks",
+        "icone": "lista",
+        "col": 2,
+        "lin": 2,
+        "detalhe": "Lista compartida donde creas, aceptas y das seguimiento a las tareas."
+      },
+      {
+        "id": "make",
+        "titulo": "Make",
+        "icone": "arquivo",
+        "col": 3,
+        "lin": 2,
+        "detalhe": "Área donde encuentras trabajos listos, como documentos y presentaciones."
+      },
+      {
+        "id": "conectores",
+        "titulo": "Conectores",
+        "icone": "link",
+        "col": 1,
+        "lin": 3,
+        "detalhe": "Le dan a Duet acceso a información de aplicaciones autorizadas para su trabajo."
+      },
+      {
+        "id": "regras",
+        "titulo": "Reglas",
+        "icone": "cadeado",
+        "col": 2,
+        "lin": 3,
+        "detalhe": "Indican cómo trabajar y qué requiere tu aprobación."
+      },
+      {
+        "id": "navegador",
+        "titulo": "Navegador en la nube",
+        "icone": "lupa",
+        "col": 3,
+        "lin": 3,
+        "detalhe": "Abre sitios sin conector y te permite tomar el control."
+      },
+      {
+        "id": "skills",
+        "titulo": "Skills",
+        "icone": "arquivo",
+        "col": 1,
+        "lin": 4,
+        "detalhe": "Instrucciones para generar el mismo tipo de entrega a partir de lo que le das a Duet."
+      },
+      {
+        "id": "rotinas",
+        "titulo": "Rutinas",
+        "icone": "relogio",
+        "col": 2,
+        "lin": 4,
+        "detalhe": "Pedidos que se repiten según un horario o te recuerdan algo."
+      },
+      {
+        "id": "limites",
+        "titulo": "Límites de uso",
+        "icone": "check",
+        "col": 3,
+        "lin": 4,
+        "detalhe": "Muestran cuánto has usado en la sesión de 5 h y en la semana."
+      }
+    ],
+    "ligacoes": [
+      {
+        "de": "voce",
+        "para": "conversa"
+      },
+      {
+        "de": "conversa",
+        "para": "nuvem"
+      },
+      {
+        "de": "conversa",
+        "para": "tasks"
+      },
+      {
+        "de": "canais",
+        "para": "tasks"
+      },
+      {
+        "de": "tasks",
+        "para": "make"
+      },
+      {
+        "de": "conectores",
+        "para": "regras"
+      },
+      {
+        "de": "navegador",
+        "para": "regras",
+        "volta": "bajo"
+      },
+      {
+        "de": "regras",
+        "para": "rotinas"
+      },
+      {
+        "de": "skills",
+        "para": "rotinas"
+      },
+      {
+        "de": "rotinas",
+        "para": "limites"
+      }
+    ]
+  }
+}

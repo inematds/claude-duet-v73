@@ -1,0 +1,186 @@
+{
+  "slug": "comecar",
+  "num": 1,
+  "menu": "Get started",
+  "titulo": "Can I use Claude Duet?",
+  "titulo_curto": "Get started",
+  "minutos": 12,
+  "lead": "You want Claude to keep working after you close the app. Find out if your account can use Duet and pick a simple task to try first.",
+  "objetivo": "Check whether your account has access and choose a safe first draft.",
+  "competencias": [
+    "comecar",
+    "revisar-comecar"
+  ],
+  "aprende": [
+    {
+      "t": "Check whether your account has access and choose a safe first draft."
+    },
+    {
+      "t": "Choose your first draft"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "A computer and phone on a desk lit by a window.",
+  "pecas": [
+    "voce",
+    "nuvem"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From your account to your first draft",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Your account",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Use the Claude account you already have."
+        },
+        {
+          "id": "b",
+          "titulo": "Do you have access?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Check your plan, your billing country, and, if you’re on Team, whether your organization enabled Duet."
+        },
+        {
+          "id": "c",
+          "titulo": "Draft",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Choose a request that’s easy to review and undo."
+        },
+        {
+          "id": "d",
+          "titulo": "Check",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Find out which requirement is missing before relying on the tool."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Yes"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Go back",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Who can use it and where to open it",
+      "passos": [
+        {
+          "titulo": "Plans",
+          "texto": [
+            "Pro, Max, Ultra, and Team include Duet at no extra cost. On Team, your organization must enable it. Enterprise is in private beta through the sales team."
+          ]
+        },
+        {
+          "titulo": "Where it’s available",
+          "texto": [
+            "Your billing country matters. Brazil is included. The European Economic Area, United Kingdom, and Switzerland are excluded."
+          ]
+        },
+        {
+          "titulo": "Same account",
+          "texto": [
+            "Duet is available on iPhone, Android, Mac, and the web at claude.ai/duet. Everything syncs. Your Claude account’s memory, skills, and connectors are available from your first conversation."
+          ]
+        },
+        {
+          "titulo": "With the app closed",
+          "texto": [
+            "Duet runs on its own computer in the cloud. It can work in your connected apps before you ask and let you know when it needs you."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "Short request",
+          "icone": "chat",
+          "conteudo": "Draft a list of the decisions I need to make after a meeting. Use only the notes I provide. Show the source and leave the draft for me to review."
+        }
+      ]
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Choose your first draft",
+          "min": "8 min",
+          "texto": "Write down your plan, your billing country, and, if you’re on Team, whether Duet is enabled. Choose a small task and describe the source you’d let it use. If you already have access, open Duet with your Claude account.",
+          "pronto": "your notes show whether you’ve confirmed access or what’s still missing, and which draft you’d start without taking any external action."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "What determines whether a Team account can get started?",
+          "opcoes": [
+            "An eligible billing country and activation by the organization.",
+            "Where your phone was when you opened the account.",
+            "Whether you installed the app on all your devices."
+          ],
+          "certa": 0,
+          "explica": "On Team, your organization must enable Duet, and eligibility depends on your billing country. Your device and current location don’t affect eligibility.",
+          "ref": "passos"
+        },
+        {
+          "p": "What happens when you close the app?",
+          "opcoes": [
+            "Tasks end automatically.",
+            "Work can continue in the cloud.",
+            "Duet starts using your local files."
+          ],
+          "certa": 1,
+          "explica": "Duet runs on a computer in the cloud. Closing the app leaves that computer running and gives Duet no access to your local files.",
+          "ref": "fluxo"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Your first-week plan",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula1/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}

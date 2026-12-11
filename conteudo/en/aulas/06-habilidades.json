@@ -1,0 +1,213 @@
+{
+  "slug": "habilidades",
+  "num": 6,
+  "menu": "Skills and routines",
+  "titulo": "Repeat what worked with a skill",
+  "titulo_curto": "Skills and routines",
+  "minutos": 12,
+  "lead": "A skill saves how to prepare the result. A routine says when to do it. Test the steps on a small task before scheduling it.",
+  "objetivo": "Test a skill and write a request for a routine that includes the time, source, and expected result.",
+  "competencias": [
+    "habilidades",
+    "revisar-habilidades"
+  ],
+  "aprende": [
+    {
+      "t": "Test a skill and write a request for a routine that includes the time, source, and expected result."
+    },
+    {
+      "t": "Try the list of promises"
+    },
+    {
+      "t": "Check the result against your own evidence"
+    }
+  ],
+  "hero_alt": "Paper index cards and a desk clock.",
+  "pecas": [
+    "skills",
+    "rotinas"
+  ],
+  "secoes": [
+    {
+      "tipo": "fluxo",
+      "titulo": "From reviewed work to a routine",
+      "sub": "Click the blocks and follow the arrows. See where to go if you’re missing a requirement.",
+      "nos": [
+        {
+          "id": "a",
+          "titulo": "Input",
+          "icone": "chat",
+          "col": 1,
+          "lin": 1,
+          "detalhe": "Choose examples you have permission to use and say what you expect to receive."
+        },
+        {
+          "id": "b",
+          "titulo": "Did it work?",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 1,
+          "detalhe": "Check the result and the evidence before repeating the process."
+        },
+        {
+          "id": "c",
+          "titulo": "Schedule",
+          "icone": "arquivo",
+          "col": 3,
+          "lin": 1,
+          "detalhe": "Say how often it should run, at what time, and what result you want. Use everyday language."
+        },
+        {
+          "id": "d",
+          "titulo": "Adjust",
+          "icone": "arquivo",
+          "col": 2,
+          "lin": 2,
+          "detalhe": "Fix the step that failed and ask Duet to update the skill."
+        }
+      ],
+      "ligacoes": [
+        {
+          "de": "a",
+          "para": "b"
+        },
+        {
+          "de": "b",
+          "para": "c",
+          "rot": "Yes"
+        },
+        {
+          "de": "b",
+          "para": "d",
+          "rot": "No"
+        },
+        {
+          "de": "d",
+          "para": "a",
+          "rot": "Go back",
+          "volta": "esq"
+        }
+      ]
+    },
+    {
+      "tipo": "passos",
+      "titulo": "Steps and schedule",
+      "passos": [
+        {
+          "titulo": "Skill",
+          "texto": [
+            "When you get a good result, ask “Turn this into a skill.” The skill defines the input, steps, deliverable, and precautions. Update it when you find a gap."
+          ]
+        },
+        {
+          "titulo": "Routine",
+          "texto": [
+            "Describe the schedule in everyday language. You can ask Duet to change, pause, or delete it. Keep your approval rules in place."
+          ]
+        },
+        {
+          "titulo": "Do the math",
+          "texto": [
+            "From the kit’s root folder, use Python 3 to check the skill format and count planned runs. The weights in the example help you compare effort. See actual usage in Settings > Usage."
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "codigo",
+      "titulo": "Templates to copy",
+      "blocos": [
+        {
+          "rot": "Friday request",
+          "icone": "chat",
+          "conteudo": "Every Friday at 15h local time, use this week’s authorized notes to list what I promised. Show the source excerpt and leave the list for me to review."
+        },
+        {
+          "rot": "Terminal · validate the skill",
+          "icone": "terminal",
+          "conteudo": "python3 ferramentas/checar_skill.py skills/promessas-da-semana/SKILL.md"
+        },
+        {
+          "rot": "Terminal · count scheduled runs",
+          "icone": "terminal",
+          "conteudo": "python3 ferramentas/pesar_rotinas.py exemplos/minhas-rotinas.json"
+        }
+      ],
+      "saida": {
+        "selo": "real",
+        "abas": [
+          {
+            "rot": "Captured output · skill",
+            "html": "<pre>OK frontmatter delimitado\nOK name único em kebab-case\nOK description única e preenchida\nOK seção Entrada preenchida\nOK seção Passos preenchida\nOK seção Entregável preenchida\nOK seção Cuidados preenchida\nOK tamanho (99 palavras; teto do kit: 800)</pre>"
+          },
+          {
+            "rot": "Captured output · routines",
+            "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
+          }
+        ]
+      }
+    },
+    {
+      "tipo": "pratica",
+      "titulo": "Try it at work",
+      "exercicios": [
+        {
+          "id": "e1",
+          "titulo": "Try the list of promises",
+          "min": "8 min",
+          "texto": "Open the Promessas da semana skill. Give it notes you have permission to use that include a promise and a request you haven’t accepted yet. Ask Duet to turn the reviewed result into a skill, then write the scheduling request. To test the commands, run them from the kit’s root folder.",
+          "pronto": "The list includes the promise and its source and puts the pending request in a separate entry. The schedule specifies the time, source, and result."
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "titulo": "Check your decision",
+      "perguntas": [
+        {
+          "p": "What sets the format for the recurring list of promises?",
+          "opcoes": [
+            "The day of the week you choose to repeat the work.",
+            "The skill with its inputs, steps, and deliverable.",
+            "The proactive alert that checks connected apps."
+          ],
+          "certa": 1,
+          "explica": "The skill saves the steps and format. The routine sets the time. A check-in tracks the work.",
+          "ref": "fluxo"
+        },
+        {
+          "p": "What does the sample routine counter measure?",
+          "opcoes": [
+            "How much of the weekly plan Duet used.",
+            "How much of the plan’s 5-hour session is left.",
+            "How many runs you’ve planned compared with the limit you set."
+          ],
+          "certa": 2,
+          "explica": "The counter uses your planned runs. Your plan usage appears in Settings > Usage.",
+          "ref": "passos"
+        }
+      ]
+    },
+    {
+      "tipo": "links",
+      "titulo": "Files for this lesson in the kit",
+      "links": [
+        {
+          "t": "Promessas da semana skill",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/skills/promessas-da-semana/SKILL.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Routine catalog",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/rotinas/catalogo.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Planning example",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula6/exemplos/minhas-rotinas.json",
+          "icone": "arquivo"
+        }
+      ]
+    }
+  ]
+}
