@@ -47,7 +47,7 @@
           "icone": "arquivo",
           "col": 2,
           "lin": 1,
-          "detalhe": "Revisa si la app ya está conectada a tu cuenta de Claude."
+          "detalhe": "¿Existe un conector para la fuente autorizada que necesita la tarea?"
         },
         {
           "id": "c",
@@ -55,7 +55,7 @@
           "icone": "arquivo",
           "col": 3,
           "lin": 1,
-          "detalhe": "Compara el borrador con la fuente y confirma el alcance."
+          "detalhe": "Si existe un conector, conéctalo en tu cuenta de Claude si hace falta. Revisa el borrador con la fuente y confirma el alcance."
         },
         {
           "id": "d",

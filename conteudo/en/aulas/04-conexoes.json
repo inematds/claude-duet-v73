@@ -47,7 +47,7 @@
           "icone": "arquivo",
           "col": 2,
           "lin": 1,
-          "detalhe": "See if the app is already connected to your Claude account."
+          "detalhe": "Is there a connector for the authorized source you need for this task?"
         },
         {
           "id": "c",
@@ -55,7 +55,7 @@
           "icone": "arquivo",
           "col": 3,
           "lin": 1,
-          "detalhe": "Compare the draft with the source and confirm the scope."
+          "detalhe": "If a connector exists, connect it to your Claude account if needed. Check the draft against the source and confirm the scope."
         },
         {
           "id": "d",
