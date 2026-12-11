@@ -1,7 +1,7 @@
-Execuções planejadas por semana: 7
-Execuções de peso baixo: 1
-Execuções de peso médio: 1
-Execuções de peso alto: 5
-Teto pessoal de execuções: 6
-AVISO: 1 acima do teto pessoal.
-Consulte Settings > Usage para verificar o consumo do plano.
+Planned runs per week: 7
+Low-weight runs: 1
+Medium-weight runs: 1
+High-weight runs: 5
+Personal run cap: 6
+WARNING: 1 above the personal cap.
+Check Settings > Usage to see your plan usage.

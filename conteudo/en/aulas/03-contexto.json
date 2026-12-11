@@ -162,11 +162,11 @@
           "p": "Which source should you prioritize for the first task?",
           "opcoes": [
             "The one that brings together the most reference records.",
-            "The one that’s already connected and takes the least effort.",
+            "The one that takes less review, even if its data is old.",
             "The one that gets updated and supports the first task."
           ],
           "certa": 2,
-          "explica": "Start with the source that gets updates and supports the task. You can weigh ease of access and volume later.",
+          "explica": "Start with a source that gets updated and supports the task. If it’s already connected, use it first.",
           "ref": "passos"
         }
       ]

@@ -142,23 +142,23 @@
         {
           "rot": "Terminal · count scheduled runs",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/pesar_rotinas.py en/exemplos/minhas-rotinas.json"
+          "conteudo": "python3 ferramentas/pesar_rotinas.py en/exemplos/minhas-rotinas.json --lang en"
         }
       ],
       "saida": {
         "selo": "real",
         "abas": [
           {
-            "rot": "Captured output (translated) · skill",
+            "rot": "Captured output · skill",
             "html": "<pre>OK frontmatter has delimiters\nOK name is unique and uses kebab-case\nOK description is unique and filled in\nOK Input section is filled in\nOK Steps section is filled in\nOK Deliverable section is filled in\nOK Safeguards section is filled in\nOK length (114 words, kit cap: 800)</pre>"
           },
           {
-            "rot": "Captured output (translated) · routines",
+            "rot": "Captured output · routines",
             "html": "<pre>Planned runs per week: 7\nLow-weight runs: 1\nMedium-weight runs: 1\nHigh-weight runs: 5\nPersonal run cap: 6\nWARNING: 1 above the personal cap.\nCheck Settings &gt; Usage to see your plan usage.</pre>"
           }
         ]
       },
-      "sub": "Use the practice example below to test the recipe. The local tools print their output in Portuguese."
+      "sub": "Use the practice example below to test the recipe. The tabs show the output from the optional commands."
     },
     {
       "tipo": "pratica",

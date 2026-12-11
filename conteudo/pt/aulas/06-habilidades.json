@@ -158,7 +158,7 @@
           }
         ]
       },
-      "sub": "O ensaio abaixo serve para testar a receita. As ferramentas locais imprimem em português."
+      "sub": "Use o exemplo abaixo para testar a receita. As abas mostram as saídas dos comandos opcionais."
     },
     {
       "tipo": "pratica",

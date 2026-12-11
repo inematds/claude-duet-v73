@@ -109,6 +109,7 @@
         {
           "titulo": "Nunca",
           "texto": [
+            "Mesmo com aprovação, o Duet não pode negociar valores mobiliários, mover dinheiro entre contas ou acessar a conta de outra pessoa.",
             "Mantenha senhas e dados sensíveis fora do chat. Escreva “silêncio das 18h às 9h” como instrução de texto. Confira separadamente as configurações disponíveis para o brief, os check-ins e as rotinas."
           ]
         }
@@ -134,7 +135,7 @@
           "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nO silêncio das 18h às 9h é uma instrução de texto. Depois de colar, confira também as configurações disponíveis para o resumo da manhã (brief), as checagens periódicas (check-ins) e as rotinas. Use aprovações e limites da ferramenta onde estiverem disponíveis."
         },
         {
-          "rot": "Terminal · gerar texto local",
+          "rot": "Terminal · opcional: gerar texto local",
           "icone": "terminal",
           "conteudo": "python3 ferramentas/montar_regras.py exemplos/minhas-regras.json"
         }
@@ -148,7 +149,7 @@
           }
         ]
       },
-      "sub": "Adapte o modelo abaixo. O arquivo completo está no kit. A última aba mostra a saída do comando."
+      "sub": "Adapte o modelo para usar no Duet. Se quiser gerar o texto a partir do JSON, rode o comando opcional na raiz do kit com Python 3. A aba mostra a saída real."
     },
     {
       "tipo": "pratica",

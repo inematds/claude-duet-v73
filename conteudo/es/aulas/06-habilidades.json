@@ -142,23 +142,23 @@
         {
           "rot": "Terminal · contar las repeticiones",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/pesar_rotinas.py es/exemplos/minhas-rotinas.json"
+          "conteudo": "python3 ferramentas/pesar_rotinas.py es/exemplos/minhas-rotinas.json --lang es"
         }
       ],
       "saida": {
         "selo": "real",
         "abas": [
           {
-            "rot": "Salida capturada (traducida) · skill",
-            "html": "<pre>OK frontmatter delimitado\nOK name único en kebab-case\nOK description única y completada\nOK sección Entrada completada\nOK sección Pasos completada\nOK sección Entregable completada\nOK sección Cuidados completada\nOK longitud (118 palabras; límite del kit: 800)</pre>"
+            "rot": "Salida capturada · skill",
+            "html": "<pre>OK frontmatter delimitado\nOK name único en kebab-case\nOK description única y completa\nOK sección Entrada completa\nOK sección Pasos completa\nOK sección Entregable completa\nOK sección Cuidados completa\nOK longitud (118 palabras, tope del kit: 800)</pre>"
           },
           {
-            "rot": "Salida capturada (traducida) · rutinas",
-            "html": "<pre>Ejecuciones planificadas por semana: 7\nEjecuciones de peso bajo: 1\nEjecuciones de peso medio: 1\nEjecuciones de peso alto: 5\nLímite personal de ejecuciones: 6\nAVISO: 1 por encima del límite personal.\nConsulta Settings &gt; Usage para verificar el consumo del plan.</pre>"
+            "rot": "Salida capturada · rutinas",
+            "html": "<pre>Ejecuciones planificadas por semana: 7\nEjecuciones de peso bajo: 1\nEjecuciones de peso medio: 1\nEjecuciones de peso alto: 5\nTope personal de ejecuciones: 6\nAVISO: 1 por encima del tope personal.\nConsulta Settings &gt; Usage para ver el consumo de tu plan.</pre>"
           }
         ]
       },
-      "sub": "El ejemplo de abajo sirve para probar la receta. Las herramientas locales muestran los resultados en portugués."
+      "sub": "Usa el ejemplo de abajo para probar la receta. Las pestañas muestran las salidas de los comandos opcionales."
     },
     {
       "tipo": "pratica",

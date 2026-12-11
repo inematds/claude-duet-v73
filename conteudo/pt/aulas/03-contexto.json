@@ -162,11 +162,11 @@
           "p": "Que fonte vale priorizar para a primeira tarefa?",
           "opcoes": [
             "A que centraliza mais registros de referência.",
-            "A que já está conectada e dá menos trabalho.",
+            "A que exige menos revisão, mesmo com dados antigos.",
             "A que recebe atualizações e sustenta a primeira tarefa."
           ],
           "certa": 2,
-          "explica": "A primeira fonte é a que recebe atualizações e sustenta a tarefa. Facilidade de acesso e volume podem ser avaliados depois.",
+          "explica": "A primeira fonte é a que recebe atualizações e sustenta a tarefa. Se ela já estiver conectada, comece por ali.",
           "ref": "passos"
         }
       ]

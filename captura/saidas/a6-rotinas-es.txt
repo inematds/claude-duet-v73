@@ -1,7 +1,7 @@
-Execuções planejadas por semana: 7
-Execuções de peso baixo: 1
-Execuções de peso médio: 1
-Execuções de peso alto: 5
-Teto pessoal de execuções: 6
-AVISO: 1 acima do teto pessoal.
-Consulte Settings > Usage para verificar o consumo do plano.
+Ejecuciones planificadas por semana: 7
+Ejecuciones de peso bajo: 1
+Ejecuciones de peso medio: 1
+Ejecuciones de peso alto: 5
+Tope personal de ejecuciones: 6
+AVISO: 1 por encima del tope personal.
+Consulta Settings > Usage para ver el consumo de tu plan.

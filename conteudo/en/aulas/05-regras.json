@@ -109,6 +109,7 @@
         {
           "titulo": "Never",
           "texto": [
+            "Trading securities, moving money between accounts, and accessing someone else’s account are off-limits even with approval.",
             "Keep passwords and sensitive data out of the chat. Write “stay quiet from 6 p.m. to 9 a.m.” as a text instruction. Check the available settings for the brief, check-ins, and routines separately."
           ]
         }
@@ -134,21 +135,21 @@
           "conteudo": "# Ground rules to paste into Duet\n\n- Start with a draft. Show me the recipient, source, and text when I need to review it.\n- Never make a payment, send a message, sign anything, or delete anything without my approval for that specific action.\n- If the evidence is incomplete or you're unsure about permission, wait for my decision.\n- Use my local time. Stay quiet from 6 p.m. to 9 a.m. Keep the brief, check-ins, and reminders off before 9 a.m.\n- Run routines and send alerts on weekdays. Stay quiet on weekends unless I explicitly approve an exception for a specific occasion.\n- Confirm my local time with me if it's unclear.\n- Use the secure sign-in prompt to sign in to sites in the cloud browser. Keep passwords and sensitive data out of the chat.\n\nThe quiet hours from 6 p.m. to 9 a.m. are a written instruction. After pasting it, also check the available settings for the morning summary (brief), periodic checks (check-ins), and routines. Use the tool's approval controls and limits where available."
         },
         {
-          "rot": "Terminal · generate text locally",
+          "rot": "Terminal · optional: generate text locally",
           "icone": "terminal",
-          "conteudo": "python3 ferramentas/montar_regras.py en/exemplos/minhas-regras.json"
+          "conteudo": "python3 ferramentas/montar_regras.py en/exemplos/minhas-regras.json --lang en"
         }
       ],
       "saida": {
         "selo": "real",
         "abas": [
           {
-            "rot": "Captured output (translated) · rules",
-            "html": "<pre>- Start with a draft and cite the source for my review.\n- Never pay, send messages, sign, or delete anything without my approval for the specific action.\n- Use my local time (America/Sao_Paulo). Stay quiet from 6:00 PM to 9:00 AM.\n- Nothing before 9 AM. Keep weekends quiet unless I expressly authorize an exception for a specific occasion.\n- The approval rules above take precedence. Proceed on your own only if a mistake would be cheap and reversible.\n- Low-risk actions within my scope:\n  - Organize authorized references\n  - Save drafts for my review\n- If in doubt, ask me to decide. Keep passwords and sensitive data out of the chat.</pre>"
+            "rot": "Captured output · rules",
+            "html": "<pre>- Start with a draft and cite the source for my review.\n- Ask for my approval for each specific payment, message, signature, or deletion before proceeding.\n- Use my local time ([your time zone]). Stay quiet from 18:00 until 09:00.\n- Start at 09:00 or later. Stay quiet on weekends unless I approve a specific exception.\n- Follow the approval rules above. Proceed on your own only if mistakes are low-cost and reversible.\n- Low-risk actions within my scope:\n  - Organize authorized references\n  - Save drafts for my review\n- If in doubt, ask me to decide. Keep passwords and sensitive data out of the chat.</pre>"
           }
         ]
       },
-      "sub": "Adapt the template below. The full file is in the kit. The last tab shows the command output."
+      "sub": "Adapt the template for Duet. To generate text from the JSON, run the optional command from the kit folder with Python 3. Replace [your time zone] before pasting the rules. The tab shows the recorded output."
     },
     {
       "tipo": "pratica",

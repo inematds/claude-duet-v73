@@ -2,6 +2,7 @@
 
 | Data | O que quebrou | Menor correção | Tipo |
 | --- | --- | --- | --- |
+| 2026-12-11 | O teste de contexto tratava a fonte já conectada como erro mesmo quando ela sustentava a tarefa. | Priorizar a fonte que recebe atualizações e sustenta a tarefa, usando uma conexão existente quando possível. | prompt |
 | 2026-12-11 | O botão exibia “Copiado” após o navegador negar acesso à área de transferência. | Selecionar o texto e orientar a cópia manual quando a cópia automática falhar. | infra |
 | 2026-12-11 | Os comandos opcionais EN/ES liam entradas em português. | Usar os exemplos e skills localizados e capturar a saída dos comandos de cada idioma. | prompt |
 | 2026-12-11 | A tradução ampliou dois enunciados de prática além do teto de 75 palavras. | Encurtar os enunciados no cache EN/ES, preservando os passos. | prompt |

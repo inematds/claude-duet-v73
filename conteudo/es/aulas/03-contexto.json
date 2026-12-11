@@ -162,11 +162,11 @@
           "p": "¿Qué fuente conviene priorizar para la primera tarea?",
           "opcoes": [
             "La que reúne más registros de referencia.",
-            "La que ya está conectada y requiere menos trabajo.",
+            "La que requiere menos revisión, aunque tenga datos antiguos.",
             "La que se actualiza y aporta lo necesario para la primera tarea."
           ],
           "certa": 2,
-          "explica": "La primera fuente es la que se actualiza y aporta lo necesario para la tarea. Puedes evaluar después la facilidad de acceso y la cantidad de información.",
+          "explica": "Empieza por una fuente que se actualice y sirva para la tarea. Si ya está conectada, úsala primero.",
           "ref": "passos"
         }
       ]
