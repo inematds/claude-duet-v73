@@ -6,7 +6,7 @@
   "titulo_curto": "Conexões",
   "minutos": 12,
   "lead": "Comece pelo aplicativo que muda e que a tarefa precisa consultar. Se for usar o navegador na nuvem, saiba como assumir, entrar e devolver o controle sem deixar uma compra aberta.",
-  "objetivo": "Escolher a forma de acesso para uma fonte autorizada e demonstrar a devolução segura do navegador.",
+  "objetivo": "Preparar um rascunho com fonte autorizada e conferir os cuidados para devolver o navegador.",
   "competencias": [
     "conexoes",
     "revisar-conexoes"
@@ -107,13 +107,13 @@
         {
           "titulo": "Entre com segurança",
           "texto": [
-            "Em sites sem conector, use o pedido de login seguro do navegador na nuvem. Mantenha a senha fora do chat."
+            "Em sites sem conector, peça ao Duet para abrir a página. Assuma o controle do navegador na nuvem. Se precisar entrar, use o pedido de login seguro. Mantenha a senha fora do chat."
           ]
         },
         {
           "titulo": "Devolva o controle",
           "texto": [
-            "Finalize ou cancele compras em andamento e saia das contas que você quer manter fora do alcance. Cookies e logins ficam no navegador dele."
+            "Confira a conta e a página que ficam abertas. Antes de devolver o controle ao Duet, finalize ou cancele compras em andamento e saia das contas que quer manter fora do alcance. Cookies e sessões ficam no navegador dele."
           ]
         },
         {
@@ -141,10 +141,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Teste com uma única fonte",
+          "titulo": "Confira a fonte e o controle",
           "min": "8 min",
-          "texto": "Escolha uma fonte que você pode consultar. Indique se a verificaria por conector ou navegador. Se testar no navegador, siga o checklist. Para praticar sem login, descreva os passos de devolução.",
-          "pronto": "você delimitou a fonte, sabe usar o pedido seguro e consegue dizer o que fechar e de quais contas sair antes de devolver o controle."
+          "texto": "Escolha uma fonte autorizada e peça um rascunho com sua referência. Para praticar no navegador, peça uma página pública e assuma o controle. Verifique que não há compra aberta ou conta pessoal conectada, depois devolva o controle. Sem acesso ao Duet, faça a mesma conferência num navegador seu, com uma página pública, e escreva o rascunho.",
+          "pronto": "o rascunho aponta à referência, você encontrou nela o trecho usado e registrou a checagem da página antes de devolver o controle ou terminar o ensaio."
         }
       ]
     },

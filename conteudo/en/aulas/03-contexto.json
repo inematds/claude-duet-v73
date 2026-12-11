@@ -118,11 +118,17 @@
       "titulo": "Templates to copy",
       "blocos": [
         {
+          "rot": "Interview prompt",
+          "icone": "chat",
+          "conteudo": "Interview me about how I work, one question at a time. Ask about my goal, my priority, and where I keep my email, calendar, chats, meeting notes, and files. For each source, ask who updates it and how often. Describe each source without including sensitive data. At the end, show the priority, topic, app, person responsible, and update frequency. Mark anything uncertain as “to confirm” and wait for me to review it. Save the summary after I approve it."
+        },
+        {
           "rot": "File · prompts/entrevista.md (tag aula3)",
           "icone": "arquivo",
           "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
         }
-      ]
+      ],
+      "sub": "The original file in the kit is in Portuguese."
     },
     {
       "tipo": "pratica",

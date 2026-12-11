@@ -97,7 +97,7 @@
         {
           "titulo": "Dos límites",
           "texto": [
-            "Son los mismos del plan de Claude: sesión de 5 h y límite semanal. El resumen y los seguimientos proactivos cuentan para el límite semanal."
+            "Son los mismos del plan de Claude: una sesión de 5 h y un límite semanal. El resumen de la mañana (brief) y las revisiones de seguimiento (check-ins) cuentan para el límite semanal."
           ]
         },
         {
@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Cierra tu primera semana",
           "min": "8 min",
-          "texto": "Abre Settings > Usage, distingue los dos límites y compara una rutina con el resultado que te dio. Anota qué mantendrías, desactivarías o pausarías. Si no tienes acceso, escribe qué campos consultarías y practica la decisión con el catálogo.",
+          "texto": "Abre Settings > Usage (Configuración > Uso), distingue los dos límites y compara una rutina con el resultado que produjo. Anota qué mantendrías, desactivarías o pondrías en pausa. Si no tienes acceso, imagina que solo sirvió el recordatorio del martes y que la revisión diaria generó avisos que nadie usó. Decide qué mantener y qué poner en pausa en ese caso.",
           "pronto": "tu revisión distingue el límite por sesión del semanal, elige una rutina e indica qué ajuste harás y qué fuente revisarás."
         }
       ]
@@ -178,6 +178,11 @@
         {
           "t": "Guía para la primera semana",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Catálogo de rutinas",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/rotinas/catalogo.md",
           "icone": "arquivo"
         }
       ]

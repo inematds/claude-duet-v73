@@ -6,7 +6,7 @@
   "titulo_curto": "Empezar",
   "minutos": 12,
   "lead": "Quieres que Claude siga trabajando cuando cierres la aplicación. Descubre si tu cuenta tiene acceso a Duet y elige una tarea sencilla para probarlo.",
-  "objetivo": "Verificar si tu cuenta tiene acceso y definir un primer borrador seguro.",
+  "objetivo": "Verificar el acceso y probar un primer borrador con notas ficticias.",
   "competencias": [
     "comecar",
     "revisar-comecar"
@@ -126,7 +126,7 @@
         {
           "rot": "Pedido breve",
           "icone": "chat",
-          "conteudo": "Prepara un borrador con las próximas decisiones de una reunión mía. Usa solo las notas que te dé. Muestra la fuente y deja el borrador listo para que lo revise."
+          "conteudo": "Prepara un borrador para que lo revise. Separa las decisiones de las propuestas. Para cada punto, cita la línea de la nota que respalda tu interpretación.\n\nNotas ficticias\nLínea 1: El equipo decidió enviar el resumen el viernes.\nLínea 2: Paulo sugirió hablar del plazo en la próxima reunión."
         }
       ]
     },
@@ -136,10 +136,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Elige tu primer borrador",
+          "titulo": "Revisa tu primer borrador",
           "min": "8 min",
-          "texto": "Anota tu plan, el país de facturación y, si tienes Team, si tu organización activó Duet. Elige una tarea pequeña y describe la fuente que autorizarías. Si ya tienes acceso, abre Duet con tu cuenta de Claude.",
-          "pronto": "tu ficha indica si el acceso está confirmado o qué falta, y con qué borrador empezarías sin realizar acciones externas."
+          "texto": "Anota tu plan y tu país de facturación. Si tienes Team, verifica si tu organización habilitó el acceso. Abre Duet con tu cuenta de Claude y pega la solicitud con las notas ficticias. Si no tienes acceso, escribe tú el borrador y usa las notas para comprobarlo.",
+          "pronto": "registraste las condiciones de acceso y verificaste que el borrador cita la línea 1 como decisión y la línea 2 como propuesta."
         }
       ]
     },

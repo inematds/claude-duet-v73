@@ -118,11 +118,17 @@
       "titulo": "Modelos para copiar",
       "blocos": [
         {
+          "rot": "Solicitud de entrevista",
+          "icone": "chat",
+          "conteudo": "Entrevístame sobre cómo trabajo, con una pregunta a la vez. Pregúntame cuál es mi meta, cuál es mi prioridad y dónde están mi correo, mi calendario, mis chats, mis notas de reuniones y mis archivos. Para cada fuente, pregunta quién la actualiza y con qué frecuencia. Usa descripciones y omite los datos sensibles. Al final, muestra la prioridad, el tema, la app, la persona responsable y la frecuencia. Marca las dudas como “por confirmar” y espera a que revise el resumen. Cuando lo apruebe, guárdalo."
+        },
+        {
           "rot": "Archivo · prompts/entrevista.md (etiqueta aula3)",
           "icone": "arquivo",
           "conteudo": "# Entrevista de contexto\n\nCole no Duet e responda uma pergunta por vez.\n\n> Entreviste-me para entender como eu trabalho. Faça uma pergunta por vez. Descubra minhas metas para esta semana, minhas prioridades, o que costuma mudar e quando você deve me interromper. Pergunte onde moram e-mail, agenda, chat do time, notas de reuniões e arquivos. Para cada fonte, confirme quem atualiza e com que frequência.\n>\n> Trabalhe com descrições, sem pedir senhas nem dados sensíveis. Se faltar informação, escreva “a confirmar”. No fim, mostre um resumo com minhas prioridades, um mapa assunto → app → quem → frequência e o tipo de ajuda que quero começar a testar. Espere eu corrigir. Depois da minha confirmação, guarde o resumo para consultar em conversas futuras."
         }
-      ]
+      ],
+      "sub": "El archivo original del kit está en portugués."
     },
     {
       "tipo": "pratica",

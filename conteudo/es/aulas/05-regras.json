@@ -118,6 +118,11 @@
       "titulo": "Modelos para copiar",
       "blocos": [
         {
+          "rot": "Reglas para adaptar y pegar",
+          "icone": "chat",
+          "conteudo": "Empieza con un borrador e indica la fuente. Pídeme que apruebe la acción específica antes de enviar, pagar, firmar o borrar. Usa mi horario local y mantén el silencio de las 18h a las 9h. Mantén el silencio también los sábados y domingos. Puedes organizar referencias autorizadas y guardar borradores cuyos cambios se puedan deshacer. Si falta un permiso o evidencia, espera a que yo decida."
+        },
+        {
           "rot": "Archivo · regras/regras-base.md (etiqueta aula5)",
           "icone": "arquivo",
           "conteudo": "# Regras base para colar no Duet\n\n- Comece como rascunho. Mostre destinatário, fonte e texto quando eu tiver de revisar.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Quando a evidência estiver incompleta ou houver dúvida sobre a permissão, espere minha decisão.\n- Use meu horário local. Mantenha silêncio entre 18h e 9h, sem brief, check-ins ou lembretes antes das 9h.\n- Use dias úteis para rotinas e avisos. Deixe o fim de semana em silêncio, salvo autorização expressa minha para uma ocasião.\n- Confirme o horário local comigo se ele ainda não estiver claro.\n- Use o pedido seguro para login no navegador na nuvem. Senhas e dados sensíveis ficam fora do chat.\n\nDepois de colar, ajuste os controles disponíveis para brief, check-ins e rotinas. As linhas são instruções de trabalho. Use aprovações e limites da ferramenta onde estiverem disponíveis."
@@ -136,7 +141,8 @@
             "html": "<pre>- Comece com um rascunho e indique a fonte para minha revisão.\n- Nunca pague, envie mensagens, assine ou apague sem minha aprovação para a ação específica.\n- Use meu horário local (America/Sao_Paulo). Mantenha silêncio das 18:00 às 09:00.\n- Nada antes das 9h. Deixe o fim de semana em silêncio salvo autorização expressa para uma ocasião.\n- As aprovações acima prevalecem. Só prossiga sozinho se o erro for barato e desfazível.\n- Ações de baixo risco no meu escopo:\n  - Organizar as referências autorizadas\n  - Salvar rascunhos para minha revisão\n- Se houver dúvida, peça minha decisão. Mantenha senhas e dados sensíveis fora do chat.</pre>"
           }
         ]
-      }
+      },
+      "sub": "Puedes adaptar el modelo de abajo. El archivo y la salida de la herramienta del kit están en portugués."
     },
     {
       "tipo": "pratica",

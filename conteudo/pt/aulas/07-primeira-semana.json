@@ -97,7 +97,7 @@
         {
           "titulo": "Dois limites",
           "texto": [
-            "São os mesmos do plano Claude: sessão de 5 h e limite semanal. Brief e check-ins proativos contam no semanal."
+            "São os mesmos do plano Claude: sessão de 5 h e limite semanal. O resumo da manhã (brief) e as checagens de acompanhamento (check-ins) contam no semanal."
           ]
         },
         {
@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Feche sua primeira semana",
           "min": "8 min",
-          "texto": "Abra Settings > Usage, diferencie os dois limites e compare uma rotina com o que ela entregou. Anote o que manteria, desligaria ou pausaria. Sem acesso, escreva quais campos vai consultar e ensaie a decisão com o catálogo.",
+          "texto": "Abra Settings > Usage (Configurações > Uso), diferencie os dois limites e compare uma rotina com o que ela entregou. Anote o que manteria, desligaria ou pausaria. Sem acesso, imagine que só o lembrete de terça ajudou e a conferência diária trouxe avisos que ninguém usou. Escolha o que manter e o que pausar nesse caso.",
           "pronto": "sua revisão separa sessão e semana, escolhe uma rotina e indica o ajuste concreto e a fonte que vai verificar."
         }
       ]
@@ -178,6 +178,11 @@
         {
           "t": "Roteiro da primeira semana",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Catálogo de rotinas",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/rotinas/catalogo.md",
           "icone": "arquivo"
         }
       ]

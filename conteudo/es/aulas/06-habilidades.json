@@ -2,7 +2,7 @@
   "slug": "habilidades",
   "num": 6,
   "menu": "Skills y rutinas",
-  "titulo": "Repite lo que funcionó con una skill",
+  "titulo": "Repite un buen resultado sin volver a redactar la solicitud",
   "titulo_curto": "Skills y rutinas",
   "minutos": 12,
   "lead": "Una skill guarda cómo preparar la entrega. Una rutina indica cuándo hacerla. Prueba el procedimiento en un caso pequeño antes de reservarle un horario.",
@@ -118,6 +118,11 @@
       "titulo": "Modelos para copiar",
       "blocos": [
         {
+          "rot": "Prueba de la habilidad con notas ficticias",
+          "icone": "chat",
+          "conteudo": "Enumera solo los compromisos que asumió Ana. Para cada uno, indica el compromiso, la persona, el plazo y el fragmento de la nota que lo respalda. Separa las solicitudes que aún no se han aceptado y deja la lista para revisión.\n\nNotas ficticias\nAna: Le entrego el resumen a Bia a más tardar el viernes.\nRui: Ana, ¿puedes agendar una conversación? Ana todavía no ha respondido."
+        },
+        {
           "rot": "Solicitud del viernes",
           "icone": "chat",
           "conteudo": "Todos los viernes a las 15h, en mi horario local, usa las notas autorizadas de esta semana para hacer una lista de lo que prometí. Muestra el fragmento original y deja la lista lista para que la revise."
@@ -145,7 +150,8 @@
             "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
           }
         ]
-      }
+      },
+      "sub": "La solicitud de abajo sirve para probar la receta. Las herramientas y sus salidas están en portugués."
     },
     {
       "tipo": "pratica",
@@ -155,8 +161,8 @@
           "id": "e1",
           "titulo": "Prueba la lista de promesas",
           "min": "8 min",
-          "texto": "Abre la skill Promesas de la semana. Dale notas autorizadas con una promesa y una solicitud que aún no se haya aceptado. Pide que convierta el resultado revisado en una skill y escribe la programación. Si quieres probar los comandos, ejecútalos en la raíz del kit.",
-          "pronto": "la lista incluye la promesa con su fuente y separa la solicitud aún sin aceptar. La programación indica la hora, la fuente y el resultado."
+          "texto": "Pega la prueba de la habilidad en Duet y compara la lista con las dos notas. Después de revisarla, pídele a Duet que convierta el proceso en una skill. Escribe una solicitud de rutina para ejecutarla. Para adaptar la receta del kit, abre el archivo Promessas da semana y copia las instrucciones en la conversación junto con tus notas autorizadas. Si no tienes acceso, prepara la lista a partir de las notas ficticias.",
+          "pronto": "la lista incluye el compromiso de Ana con su plazo y su fuente, deja aparte la solicitud de Rui y la programación indica la hora, la fuente y el resultado."
         }
       ]
     },

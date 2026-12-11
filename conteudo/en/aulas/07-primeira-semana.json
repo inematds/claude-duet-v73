@@ -97,7 +97,7 @@
         {
           "titulo": "Two limits",
           "texto": [
-            "These are the same limits as your Claude plan: a 5 h session and a weekly limit. The brief and proactive check-ins count toward the weekly limit."
+            "The same Claude plan limits apply: a 5 h session and a weekly limit. Morning briefs and check-ins count toward the weekly limit."
           ]
         },
         {
@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Wrap up your first week",
           "min": "8 min",
-          "texto": "Open Settings > Usage, identify the two limits, and compare a routine with what it delivered. Note what you’d keep, turn off, or pause. If you don’t have access, write down which fields you’ll check and practice making the decision using the catalog.",
+          "texto": "Open Settings > Usage, identify the two limits, and compare a routine with what it delivered. Write down what you’d keep, turn off, or pause. If you don’t have access, imagine that only the Tuesday reminder helped and the daily check sent alerts no one used. Decide what to keep and what to pause.",
           "pronto": "your review distinguishes the session and weekly limits, picks a routine, and names the specific change you’ll make and the source you’ll check."
         }
       ]
@@ -178,6 +178,11 @@
         {
           "t": "Your first-week plan",
           "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/checklists/primeira-semana.md",
+          "icone": "arquivo"
+        },
+        {
+          "t": "Routine catalog",
+          "href": "https://github.com/inematds/claude-duet-kit/blob/aula7/rotinas/catalogo.md",
           "icone": "arquivo"
         }
       ]

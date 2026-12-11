@@ -6,7 +6,7 @@
   "titulo_curto": "Get started",
   "minutos": 12,
   "lead": "You want Claude to keep working after you close the app. Find out if your account can use Duet and pick a simple task to try first.",
-  "objetivo": "Check whether your account has access and choose a safe first draft.",
+  "objetivo": "Check your access and try a first draft using fictional notes.",
   "competencias": [
     "comecar",
     "revisar-comecar"
@@ -126,7 +126,7 @@
         {
           "rot": "Short request",
           "icone": "chat",
-          "conteudo": "Draft a list of the decisions I need to make after a meeting. Use only the notes I provide. Show the source and leave the draft for me to review."
+          "conteudo": "Prepare a draft for me to review. Separate decisions from proposals. For each item, quote the line from the notes that supports your interpretation.\n\nFictional notes\nLine 1: The team decided to send the summary on Friday.\nLine 2: Paulo suggested discussing the deadline at the next meeting."
         }
       ]
     },
@@ -136,10 +136,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Choose your first draft",
+          "titulo": "Review your first draft",
           "min": "8 min",
-          "texto": "Write down your plan, your billing country, and, if you’re on Team, whether Duet is enabled. Choose a small task and describe the source you’d let it use. If you already have access, open Duet with your Claude account.",
-          "pronto": "your notes show whether you’ve confirmed access or what’s still missing, and which draft you’d start without taking any external action."
+          "texto": "Write down your plan and billing country. If you’re on Team, check whether your organization enabled access. Open Duet with your Claude account and paste the prompt with the fictional notes. If you don’t have access, write the draft yourself and check it against the notes.",
+          "pronto": "you recorded whether you have access and checked that the draft cites line 1 as a decision and line 2 as a proposal."
         }
       ]
     },

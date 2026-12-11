@@ -6,7 +6,7 @@
   "titulo_curto": "Connections",
   "minutos": 12,
   "lead": "Start with the app that has changing information your task depends on. If you use the cloud browser, know how to take control, sign in, and hand it back without leaving a purchase in progress.",
-  "objetivo": "Choose how to access an authorized source and show how to hand back control of the browser safely.",
+  "objetivo": "Prepare a draft using an authorized source and check what to do before handing back browser control.",
   "competencias": [
     "conexoes",
     "revisar-conexoes"
@@ -107,13 +107,13 @@
         {
           "titulo": "Sign in safely",
           "texto": [
-            "For sites without a connector, use the cloud browser's secure sign-in request. Keep your password out of the chat."
+            "For sites without a connector, ask Duet to open the page. Take control of the cloud browser. If you need to sign in, use the secure sign-in prompt. Keep your password out of the chat."
           ]
         },
         {
           "titulo": "Hand back control",
           "texto": [
-            "Complete or cancel any purchases in progress and sign out of accounts you want to keep out of reach. Cookies and sign-ins stay in Duet's browser."
+            "Check which account and page are still open. Before handing control back to Duet, complete or cancel any purchases in progress and sign out of any accounts you want to keep private. Cookies and sessions stay in Duet’s browser."
           ]
         },
         {
@@ -141,10 +141,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Test with one source",
+          "titulo": "Check the source and browser control",
           "min": "8 min",
-          "texto": "Choose a source you can access. Say whether you'd check it with a connector or the browser. If you test in the browser, follow the checklist. To practice without signing in, describe how you'd hand back control.",
-          "pronto": "you've defined the source, know how to use the secure sign-in request, and can say what to close and which accounts to sign out of before handing back control."
+          "texto": "Choose an authorized source and ask for a draft that cites it. To practice in the browser, ask Duet to open a public page and take control. Check that there’s no purchase in progress or personal account signed in, then hand back control. If you don’t have access to Duet, run the same checks on a public page in your own browser and write the draft.",
+          "pronto": "the draft cites the source, you found the passage it used, and you recorded your page check before handing back control or finishing the practice run."
         }
       ]
     },

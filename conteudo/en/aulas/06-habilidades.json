@@ -2,7 +2,7 @@
   "slug": "habilidades",
   "num": 6,
   "menu": "Skills and routines",
-  "titulo": "Repeat what worked with a skill",
+  "titulo": "Get the same good result without rewriting the prompt",
   "titulo_curto": "Skills and routines",
   "minutos": 12,
   "lead": "A skill saves how to prepare the result. A routine says when to do it. Test the steps on a small task before scheduling it.",
@@ -118,6 +118,11 @@
       "titulo": "Templates to copy",
       "blocos": [
         {
+          "rot": "Test the skill with fictional notes",
+          "icone": "chat",
+          "conteudo": "List only the commitments Ana made. For each one, include the commitment, person, deadline, and exact wording from the source. Put requests that haven’t been accepted in a separate list and leave the lists for review.\n\nFictional notes\nAna: I’ll get the summary to Bia by Friday.\nRui: Ana, can you schedule a call? Ana hasn’t replied yet."
+        },
+        {
           "rot": "Friday request",
           "icone": "chat",
           "conteudo": "Every Friday at 15h local time, use this week’s authorized notes to list what I promised. Show the source excerpt and leave the list for me to review."
@@ -145,7 +150,8 @@
             "html": "<pre>Execuções planejadas por semana: 7\n  Peso baixo: 1\n  Peso médio: 1\n  Peso alto: 5\nTeto pessoal de execuções: 6\nAVISO: 1 acima do teto pessoal.\nConsulte Settings &gt; Usage para verificar o consumo do plano.</pre>"
           }
         ]
-      }
+      },
+      "sub": "Use the prompt below to test the workflow. The tools and their outputs are in Portuguese."
     },
     {
       "tipo": "pratica",
@@ -155,8 +161,8 @@
           "id": "e1",
           "titulo": "Try the list of promises",
           "min": "8 min",
-          "texto": "Open the Promessas da semana skill. Give it notes you have permission to use that include a promise and a request you haven’t accepted yet. Ask Duet to turn the reviewed result into a skill, then write the scheduling request. To test the commands, run them from the kit’s root folder.",
-          "pronto": "The list includes the promise and its source and puts the pending request in a separate entry. The schedule specifies the time, source, and result."
+          "texto": "Paste the test prompt into Duet and compare the list with the two notes. After reviewing it, ask Duet to turn the process into a skill. Write a recurring request to run it. To adapt the kit’s workflow, open the Promessas da semana file and copy its instructions into the conversation along with the notes you’re authorized to use. If you don’t have access, make the list from the fictional notes.",
+          "pronto": "the list includes Ana’s commitment with its deadline and source, keeps Rui’s request separate, and the schedule specifies the time, source, and expected result."
         }
       ]
     },

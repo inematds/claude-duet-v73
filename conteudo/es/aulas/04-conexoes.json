@@ -6,7 +6,7 @@
   "titulo_curto": "Conexiones",
   "minutos": 12,
   "lead": "Empieza por la app que la tarea necesita consultar y cuya información cambia. Si vas a usar el navegador en la nube, aprende a tomar el control, iniciar sesión y devolver el control sin dejar una compra abierta.",
-  "objetivo": "Elegir cómo acceder a una fuente autorizada y demostrar cómo devolver el control del navegador de forma segura.",
+  "objetivo": "Preparar un borrador con una fuente autorizada y revisar qué hacer antes de devolver el control del navegador.",
   "competencias": [
     "conexoes",
     "revisar-conexoes"
@@ -107,13 +107,13 @@
         {
           "titulo": "Inicia sesión de forma segura",
           "texto": [
-            "En sitios sin conector, usa la solicitud de inicio de sesión seguro del navegador en la nube. Mantén tu contraseña fuera del chat."
+            "En sitios sin conector, pídele a Duet que abra la página. Toma el control del navegador en la nube. Si necesitas iniciar sesión, usa la solicitud de inicio de sesión seguro. Mantén la contraseña fuera del chat."
           ]
         },
         {
           "titulo": "Devuelve el control",
           "texto": [
-            "Completa o cancela las compras en curso y cierra sesión en las cuentas que quieras dejar fuera del alcance de Duet. Las cookies y las sesiones quedan en su navegador."
+            "Revisa qué cuenta y qué página quedan abiertas. Antes de devolverle el control a Duet, completa o cancela las compras en curso y cierra sesión en las cuentas a las que no quieres que tenga acceso. Las cookies y las sesiones quedan en su navegador."
           ]
         },
         {
@@ -141,10 +141,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Prueba con una sola fuente",
+          "titulo": "Verifica la fuente y el control del navegador",
           "min": "8 min",
-          "texto": "Elige una fuente que puedas consultar. Indica si la revisarías con un conector o con el navegador. Si haces la prueba en el navegador, sigue la lista de verificación. Para practicar sin iniciar sesión, describe cómo devolverías el control.",
-          "pronto": "definiste qué fuente se puede consultar, sabes usar la solicitud de inicio de sesión seguro y puedes decir qué debes cerrar y en qué cuentas debes cerrar sesión antes de devolver el control."
+          "texto": "Elige una fuente autorizada y pide un borrador que la cite. Para practicar con el navegador, pide que abra una página pública y toma el control. Verifica que no haya compras en curso ni sesiones abiertas en cuentas personales. Luego devuelve el control. Si no tienes acceso a Duet, haz la misma revisión en tu propio navegador con una página pública y escribe el borrador.",
+          "pronto": "el borrador cita la fuente, encontraste en ella el fragmento utilizado y dejaste constancia de que revisaste la página antes de devolver el control o terminar la práctica."
         }
       ]
     },

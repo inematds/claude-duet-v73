@@ -6,7 +6,7 @@
   "titulo_curto": "Começar",
   "minutos": 12,
   "lead": "Você quer que o Claude continue trabalhando quando fechar o aplicativo. Descubra se sua conta pode usar o Duet e escolha uma tarefa simples para a primeira experiência.",
-  "objetivo": "Conferir se sua conta tem acesso e definir um primeiro rascunho seguro.",
+  "objetivo": "Conferir o acesso e testar um primeiro rascunho com notas fictícias.",
   "competencias": [
     "comecar",
     "revisar-comecar"
@@ -126,7 +126,7 @@
         {
           "rot": "Pedido curto",
           "icone": "chat",
-          "conteudo": "Prepare um rascunho com as próximas decisões de uma reunião minha. Use apenas as notas que eu fornecer. Mostre a fonte e deixe para eu revisar."
+          "conteudo": "Prepare um rascunho para eu revisar. Separe as decisões das propostas. Para cada item, cite a linha da nota que sustenta sua leitura.\n\nNotas fictícias\nLinha 1: A equipe decidiu enviar o resumo na sexta.\nLinha 2: Paulo sugeriu discutir o prazo na próxima reunião."
         }
       ]
     },
@@ -136,10 +136,10 @@
       "exercicios": [
         {
           "id": "e1",
-          "titulo": "Escolha seu primeiro rascunho",
+          "titulo": "Revise seu primeiro rascunho",
           "min": "8 min",
-          "texto": "Anote seu plano, país de cobrança e, se for Team, se houve ativação. Escolha uma tarefa pequena e descreva a fonte que você autorizaria. Se já tiver acesso, abra o Duet com a conta Claude.",
-          "pronto": "sua ficha diz se o acesso está confirmado ou o que ainda falta, e qual rascunho você começaria sem ação externa."
+          "texto": "Anote seu plano e país de cobrança. Se for Team, confira se a organização ativou. Abra o Duet com a conta Claude e cole o pedido com as notas fictícias. Sem acesso, escreva você mesmo o rascunho e use as notas como gabarito.",
+          "pronto": "você registrou a condição de acesso e conferiu que o rascunho cita a linha 1 como decisão e a linha 2 como proposta."
         }
       ]
     },
