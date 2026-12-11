@@ -125,7 +125,7 @@
         {
           "rot": "Friday request",
           "icone": "chat",
-          "conteudo": "Every Friday at 15h local time, use this week’s authorized notes to list what I promised. Show the source excerpt and leave the list for me to review."
+          "conteudo": "Every Friday at 3 p.m. my local time, use the Weekly Promises skill on the notes from [authorized source]. List what I promised, quote the relevant passage, and leave the list for my review."
         },
         {
           "rot": "Terminal · validate the skill",
@@ -161,8 +161,8 @@
           "id": "e1",
           "titulo": "Try the list of promises",
           "min": "8 min",
-          "texto": "Paste the test prompt into Duet and compare the list with the two notes. After reviewing it, ask Duet to turn the process into a skill. Write a recurring request to run it. To adapt the kit’s workflow, open the Promessas da semana file and copy its instructions into the conversation along with the notes you’re authorized to use. If you don’t have access, make the list from the fictional notes.",
-          "pronto": "the list includes Ana’s commitment with its deadline and source, keeps Rui’s request separate, and the schedule specifies the time, source, and expected result."
+          "texto": "Paste in your test run, review the list, and ask Duet to turn it into the Weekly Promises skill. Ask Duet to run the skill on the same notes and check the result. Adapt and paste the Friday request. Check with Duet that the routine is scheduled and when it will run next. If you don’t have access, write the list and the same scheduling request so you can test them later.",
+          "pronto": "the list includes the promise, its deadline, and its source, and lists Rui’s request separately. The scheduling request specifies the time, source, and expected result. If you enabled the routine, you checked when it will run next."
         }
       ]
     },
@@ -174,10 +174,10 @@
           "p": "What sets the format for the recurring list of promises?",
           "opcoes": [
             "The day of the week you choose to repeat the work.",
-            "The skill with its inputs, steps, and deliverable.",
-            "The proactive alert that checks connected apps."
+            "The proactive alert that checks connected apps.",
+            "The skill with its inputs, steps, and deliverable."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "The skill saves the steps and format. The routine sets the time. A check-in tracks the work.",
           "ref": "fluxo"
         },
@@ -185,10 +185,10 @@
           "p": "What does the sample routine counter measure?",
           "opcoes": [
             "How much of the weekly plan Duet used.",
-            "How much of the plan’s 5-hour session is left.",
-            "How many runs you’ve planned compared with the limit you set."
+            "How many runs you’ve planned compared with the limit you set.",
+            "How much of the plan’s 5-hour session is left."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "The counter uses your planned runs. Your plan usage appears in Settings > Usage.",
           "ref": "passos"
         }

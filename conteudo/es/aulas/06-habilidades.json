@@ -125,7 +125,7 @@
         {
           "rot": "Solicitud del viernes",
           "icone": "chat",
-          "conteudo": "Todos los viernes a las 15h, en mi horario local, usa las notas autorizadas de esta semana para hacer una lista de lo que prometí. Muestra el fragmento original y deja la lista lista para que la revise."
+          "conteudo": "Todos los viernes a las 15 h, en mi horario local, usa la skill Promesas de la semana con las notas de [fuente autorizada]. Enumera lo que prometí, muestra el fragmento original y deja la lista para que yo la revise."
         },
         {
           "rot": "Terminal · validar la skill",
@@ -161,8 +161,8 @@
           "id": "e1",
           "titulo": "Prueba la lista de promesas",
           "min": "8 min",
-          "texto": "Pega la prueba de la habilidad en Duet y compara la lista con las dos notas. Después de revisarla, pídele a Duet que convierta el proceso en una skill. Escribe una solicitud de rutina para ejecutarla. Para adaptar la receta del kit, abre el archivo Promessas da semana y copia las instrucciones en la conversación junto con tus notas autorizadas. Si no tienes acceso, prepara la lista a partir de las notas ficticias.",
-          "pronto": "la lista incluye el compromiso de Ana con su plazo y su fuente, deja aparte la solicitud de Rui y la programación indica la hora, la fuente y el resultado."
+          "texto": "Pega el pedido de prueba, revisa la lista y pídele a Duet que convierta el pedido en la skill Promesas de la semana. Pídele que ejecute la skill con las mismas notas y revisa el resultado. Adapta y pega el pedido para el viernes. Confirma con Duet si la rutina quedó programada y cuándo se ejecutará la próxima vez. Si no tienes acceso, escribe la lista y el mismo pedido de programación para probarlo después.",
+          "pronto": "la lista cita la promesa con su plazo y fuente, y presenta por separado el pedido de Rui. El pedido de programación indica la hora, la fuente y el resultado esperado. Si activaste la rutina, confirmaste cuándo se ejecutará la próxima vez."
         }
       ]
     },
@@ -174,10 +174,10 @@
           "p": "¿Qué define el formato de la lista de promesas que se prepara cada semana?",
           "opcoes": [
             "El día de la semana elegido para repetir el trabajo.",
-            "La skill con las entradas, los pasos y el entregable.",
-            "El aviso proactivo que revisa las aplicaciones conectadas."
+            "El aviso proactivo que revisa las aplicaciones conectadas.",
+            "La skill con las entradas, los pasos y el entregable."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "La skill guarda el procedimiento y el formato. La rutina reserva el horario y un check-in da seguimiento al trabajo.",
           "ref": "fluxo"
         },
@@ -185,10 +185,10 @@
           "p": "¿Qué mide el contador de rutinas del ejemplo?",
           "opcoes": [
             "El consumo total de Duet en el plan semanal.",
-            "La duración de la sesión de 5 h que queda en el plan.",
-            "Las ejecuciones planificadas en relación con el límite que elegiste."
+            "Las ejecuciones planificadas en relación con el límite que elegiste.",
+            "La duración de la sesión de 5 h que queda en el plan."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "El contador usa lo que programaste. El consumo del plan aparece en Settings > Usage.",
           "ref": "passos"
         }

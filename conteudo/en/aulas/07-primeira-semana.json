@@ -121,7 +121,7 @@
         {
           "rot": "Prompt to adjust a routine",
           "icone": "chat",
-          "conteudo": "Pause the [name] routine. Before I confirm, tell me which routine you identified. After the change, tell me what’s still active so I can check."
+          "conteudo": "Find the [name] routine I want to pause and show me what time it runs. Wait for me to say yes before changing anything. Once I confirm, pause the routine and tell me what’s still active so I can check."
         }
       ]
     },
@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Wrap up your first week",
           "min": "8 min",
-          "texto": "Open Settings > Usage, identify the two limits, and compare a routine with what it delivered. Write down what you’d keep, turn off, or pause. If you don’t have access, imagine that only the Tuesday reminder helped and the daily check sent alerts no one used. Decide what to keep and what to pause.",
+          "texto": "If your routine has already run, check Settings > Usage and compare what it used with what it delivered. If it hasn’t run yet or you don’t have access, try this scenario. The Tuesday reminder helped you review an open item, and the daily check produced alerts no one used. Choose what to keep or pause and say what limit you’ll set on proactive work.",
           "pronto": "your review distinguishes the session and weekly limits, picks a routine, and names the specific change you’ll make and the source you’ll check."
         }
       ]
@@ -145,22 +145,22 @@
         {
           "p": "Which limit do the morning brief and proactive check-ins count toward?",
           "opcoes": [
-            "Your plan’s weekly limit.",
             "Only that day’s 5 h session.",
+            "Your plan’s weekly limit.",
             "A separate usage allowance for scheduled work."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "Proactive activity counts toward the weekly limit. The 5 h session has its own limit.",
           "ref": "passos"
         },
         {
           "p": "The check-in alert keeps coming, but it isn’t helping. What do you adjust?",
           "opcoes": [
-            "Make it more frequent so nothing gets missed.",
             "Turn off the alert and go back to Usage to see the effect.",
+            "Make it more frequent so nothing gets missed.",
             "Ask it to run in more apps to justify the alert."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Turning off the alert cuts unnecessary work. Check your usage later and keep the tasks that deliver something useful.",
           "ref": "fluxo"
         }

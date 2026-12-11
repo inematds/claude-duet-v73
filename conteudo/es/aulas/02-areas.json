@@ -152,11 +152,11 @@
         {
           "p": "Aceptaste una sugerencia y quieres saber si falta que tomes una decisión. ¿Dónde miras?",
           "opcoes": [
+            "En Tasks, dentro de la tarea en curso.",
             "En la conversación sobre otro tema que comparte la memoria.",
-            "En Make, junto a los trabajos terminados.",
-            "En Tasks, dentro de la tarea en curso."
+            "En Make, junto a los trabajos terminados."
           ],
-          "certa": 2,
+          "certa": 0,
           "explica": "Tasks muestra el avance y lo que depende de ti. Make reúne los trabajos terminados.",
           "ref": "fluxo"
         },

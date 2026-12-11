@@ -121,7 +121,7 @@
         {
           "rot": "Pedido para ajustar",
           "icone": "chat",
-          "conteudo": "Pause a rotina [nome]. Antes de eu confirmar, diga qual rotina você identificou. Depois da mudança, diga o que ficou ativo para eu conferir."
+          "conteudo": "Identifique a rotina [nome] que eu quero pausar e mostre em que horário ela roda. Espere meu sim antes de mudar qualquer coisa. Depois que eu confirmar, pause a rotina e me diga o que ficou ativo para eu conferir."
         }
       ]
     },
@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Feche sua primeira semana",
           "min": "8 min",
-          "texto": "Abra Settings > Usage (Configurações > Uso), diferencie os dois limites e compare uma rotina com o que ela entregou. Anote o que manteria, desligaria ou pausaria. Sem acesso, imagine que só o lembrete de terça ajudou e a conferência diária trouxe avisos que ninguém usou. Escolha o que manter e o que pausar nesse caso.",
+          "texto": "Se sua rotina já rodou, verifique o uso em Settings > Usage (Configurações > Uso) e compare com a entrega. Se ainda não rodou ou você está sem acesso, ensaie: o lembrete de terça ajudou a revisar uma pendência e a conferência diária trouxe avisos que ninguém usou. Escolha o que manter ou pausar e indique qual limite acompanha o trabalho proativo.",
           "pronto": "sua revisão separa sessão e semana, escolhe uma rotina e indica o ajuste concreto e a fonte que vai verificar."
         }
       ]
@@ -145,22 +145,22 @@
         {
           "p": "Onde contam o brief da manhã e os check-ins proativos?",
           "opcoes": [
-            "No limite semanal do plano.",
             "Apenas na sessão de 5 h daquele dia.",
+            "No limite semanal do plano.",
             "Em um saldo de uso reservado a agendamentos."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "A atividade proativa pesa no semanal. A sessão de 5 h é outro limite.",
           "ref": "passos"
         },
         {
           "p": "O aviso de checagem está chegando sem ajudar. O que você ajusta?",
           "opcoes": [
-            "Aumenta a frequência para garantir que nada se perca.",
             "Desliga o aviso e volta a Usage para avaliar.",
+            "Aumenta a frequência para garantir que nada se perca.",
             "Pede que rode em mais aplicativos para justificar o aviso."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Desligar o aviso corta trabalho dispensável. Confira depois o uso e permaneça com as tarefas que trazem uma entrega útil.",
           "ref": "fluxo"
         }

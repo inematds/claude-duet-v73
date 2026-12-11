@@ -152,8 +152,8 @@
           "id": "e1",
           "titulo": "Escribe tus reglas",
           "min": "8 min",
-          "texto": "Adapta y pega la plantilla. Confirma tu horario local con Duet. Si usas Python 3, abre la carpeta del kit y ejecuta el comando de la lección primero con el ejemplo.",
-          "pronto": "tienes una acción reversible permitida, cuatro acciones que requieren aprobación y una regla de silencio antes de las 9h y durante el fin de semana."
+          "texto": "Adapta la plantilla, pégala en Settings > Rules y confirma la hora local. Usa el control de aprobación de la herramienta si está disponible. Haz una prueba: pide un borrador de cobro y comprueba que quede pendiente de tu revisión. Si no tienes acceso, indica en la regla en qué punto debe detenerse el envío. Si usas Python 3, ejecuta el ejemplo en la carpeta del kit.",
+          "pronto": "tienes una acción reversible permitida, cuatro acciones que requieren aprobación, una regla de silencio y un punto de parada antes de enviar."
         }
       ]
     },

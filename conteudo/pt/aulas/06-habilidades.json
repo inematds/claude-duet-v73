@@ -125,7 +125,7 @@
         {
           "rot": "Pedido de sexta",
           "icone": "chat",
-          "conteudo": "Toda sexta às 15h, no meu horário local, use as notas autorizadas desta semana para listar o que prometi. Mostre o trecho de origem e deixe para eu revisar."
+          "conteudo": "Toda sexta às 15h, no meu horário local, use a skill Promessas da semana nas notas de [fonte autorizada]. Liste o que prometi, mostre o trecho de origem e deixe a lista para minha revisão."
         },
         {
           "rot": "Terminal · validar a skill",
@@ -161,8 +161,8 @@
           "id": "e1",
           "titulo": "Experimente a lista de promessas",
           "min": "8 min",
-          "texto": "Cole o ensaio da habilidade no Duet e compare a lista com as duas notas. Depois de revisar, peça ao Duet para transformar o processo numa skill. Escreva um pedido de rotina para rodá-la. Para adaptar a receita do kit, abra o arquivo Promessas da semana e copie as instruções para a conversa com as suas notas autorizadas. Sem acesso, produza a lista a partir das notas fictícias.",
-          "pronto": "a lista cita a promessa de Ana com prazo e fonte, separa o pedido de Rui e o agendamento identifica hora, fonte e resultado."
+          "texto": "Cole o ensaio, revise a lista e peça ao Duet para transformá-lo na skill Promessas da semana. Peça que rode a skill com as mesmas notas e confira o resultado. Adapte e cole o pedido de sexta. Confira com o Duet se a rotina foi agendada e qual é o próximo horário. Sem acesso, escreva a lista e o mesmo pedido de agendamento para testar depois.",
+          "pronto": "a lista cita a promessa com prazo e fonte e separa o pedido de Rui. O pedido de rotina identifica hora, fonte e resultado. Se ativada, você conferiu o próximo horário."
         }
       ]
     },
@@ -174,10 +174,10 @@
           "p": "O que define o formato recorrente da lista de promessas?",
           "opcoes": [
             "O dia da semana escolhido para repetir o trabalho.",
-            "A skill com entradas, passos e entregável.",
-            "O aviso proativo que verifica aplicativos conectados."
+            "O aviso proativo que verifica aplicativos conectados.",
+            "A skill com entradas, passos e entregável."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "A skill guarda o procedimento e o formato. A rotina reserva o horário, e um check-in acompanha trabalho.",
           "ref": "fluxo"
         },
@@ -185,10 +185,10 @@
           "p": "O que o exemplo do contador de rotinas mede?",
           "opcoes": [
             "O total do plano semanal gasto pelo Duet.",
-            "A duração da sessão de 5 h que sobrou no plano.",
-            "Execuções planejadas diante do teto que você escolheu."
+            "Execuções planejadas diante do teto que você escolheu.",
+            "A duração da sessão de 5 h que sobrou no plano."
           ],
-          "certa": 2,
+          "certa": 1,
           "explica": "O contador trabalha com seu planejamento. O consumo do plano aparece em Settings > Usage.",
           "ref": "passos"
         }

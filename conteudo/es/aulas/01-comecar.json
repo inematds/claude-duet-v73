@@ -150,11 +150,11 @@
         {
           "p": "¿Qué determina si una cuenta Team puede empezar a usar Duet?",
           "opcoes": [
-            "Que el país de facturación sea elegible y que la organización active Duet.",
             "Dónde estaba el teléfono cuando se abrió la cuenta.",
+            "Que el país de facturación sea elegible y que la organización active Duet.",
             "Haber instalado la aplicación en todos los dispositivos."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "En Team, la organización debe activar Duet y la disponibilidad depende del país de facturación. El dispositivo y tu ubicación en ese momento no influyen.",
           "ref": "passos"
         },
@@ -162,10 +162,10 @@
           "p": "¿Qué pasa cuando cierras la aplicación?",
           "opcoes": [
             "Las tareas se cierran automáticamente.",
-            "El trabajo puede seguir en la nube.",
-            "Duet empieza a usar los archivos locales."
+            "Duet empieza a usar los archivos locales.",
+            "El trabajo puede seguir en la nube."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "Duet funciona en una máquina en la nube. Cerrar la interfaz no apaga la máquina ni le da acceso a tus archivos locales.",
           "ref": "fluxo"
         }

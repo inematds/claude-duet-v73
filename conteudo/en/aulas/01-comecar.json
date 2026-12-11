@@ -150,11 +150,11 @@
         {
           "p": "What determines whether a Team account can get started?",
           "opcoes": [
-            "An eligible billing country and activation by the organization.",
             "Where your phone was when you opened the account.",
+            "An eligible billing country and activation by the organization.",
             "Whether you installed the app on all your devices."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "On Team, your organization must enable Duet, and eligibility depends on your billing country. Your device and current location don’t affect eligibility.",
           "ref": "passos"
         },
@@ -162,10 +162,10 @@
           "p": "What happens when you close the app?",
           "opcoes": [
             "Tasks end automatically.",
-            "Work can continue in the cloud.",
-            "Duet starts using your local files."
+            "Duet starts using your local files.",
+            "Work can continue in the cloud."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "Duet runs on a computer in the cloud. Closing the app leaves that computer running and gives Duet no access to your local files.",
           "ref": "fluxo"
         }

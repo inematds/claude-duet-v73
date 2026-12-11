@@ -152,8 +152,8 @@
           "id": "e1",
           "titulo": "Escreva suas regras",
           "min": "8 min",
-          "texto": "Adapte e cole o modelo. Confirme com o Duet o horário local. Se usar Python 3, abra a pasta do kit e rode o comando da aula primeiro com o exemplo.",
-          "pronto": "você tem uma ação reversível permitida, quatro ações que exigem aprovação e uma regra de silêncio antes das 9h e no fim de semana."
+          "texto": "Adapte o modelo, cole em Settings > Rules e confirme o horário local. Use o controle de aprovação da ferramenta quando houver. Faça um ensaio pedindo um rascunho de cobrança e confira que ele fica para sua revisão. Sem acesso, marque na regra onde o envio deve parar. Se usar Python 3, rode o exemplo na pasta do kit.",
+          "pronto": "você tem uma ação reversível permitida, quatro ações que exigem aprovação, uma regra de silêncio e um ponto de parada antes de enviar."
         }
       ]
     },

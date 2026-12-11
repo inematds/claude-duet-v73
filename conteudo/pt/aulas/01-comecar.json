@@ -150,11 +150,11 @@
         {
           "p": "O que define se uma conta Team pode começar?",
           "opcoes": [
-            "País de cobrança elegível e ativação na organização.",
             "Onde o celular estava quando a conta foi aberta.",
+            "País de cobrança elegível e ativação na organização.",
             "Ter instalado o aplicativo em todos os aparelhos."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "No Team a organização precisa ativar, e a elegibilidade segue o país de cobrança. Aparelho e localização momentânea não decidem.",
           "ref": "passos"
         },
@@ -162,10 +162,10 @@
           "p": "O que acontece quando você fecha o aplicativo?",
           "opcoes": [
             "As tarefas são encerradas automaticamente.",
-            "O trabalho pode continuar na nuvem.",
-            "O Duet passa a usar os arquivos locais."
+            "O Duet passa a usar os arquivos locais.",
+            "O trabalho pode continuar na nuvem."
           ],
-          "certa": 1,
+          "certa": 2,
           "explica": "O Duet roda numa máquina na nuvem. Fechar a interface não encerra a máquina nem libera arquivos locais.",
           "ref": "fluxo"
         }

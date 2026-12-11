@@ -121,7 +121,7 @@
         {
           "rot": "Cómo pedir un ajuste",
           "icone": "chat",
-          "conteudo": "Pausa la rutina [nombre]. Antes de que yo confirme, dime qué rutina identificaste. Después del cambio, dime qué sigue activo para que pueda revisarlo."
+          "conteudo": "Identifica la rutina [nombre] que quiero pausar y dime a qué hora se ejecuta. Espera mi confirmación antes de cambiar nada. Cuando te confirme, pausa la rutina y dime qué quedó activo para que yo lo revise."
         }
       ]
     },
@@ -133,7 +133,7 @@
           "id": "e1",
           "titulo": "Cierra tu primera semana",
           "min": "8 min",
-          "texto": "Abre Settings > Usage (Configuración > Uso), distingue los dos límites y compara una rutina con el resultado que produjo. Anota qué mantendrías, desactivarías o pondrías en pausa. Si no tienes acceso, imagina que solo sirvió el recordatorio del martes y que la revisión diaria generó avisos que nadie usó. Decide qué mantener y qué poner en pausa en ese caso.",
+          "texto": "Si tu rutina ya se ejecutó, revisa el consumo en Settings > Usage (Configuración > Uso) y compáralo con lo que entregó. Si todavía no se ejecutó o no tienes acceso, haz una prueba con este caso: el recordatorio del martes ayudó a revisar un pendiente y la revisión diaria generó avisos que nadie usó. Elige qué mantener o pausar e indica qué límite se aplica al trabajo proactivo.",
           "pronto": "tu revisión distingue el límite por sesión del semanal, elige una rutina e indica qué ajuste harás y qué fuente revisarás."
         }
       ]
@@ -145,22 +145,22 @@
         {
           "p": "¿Para qué límite cuentan el resumen de la mañana y los seguimientos proactivos?",
           "opcoes": [
-            "Para el límite semanal del plan.",
             "Solo para la sesión de 5 h de ese día.",
+            "Para el límite semanal del plan.",
             "Para una cuota de uso reservada a las tareas programadas."
           ],
-          "certa": 0,
+          "certa": 1,
           "explica": "La actividad proactiva cuenta para el límite semanal. La sesión de 5 h tiene su propio límite.",
           "ref": "passos"
         },
         {
           "p": "Te está llegando un aviso de seguimiento que no te ayuda. ¿Qué ajustas?",
           "opcoes": [
-            "Aumentas la frecuencia para que no se te pase nada.",
             "Desactivas el aviso y vuelves a Usage para evaluar el uso.",
+            "Aumentas la frecuencia para que no se te pase nada.",
             "Pides que el seguimiento se ejecute en más aplicaciones para justificar el aviso."
           ],
-          "certa": 1,
+          "certa": 0,
           "explica": "Desactivar el aviso reduce el trabajo innecesario. Después, revisa el uso y quédate con las tareas que te dan un resultado útil.",
           "ref": "fluxo"
         }

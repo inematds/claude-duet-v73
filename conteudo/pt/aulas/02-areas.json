@@ -152,11 +152,11 @@
         {
           "p": "Você aceitou uma sugestão e quer ver se falta sua decisão. Onde olhar?",
           "opcoes": [
+            "Em Tasks, na tarefa em andamento.",
             "Na conversa de outro assunto que compartilha a memória.",
-            "Em Make, junto aos trabalhos que ficaram prontos.",
-            "Em Tasks, na tarefa em andamento."
+            "Em Make, junto aos trabalhos que ficaram prontos."
           ],
-          "certa": 2,
+          "certa": 0,
           "explica": "Tasks mostra o andamento e o que precisa de você. Make reúne trabalhos prontos.",
           "ref": "fluxo"
         },

@@ -152,11 +152,11 @@
         {
           "p": "You accepted a suggestion and want to see if it’s waiting on your decision. Where do you look?",
           "opcoes": [
+            "In Tasks, under the task in progress.",
             "In a conversation about another topic that shares memory.",
-            "In Make, with the finished work.",
-            "In Tasks, under the task in progress."
+            "In Make, with the finished work."
           ],
-          "certa": 2,
+          "certa": 0,
           "explica": "Tasks shows progress and what needs your input. Make brings finished work together.",
           "ref": "fluxo"
         },

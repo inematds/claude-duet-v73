@@ -152,8 +152,8 @@
           "id": "e1",
           "titulo": "Write your rules",
           "min": "8 min",
-          "texto": "Adapt and paste the template. Confirm your local time zone with Duet. If you use Python 3, open the kit folder and run the lesson command with the example first.",
-          "pronto": "You have one allowed action you can undo, four actions that require approval, and a rule to stay quiet before 9 a.m. and on weekends."
+          "texto": "Adapt the template, paste it into Settings > Rules, and confirm your local time. Use the tool’s approval controls if available. Do a test run by asking for a draft payment reminder. Check that it’s held for your review. If you don’t have access, note in the rule where the tool should stop before sending. If you use Python 3, run the example in the kit folder.",
+          "pronto": "you have one reversible action that’s allowed, four actions that need approval, a rule for when to stay silent, and a clear point to stop before sending."
         }
       ]
     },
